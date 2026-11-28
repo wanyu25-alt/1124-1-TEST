@@ -1,0 +1,195 @@
+{
+  "assets": [
+    {
+      "path": "assets/themes/nature-journey/backgrounds/bike-far.png",
+      "source": "a_wide_watercolor_gouache_style_landscape_illustra.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "output_size": [
+        2400,
+        400
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "edge_equal": true,
+      "status": "preview",
+      "note": "邊緣混合處理，首尾像素一致；實際捲動待驗收。 原生寬度不足2400，僅預覽。"
+    },
+    {
+      "path": "assets/themes/nature-journey/backgrounds/bike-mid.png",
+      "source": "a_wide_horizontal_watercolor_illustration_on_a_tra.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "output_size": [
+        2400,
+        300
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "edge_equal": true,
+      "status": "preview",
+      "note": "邊緣混合處理，首尾像素一致；實際捲動待驗收。 原生寬度不足2400，僅預覽。"
+    },
+    {
+      "path": "assets/themes/nature-journey/backgrounds/train-far.png",
+      "source": "a_wide_horizontal_watercolor_illustration_on_a_tr.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "output_size": [
+        2400,
+        400
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "edge_equal": true,
+      "status": "preview",
+      "note": "邊緣混合處理，首尾像素一致；實際捲動待驗收。 原生寬度不足2400，僅預覽。"
+    },
+    {
+      "path": "assets/themes/nature-journey/backgrounds/train-mid.png",
+      "source": "a_wide_horizontal_watercolor_style_illustration_on.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "output_size": [
+        2400,
+        300
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "edge_equal": true,
+      "status": "preview",
+      "note": "邊緣混合處理，首尾像素一致；實際捲動待驗收。 原生寬度不足2400，僅預覽。"
+    },
+    {
+      "path": "assets/themes/nature-journey/tracks/path.png",
+      "source": "a_wide_horizontal_png_illustration_of_a_seamless_w.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "output_size": [
+        1200,
+        120
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "edge_equal": true,
+      "status": "preview",
+      "note": "邊緣混合處理，首尾像素一致；實際捲動待驗收。"
+    },
+    {
+      "path": "assets/themes/nature-journey/tracks/rail.png",
+      "source": "a_clean_isolated_seamless_tileable_illustration.png",
+      "source_size": [
+        2172,
+        724
+      ],
+      "output_size": [
+        1200,
+        120
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "edge_equal": true,
+      "status": "preview",
+      "note": "邊緣混合處理，首尾像素一致；實際捲動待驗收。 缺碎石底。 待確認碎石底及接縫。"
+    },
+    {
+      "path": "assets/themes/nature-journey/vehicles/bicycle.png",
+      "source": "a_detailed_watercolor_style_illustration_on_a_tran.png",
+      "source_size": [
+        1448,
+        1086
+      ],
+      "output_size": [
+        480,
+        360
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "edge_equal": null,
+      "status": "preview",
+      "note": "腳踏車為綠色而非指定紅色。"
+    },
+    {
+      "path": "assets/themes/nature-journey/vehicles/train-engine.png",
+      "source": "a_watercolor_style_illustration_on_a_transparent_b.png",
+      "source_size": [
+        1562,
+        1007
+      ],
+      "output_size": [
+        560,
+        360
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "edge_equal": null,
+      "status": "preview",
+      "note": "向右，無煙及車廂。"
+    },
+    {
+      "path": "assets/themes/nature-journey/vehicles/train-carriage.png",
+      "source": "a_watercolor_style_cute_illustration_of_a_single_t.png",
+      "source_size": [
+        1484,
+        1060
+      ],
+      "output_size": [
+        420,
+        300
+      ],
+      "alpha_extrema": [
+        0,
+        255
+      ],
+      "status": "preview",
+      "note": "獨立生成，等比例縮小，待確認連結與輪底位置。"
+    },
+    {
+      "path": "assets/themes/nature-journey/vehicles/train-smoke.png",
+      "source": "procedural-steam",
+      "source_size": [
+        900,
+        600
+      ],
+      "output_size": [
+        300,
+        200
+      ],
+      "alpha_extrema": [
+        0,
+        250
+      ],
+      "status": "preview",
+      "note": "程式獨立繪製的柔霧蒸汽暫用圖，非生成式水彩原圖；待視覺驗收。"
+    }
+  ],
+  "missing": [],
+  "version": "V8-revised",
+  "scope": "V8 only; preserve V7"
+}

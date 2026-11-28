@@ -391,7 +391,7 @@ body.aid-calm #scene{max-height:90px;overflow:hidden}body.aid-calm .stc .ste{dis
 <script src="lib/pinyin-pro.js"></script>
 <script>
 /* ===== 基本工具 ===== */
-const APP={build:'v22.6.10',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
+const APP={build:'v22.6.11',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9);
@@ -6253,7 +6253,7 @@ ZG.KEEP=['ttsRate','recRate','aiGain'];
 {const f=LRN.ensure;LRN.ensure=async function(){const r=await f.apply(this,arguments);try{if(S.set&&!S.set.ttsFix224){(S.lrn&&S.lrn.list||[]).forEach(p=>{const pr=p.ext&&p.ext.pref;if(pr&&+pr.ttsRate===0.5)pr.ttsRate=.75});S.set.ttsFix224=1}}catch(e){}return r}}
 /*P26-END*/
 /*P27-BEGIN v22.4.1 第03-B批：舊版示範教材完全移除（併入 GitHub 15:30 的 P23B 並補強）、materials/ 依賴移除、跨瀏覽器語音備援、版本識別 */
-APP.id='20261128-NJ4';
+APP.id='20261128-NJ5';
 /* ---- 一、舊版內建示範教材（materials/ 18 張、4 個分類）：備份後一次性移除 ----
    只移除「仍與網站原始版本完全相同」的舊版圖卡（以 packSnap 簽章比對，不看名稱）；老師改過的保留為自訂教材；
    舊版分類只有在裡面已經沒有任何保留下來的圖卡時才移除；學習紀錄全部保留；S.legacyGone 標記後不再重複執行。
@@ -6945,6 +6945,29 @@ NJI.REW.forEach(id=>{if(!NJA.IDS.includes(id))NJA.IDS.push(id)});
 {const _a=THEME.apply;THEME.apply=function(id){const r=_a.apply(this,arguments);try{THEME.on()?NJI.run():NJI.undo()}catch(e){}return r}}
 try{NJI.run()}catch(e){}
 /*P43-END*/
+/*P44-BEGIN v22.6.11 美術改版第五階段（V8 素材）：腳踏車與火車的背景、路面、交通工具圖片（只在 ?theme=nature）
+   - 背景：遠景（bike-far／train-far）放在原本第 1 層、中景（bike-mid／train-mid）放在原本第 3 層，各自用不同視差速度；原本第 2、4 層與路邊 Emoji 隱藏。
+   - 路面：path／rail 取代 #rail 的 CSS 圖樣，跟前景同速。
+   - 交通工具：bicycle；火車頭、車廂、蒸汽三張分開載入（之後可分別做動畫）。原本 SVG 留在原處，圖片載入成功才隱藏（備援）。
+   - 只換外觀：前進距離、車站位置、答題、星星、紀錄都不變。 */
+const NJV={IDS:['bike-far','bike-mid','train-far','train-mid','path','rail','bicycle','train-engine','train-carriage','train-smoke'],
+ F:{bike:{0:.1,2:.4},train:{0:.08,2:.4}}};/* 視差速度：遠景慢、中景快（前景＝1） */
+NJV.img=(id,cls)=>{const u=THEME.src(id);return u?`<img class="${cls}" src="${u}" alt="" aria-hidden="true" draggable="false">`:''};
+NJV.html=k=>{if(!THEME.on())return'';
+ if(k==='bike'){const b=NJV.img('bicycle','njb');return b?`<span class="njv njv-bike">${b}</span>`:''}
+ if(k==='train'){const e=NJV.img('train-engine','njen'),c=NJV.img('train-carriage','njc');if(!e||!c)return'';const s=NJV.img('train-smoke','njs njs1')+NJV.img('train-smoke','njs njs2');return `<span class="njv njv-train">${c}<span class="njew">${s}${e}</span></span>`}
+ return''};
+NJV.tag=()=>{const sc=$('#scene');if(!sc)return;const th=sc.dataset.th,F=THEME.on()&&NJV.F[th];
+ sc.querySelectorAll('.lay').forEach((l,i)=>{l.dataset.i=i;if(F&&F[i]!=null&&NJA.ok[th+(i?'-mid':'-far')])l.dataset.f=F[i]});
+ const tr=$('#train');if(tr&&!tr.querySelector('.njv')){const h=NJV.html(th);if(h)tr.insertAdjacentHTML('beforeend',h)}};
+NJA.IDS.push(...NJV.IDS.filter(i=>!NJA.IDS.includes(i)));
+{const _b=buildStrip;buildStrip=function(){const r=_b.apply(this,arguments);try{NJV.tag()}catch(e){console.warn('NJV',e)}return r}}
+{const _a=arrScene;arrScene=function(k){let r=_a.apply(this,arguments);try{const h=NJV.html(k).replace('<span class="njv ','<span style="--vu:'+(AP[k]||30)+'px" class="njv ');if(h)r=r.replace('<div class="vv">','<div class="vv">'+h)}catch(e){}return r}}
+/* 主題切換或圖片晚到：重建場景，讓圖層速度與交通工具圖片立即套用 */
+NJV.refresh=()=>{try{const sc=$('#scene');if(!sc||!$('#train'))return;SC.th=null;scene()}catch(e){}};
+{const _a=THEME.apply;THEME.apply=function(){const r=_a.apply(this,arguments);try{NJA.run().then(NJV.refresh)}catch(e){}return r}}
+try{NJA.run().then(NJV.refresh)}catch(e){}
+/*P44-END*/
 (async()=>{let s=await load();if(s&&s.decks&&!s.v){await kvPut('backup-pre-v2',s);s=migrate(s)}const mb=await kvGet('music').catch(()=>null);if(mb)mus.url=URL.createObjectURL(mb);if(s)S={...DEF(),...s,set:{...DEF().set,...s.set}};if(s&&s.set&&s.set.vs==null&&s.set.vol!=null)S.set.vs=s.set.vol;
 await zaLoad();await LRN.ensure();try{if(await LIB.load()){await LIB.defBoot();LIB.sync()}}catch(e){console.warn('LIB boot',e)}if(S.set.stuName===undefined)S.set.stuName='';try{P28.init()}catch(e){}if(S.set.musSrc==='project'&&!S.set.musPicked)S.set.musSrc='builtin';if(!['key','listen','spell','speak'].includes(S.set.mode))S.set.mode='key';if(S.set.ttsMig!==3){S.set.ttsMig=3;S.set.ttsRate=.75;S.set.recRate=1.25;S.set.aiGain=1.5}if(!S.bankMap)S.bankMap={};if((S.banks||[]).some(b=>!(b.id in S.bankMap))||/^b:/.test(S.set.src||'')){if(!(await kvGet('backup-pre-bankmig')))await kvPut('backup-pre-bankmig',JSON.parse(JSON.stringify(S)));migrateBanks()}if(!S.set.musMig){S.set.musMig=1;S.set.musSrc='project';save()}FL.recover();try{FL.applyPref()}catch(e){}save();UI.init();home();mtLbl();packLoad();
  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();

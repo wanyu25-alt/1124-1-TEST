@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "themeId": "nature-journey",
  "name": "自然旅行繪本風",
- "stage": 4,
+ "stage": 5,
  "note": "素材索引。只有 status 為 ready（正式）或 preview（預覽可用，只在 ?theme=nature 生效）且有 src 的素材才會載入；其餘（pending 待製作、redo 待重製、missing 缺少）一律使用原本畫面（SVG 備援）。review-only 與 scene-references 的圖片不得加入本索引。規格見 THEME-NATURE-STAGE1-REPORT.md 第 7 節。",
  "assets": {
   "sky": {
@@ -30,8 +30,8 @@
   },
   "bike-far": {
    "category": "backgrounds",
-   "src": null,
-   "status": "redo",
+   "src": "backgrounds/bike-far.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": true,
    "size": [
@@ -39,15 +39,16 @@
     400
    ],
    "audit": {
-    "batch": "V7",
-    "verdict": "待重製（review-only）",
-    "reason": "V3 來源；實際 [2400, 400]；組圖裁切或未通過目視驗收，不可自動載入"
+    "batch": "V8",
+    "verdict": "預覽可用",
+    "reason": "左右接續自然；原生寬度 2172 放大到 2400，只當預覽；遠景層，視差 0.10",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "bike-mid": {
    "category": "backgrounds",
-   "src": null,
-   "status": "redo",
+   "src": "backgrounds/bike-mid.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": true,
    "size": [
@@ -55,9 +56,10 @@
     300
    ],
    "audit": {
-    "batch": "V7",
-    "verdict": "待重製（review-only）",
-    "reason": "V3 來源；實際 [2400, 300]；組圖裁切或未通過目視驗收，不可自動載入"
+    "batch": "V8",
+    "verdict": "預覽可用",
+    "reason": "左右接續自然（接縫處花叢與圍籬銜接）；原生寬度不足；中景層，視差 0.40",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "car-far": {
@@ -84,8 +86,8 @@
   },
   "train-far": {
    "category": "backgrounds",
-   "src": null,
-   "status": "missing",
+   "src": "backgrounds/train-far.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": true,
    "size": [
@@ -93,16 +95,16 @@
     400
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "缺少",
-    "reason": "完整風景不能代替透明分層。",
-    "source": "無"
+    "batch": "V8",
+    "verdict": "預覽可用",
+    "reason": "左右接續自然；原生寬度不足；遠景層，視差 0.08",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "train-mid": {
    "category": "backgrounds",
-   "src": null,
-   "status": "missing",
+   "src": "backgrounds/train-mid.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": true,
    "size": [
@@ -110,10 +112,10 @@
     300
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "缺少",
-    "reason": "完整風景不能代替透明分層。",
-    "source": "無"
+    "batch": "V8",
+    "verdict": "預覽可用",
+    "reason": "左右接續大致自然（燈塔山坡與大樹之間有一小段空草地）；原生寬度不足；中景層，視差 0.40",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "hsr-far": {
@@ -162,8 +164,8 @@
   },
   "path": {
    "category": "tracks",
-   "src": null,
-   "status": "redo",
+   "src": "tracks/path.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": true,
    "size": [
@@ -171,9 +173,10 @@
     120
    ],
    "audit": {
-    "batch": "V7",
-    "verdict": "待重製（review-only）",
-    "reason": "V3 來源；實際 [1200, 120]；組圖裁切或未通過目視驗收，不可自動載入"
+    "batch": "V8",
+    "verdict": "預覽可用",
+    "reason": "左右接續自然；跟著前景（車站、交通工具）同速移動",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "road": {
@@ -189,8 +192,8 @@
   },
   "rail": {
    "category": "tracks",
-   "src": null,
-   "status": "redo",
+   "src": "tracks/rail.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": true,
    "size": [
@@ -198,9 +201,10 @@
     120
    ],
    "audit": {
-    "batch": "V7",
-    "verdict": "待重製（review-only）",
-    "reason": "V3 來源；實際 [1200, 120]；組圖裁切或未通過目視驗收，不可自動載入"
+    "batch": "V8",
+    "verdict": "需要調整（缺碎石底）",
+    "reason": "左右接續自然；沒有碎石道床，暫時以 CSS 在下方補一條灰褐色碎石帶",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "runway": {
@@ -227,8 +231,8 @@
   },
   "bicycle": {
    "category": "vehicles",
-   "src": null,
-   "status": "redo",
+   "src": "vehicles/bicycle.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": false,
    "size": [
@@ -236,9 +240,10 @@
     360
    ],
    "audit": {
-    "batch": "V7",
-    "verdict": "待重製（review-only）",
-    "reason": "V3 來源；實際 [480, 360]；組圖裁切或未通過目視驗收，不可自動載入"
+    "batch": "V8",
+    "verdict": "需要調整（顏色）",
+    "reason": "透明乾淨、面向右；腳踏車是綠色，不是規格的紅色；輪子是圖片的一部分，不會轉動",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "car": {
@@ -254,8 +259,8 @@
   },
   "train-engine": {
    "category": "vehicles",
-   "src": null,
-   "status": "redo",
+   "src": "vehicles/train-engine.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": false,
    "size": [
@@ -263,15 +268,16 @@
     360
    ],
    "audit": {
-    "batch": "V7",
-    "verdict": "待重製（review-only）",
-    "reason": "V3 來源；實際 [560, 360]；組圖裁切或未通過目視驗收，不可自動載入"
+    "batch": "V8",
+    "verdict": "預覽可用",
+    "reason": "透明乾淨、面向右、不含煙與車廂",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "train-carriage": {
    "category": "vehicles",
-   "src": null,
-   "status": "redo",
+   "src": "vehicles/train-carriage.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": false,
    "size": [
@@ -279,15 +285,16 @@
     300
    ],
    "audit": {
-    "batch": "V7",
-    "verdict": "待重製（review-only）",
-    "reason": "V3 來源；實際 [420, 300]；組圖裁切或未通過目視驗收，不可自動載入"
+    "batch": "V8",
+    "verdict": "預覽可用",
+    "reason": "獨立車廂；與火車頭以連結器相接，輪底對齊",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "train-smoke": {
    "category": "vehicles",
-   "src": null,
-   "status": "redo",
+   "src": "vehicles/train-smoke.webp",
+   "status": "preview",
    "transparent": true,
    "tileX": false,
    "size": [
@@ -295,9 +302,10 @@
     200
    ],
    "audit": {
-    "batch": "V7",
-    "verdict": "待重製（review-only）",
-    "reason": "V3 來源；實際 [300, 200]；組圖裁切或未通過目視驗收，不可自動載入"
+    "batch": "V8",
+    "verdict": "預覽可用（暫用）",
+    "reason": "程式繪製的柔霧蒸汽，不是水彩原圖；從煙囪往左上飄散並淡出",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "hsr-head": {

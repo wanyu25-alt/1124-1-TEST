@@ -186,3 +186,49 @@ body.th-nature.nj-confetti-1 .arbx .arrinfo h1::after{margin-left:.25em;transfor
 @keyframes njpop2{from{opacity:0;transform:scaleX(-1) scale(.4)}to{opacity:1;transform:scaleX(-1) scale(1)}}
 @media (prefers-reduced-motion:reduce){body.th-nature .arbx .arrinfo h1::before,body.th-nature .arbx .arrinfo h1::after{animation:none}}
 body.th-nature.noanim .arbx .arrinfo h1::before,body.th-nature.noanim .arbx .arrinfo h1::after{animation:none}
+/* ===== 第五階段（v22.6.11）：V8 腳踏車與火車的背景、路面、交通工具 =====
+   每條規則都要求 body 已有對應的 nj-<id>（圖片載入成功）才生效；否則沿用原本 SVG。 */
+/* 背景：遠景＝第 0 層、中景＝第 2 層；第 1、3 層與路邊 Emoji 隱藏 */
+body.th-nature.nj-bike-far #scene[data-th=bike] .lay[data-i="0"]{background-image:var(--nj-img-bike-far)!important;height:52%!important;bottom:24%!important;filter:none}
+body.th-nature.nj-train-far #scene[data-th=train] .lay[data-i="0"]{background-image:var(--nj-img-train-far)!important;height:52%!important;bottom:22%!important;filter:none}
+body.th-nature.nj-bike-far #scene[data-th=bike] .lay[data-i="1"],body.th-nature.nj-train-far #scene[data-th=train] .lay[data-i="1"]{display:none}
+body.th-nature.nj-bike-mid #scene[data-th=bike] .lay[data-i="2"]{background-image:var(--nj-img-bike-mid)!important;height:34%!important;bottom:14%!important;filter:none}
+body.th-nature.nj-train-mid #scene[data-th=train] .lay[data-i="2"]{background-image:var(--nj-img-train-mid)!important;height:40%!important;bottom:14%!important;filter:none}
+body.th-nature.nj-bike-mid #scene[data-th=bike] .lay[data-i="3"],body.th-nature.nj-train-mid #scene[data-th=train] .lay[data-i="3"]{display:none}
+body.th-nature.nj-bike-mid #scene[data-th=bike] .bg1,body.th-nature.nj-train-mid #scene[data-th=train] .bg1{display:none}
+/* 路面：跟前景同速（在 #strip 裡） */
+body.th-nature.nj-path #scene[data-th=bike] #rail{background:var(--nj-img-path) 0 0/auto 100% repeat-x;height:20%;bottom:2%;border-radius:0}
+body.th-nature.nj-rail #scene[data-th=train] #rail{background:var(--nj-img-rail) 0 0/auto 100% repeat-x,linear-gradient(transparent 55%,#9b8f80 55%,#86796a) 0 0/100% 100%;height:15%;bottom:4%;border-radius:0}
+body.th-nature.nj-rail #scene[data-th=train] #rail2{display:none}
+/* 交通工具：圖片載入成功才隱藏原本 SVG */
+.njv{display:none;line-height:0;pointer-events:none}
+#train .njv{--vu:var(--t)}
+body.th-nature.nj-bicycle #scene[data-th=bike] #train>.vh,body.th-nature.nj-bicycle .arrsc.v-bike .vv>.vh{display:none}
+body.th-nature.nj-bicycle #scene[data-th=bike] .njv-bike,body.th-nature.nj-bicycle .arrsc.v-bike .njv-bike{display:block}
+body.th-nature.nj-train-engine.nj-train-carriage #scene[data-th=train] #train>.vh,body.th-nature.nj-train-engine.nj-train-carriage .arrsc.v-train .vv>.vh{display:none}
+body.th-nature.nj-train-engine.nj-train-carriage #scene[data-th=train] .njv-train,body.th-nature.nj-train-engine.nj-train-carriage .arrsc.v-train .njv-train{display:flex}
+body.th-nature.nj-path #scene[data-th=bike] #train{bottom:7%}
+body.th-nature.nj-rail #scene[data-th=train] #train{bottom:13%}
+.njv-bike .njb{height:calc(var(--vu)*2.35);width:auto;display:block;transform:translateY(1.4%)}
+.njv-train{align-items:flex-end}
+.njv-train .njc{height:calc(var(--vu)*1.6);width:auto;display:block;transform:translateY(6%)}
+.njv-train .njew{position:relative;display:block;margin-left:calc(var(--vu)*-.14)}
+.njv-train .njen{position:relative;z-index:1;height:calc(var(--vu)*2.05);width:auto;display:block;transform:translateY(1.4%)}
+/* 蒸汽：從煙囪（火車頭寬 80%、高 3% 處）往左上飄散並淡出；兩團交錯，讓煙不間斷 */
+.njv-train .njs{position:absolute;left:31%;top:-52%;width:60%;filter:brightness(.94) drop-shadow(0 0 2px rgba(80,80,80,.45));height:auto;opacity:0;transform-origin:86% 86%;display:none}
+body.th-nature.nj-train-smoke .njv-train .njs{display:block}
+body.th-nature.ig #scene .njv-train .njs,.arrsc .njv-train .njs{animation:njsmoke 2.8s ease-out infinite}
+body.th-nature.ig #scene .njv-train .njs2,.arrsc .njv-train .njs2{animation-delay:-1.4s}
+#train.mv .njv-train .njs{animation-duration:1.6s}
+@keyframes njsmoke{0%{opacity:0;transform:translate(0,0) scale(.45)}15%{opacity:.95}100%{opacity:0;transform:translate(-28%,-34%) scale(1.15)}}
+/* 前進時車身輕輕上下（輪子是圖片的一部分，不轉動） */
+body.th-nature #train.mv .njv{animation:njbob calc(var(--spd,1)*.45s) ease-in-out infinite alternate}
+@keyframes njbob{from{transform:translateY(0)}to{transform:translateY(-1.5px)}}
+/* 減少動態／關閉動畫：蒸汽靜止（淡淡一團），車身不晃 */
+@media (prefers-reduced-motion:reduce){body.th-nature .njv-train .njs{animation:none!important}body.th-nature .njv-train .njs1{opacity:.55;transform:scale(.8)}body.th-nature #train.mv .njv{animation:none}}
+body.th-nature.noanim .njv-train .njs{animation:none!important}body.th-nature.noanim .njv-train .njs1{opacity:.55;transform:scale(.8)}body.th-nature.noanim #train.mv .njv{animation:none}
+/* 車站月台：配合新的路面高度 */
+body.th-nature.nj-path #scene[data-th=bike] .stn{bottom:21%}
+body.th-nature.nj-path #scene[data-th=bike] .stn .pl{height:calc(var(--t)*.16);background:#C9A877;border-radius:6px;opacity:.9}
+body.th-nature.nj-rail #scene[data-th=train] .stn{bottom:18%}
+body.th-nature.nj-rail #scene[data-th=train] .stn .pl{height:calc(var(--t)*.3);background:linear-gradient(#EFE4CC,#D9C7A3);border-top:3px solid #C9A877;border-radius:3px 3px 0 0}

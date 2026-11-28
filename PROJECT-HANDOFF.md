@@ -5,7 +5,20 @@
 > **重要教訓**：增量包必須以 GitHub 實際提交為基準（不是舊 ZIP）；交付前比對校驗碼；部署後用 Console `APP.build+' '+APP.id` 確認版本。教師以 GitHub 網頁版「Add file → Upload files」上傳，**只能拖入檔案本身，不能拖整個資料夾**（曾因此產生子資料夾 vocabulary-express-v22_2-patch／v22_3-patch，待刪除）。
 > 新對話請提供：GitHub 目前的實際檔案（或最新完整網站）＋本文件＋DEVELOPMENT-ROADMAP.md。
 
-## 0-R. 美術改版第四階段：V7 素材驗收與整合（最新，v22.6.10，建置 20261128-NJ4，未推送）
+## 0-S. 美術改版第五階段：V8 腳踏車與火車素材（最新，v22.6.11，建置 20261128-NJ5，未推送）
+- P44（P43 之後）`NJV`：
+  - `NJV.F`：每種交通工具各圖層的視差速度。
+  - `NJV.html(k)`：交通工具的圖片標記，只在主題開啟且 manifest 有 src 時產生。
+  - `NJV.tag()`：在 `buildStrip` 之後執行，負責圖層編號與速度，並插入 `.njv`。
+  - `NJV.refresh()`：設 `SC.th=null` 後呼叫 `scene()`，重建場景。
+- 圖層對應（LAYERS 的索引）：0 → 遠景、2 → 中景；1、3 隱藏。只有 bike 和 train 有新圖，其他交通工具不變。
+- 火車 DOM：`.njv-train`（flex）裡面依序是 `.njc` 車廂、`.njew`（`.njs1`、`.njs2` 蒸汽，`.njen` 火車頭）。
+  - 輪底對齊：火車頭 `translateY(1.4%)`、車廂 `translateY(6%)`。
+  - 煙囪位置：火車頭寬 80%、高 3%。
+- 新素材是 WebP：`backgrounds/{bike,train}-{far,mid}.webp`、`tracks/{path,rail}.webp`、`vehicles/*.webp`。
+- 要新增汽車、高鐵、飛機時：在 `NJV.F` 加速度、在 `NJV.html` 加車體、在 theme.css 依同樣規則加 `data-th=` 樣式。
+
+## 0-R. 美術改版第四階段：V7 素材驗收與整合（v22.6.10，建置 20261128-NJ4，已推送 7136b7d）
 - P43（P42 之後）`NJI`：
   - `NJI.MAP`：Emoji 對應圖示 ID；`r:` 開頭的是獎勵圖。
   - `NJI.TXT`：用文字對應圖示，例如「進入這一站」對應 next。
