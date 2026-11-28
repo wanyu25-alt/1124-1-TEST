@@ -167,3 +167,22 @@ body.th-nature.nj-sky:not(.ig) #stu:has(.hm3){background:linear-gradient(#F8F5EB
 body.th-nature.nj-sky.noanim #scene{transition:none}
 /* 過關畫面（完成旅程）：完整場景插圖 countryside（只用在這裡，不是視差圖層；載入失敗時沿用上面的天空或原本漸層） */
 body.th-nature.nj-scene-countryside .arrsc{background:var(--nj-img-scene-countryside) center 70%/cover no-repeat}
+/* ===== 第四階段（v22.6.10）：V7 功能圖示與獎勵圖 ===== */
+/* 功能圖示：行內 SVG，顏色跟隨按鈕文字；原本的 Emoji 隱藏但保留在文字中 */
+body.th-nature .nji{width:1.2em;height:1.2em;vertical-align:-.22em;stroke-width:10;margin-right:.32em;color:inherit;flex:none;display:inline-block}
+body.th-nature .nje{display:none}
+body.th-nature .njr{height:1.7em;width:auto;vertical-align:-.38em;margin-right:.3em}
+body.th-nature .toast .njr{height:1.9em;vertical-align:-.55em}
+/* 笑臉星星：答對時飛出的星星、過關時飛向計數器的星星（只換外觀，動畫時間不變） */
+body.th-nature.nj-star-smile .star{width:34px;height:34px;overflow:hidden;text-indent:200%;white-space:nowrap;background:var(--nj-img-star-smile) center/contain no-repeat}
+body.th-nature.nj-star-smile .fs{width:28px;height:28px;overflow:hidden;text-indent:200%;white-space:nowrap;background:var(--nj-img-star-smile) center/contain no-repeat}
+/* 過關畫面：上緣三角旗、標題兩側彩帶（彩帶有淡白霧邊，只放在奶油白卡片上） */
+body.th-nature.nj-bunting .arbx{position:relative}
+body.th-nature.nj-bunting .arbx::before{content:'';position:absolute;left:12%;right:12%;top:-16px;height:54px;background:var(--nj-img-bunting) center top/contain no-repeat;z-index:8;pointer-events:none}
+body.th-nature.nj-confetti-1 .arbx .arrinfo h1::before,body.th-nature.nj-confetti-1 .arbx .arrinfo h1::after{content:'';display:inline-block;width:1.6em;height:1.6em;vertical-align:-.45em;background:var(--nj-img-confetti-1) center/contain no-repeat;animation:njpop .7s ease-out both}
+body.th-nature.nj-confetti-1 .arbx .arrinfo h1::before{margin-right:.25em}
+body.th-nature.nj-confetti-1 .arbx .arrinfo h1::after{margin-left:.25em;transform:scaleX(-1);animation-name:njpop2}
+@keyframes njpop{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:scale(1)}}
+@keyframes njpop2{from{opacity:0;transform:scaleX(-1) scale(.4)}to{opacity:1;transform:scaleX(-1) scale(1)}}
+@media (prefers-reduced-motion:reduce){body.th-nature .arbx .arrinfo h1::before,body.th-nature .arbx .arrinfo h1::after{animation:none}}
+body.th-nature.noanim .arbx .arrinfo h1::before,body.th-nature.noanim .arbx .arrinfo h1::after{animation:none}

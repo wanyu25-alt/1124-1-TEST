@@ -5,7 +5,20 @@
 > **重要教訓**：增量包必須以 GitHub 實際提交為基準（不是舊 ZIP）；交付前比對校驗碼；部署後用 Console `APP.build+' '+APP.id` 確認版本。教師以 GitHub 網頁版「Add file → Upload files」上傳，**只能拖入檔案本身，不能拖整個資料夾**（曾因此產生子資料夾 vocabulary-express-v22_2-patch／v22_3-patch，待刪除）。
 > 新對話請提供：GitHub 目前的實際檔案（或最新完整網站）＋本文件＋DEVELOPMENT-ROADMAP.md。
 
-## 0-Q. 美術改版第三階段：V3 審核版素材（最新，v22.6.9，建置 20261128-NJ3，未推送）
+## 0-R. 美術改版第四階段：V7 素材驗收與整合（最新，v22.6.10，建置 20261128-NJ4，未推送）
+- P43（P42 之後）`NJI`：
+  - `NJI.MAP`：Emoji 對應圖示 ID；`r:` 開頭的是獎勵圖。
+  - `NJI.TXT`：用文字對應圖示，例如「進入這一站」對應 next。
+  - `NJI.SEL`：要處理的範圍是 `nav button`、`#stu button`、`.ov button`、`.toast`，排除 `#tch`。
+  - `NJI.one(btn)`：把開頭的 Emoji 換成 `<svg class="nji">` 加上 `<span class="nje">`（原 Emoji，隱藏）。
+  - `NJI.undo()`：還原。
+  - `NJI.safe()`：過濾不安全的 SVG。
+  - `NJI.REW` 加進 `NJA.IDS`，所以每張獎勵圖都有 `body.nj-<id>` 和 `--nj-img-<id>`。
+- `theme.css` 第四階段區段：`.nji`、`.nje`、`.njr`、`.star`、`.fs`（star-smile）、`.arbx::before`（bunting）、`.arrinfo h1::before`／`::after`（confetti-1）。
+- 新增素材：`icons/*.svg`（12 個）、`rewards/{badge,bunting,confetti-1,star-smile,trophy}.png`。
+- 剩餘素材清單：`THEME-NATURE-STAGE4-REPORT.md` 第 5 節。
+
+## 0-Q. 美術改版第三階段：V3 審核版素材（v22.6.9，建置 20261128-NJ3，已推送 ed8c758）
 - P42（P41 之後）`NJA`：
   - `NJA.IDS=['sky','scene-countryside']`。`NJA.img(id)` 用 `THEME.src` 取得網址，預先載入圖片。
   - 成功後在 body 設定 `--nj-img-<id>`（絕對網址，避免 CSS 變數相對路徑問題），並加上 class `nj-<id>`。

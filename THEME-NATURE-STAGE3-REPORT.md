@@ -50,39 +50,13 @@
 
 **老師已同意（2026-11-28）**：`countryside.png` 轉成 `scenes/countryside.jpg`（1600×533，261 KB），在索引中標為 `scene-countryside`，狀態「預覽可用」，**只用在過關畫面**，不當視差圖層。
 
-## 6. 剩餘需要重新製作的素材清單
-規格見 `THEME-NATURE-STAGE1-REPORT.md` 第 7 節：
-- 透明背景 PNG、圖中不要有文字、交通工具面向右邊。
-- **每張都要單獨生成**，不能從組圖裁切；要達到原生解析度。
+## 6. 剩餘需要重新製作的素材清單（v22.6.10 已更新）
+V7 素材包驗收後，以下素材**已經通過，從清單移除**：
+- 12 個功能圖示：play、listen、hint、retry、home、settings、mic、star、back、skip、adult-help、next。
+- 獎勵圖：badge、trophy、star-smile、bunting。
+- confetti-1 是預覽可用（限淺色底），建議之後重製。
 
-### A. 第一批優先 18 張（做完就能換上首頁、腳踏車、火車、過關畫面）
-| 狀態 | 素材 |
-|---|---|
-| ✅ 預覽可用（之後最好重新生成原生 2400 寬） | sky |
-| ❌ 缺少 | train-far（2400×400）、train-mid（2400×300） |
-| 🔁 待重製 | bike-far（2400×400）、bike-mid（2400×300）、path（1200×120）、rail（1200×120） |
-| 🔁 待重製 | bicycle（480×360）、train-engine（560×360）、train-carriage（420×300） |
-| 🔁 待重製 | kid-wave（320×420）、conductor-flag（320×440） |
-| 🔁 待重製 | rabbit、snail、bird（各 240×240） |
-| 🔁 待重製 | star（200×200）、bunting（800×200）、badge（300×360） |
-
-### B. 素材包裡有、但同樣要重製的（第二批）
-- train-smoke（300×200）
-- dog、cat、hedgehog、squirrel（各 240×240）
-- tree、tree-blossom（各 360×440）
-- fence（480×180）、signpost（240×320）、house、station（各 520×400）、lamp（160×320）
-- trophy（300×340）
-
-### C. 還沒提供的（第三批以後）
-- 背景：car-far／car-mid、hsr-far／hsr-mid、plane-far／plane-mid。
-- 道路：road、runway、viaduct。
-- 交通工具：car、hsr-head、hsr-car、airplane。
-- 人物：kid-suitcase、kid-binoculars、kid-jump、kid-ticket、kid-bench、kid-peek。
-- 動物：butterfly、duck、frog、rabbit-hop、bird-fly、cat-peek。
-- 裝飾：pine、flower-bush、flowers-small、grass-tuft、stump、mailbox。
-- 獎勵：star-smile、confetti-1～4。
-- 圖示：11 個，各 128×128，第 5 階段才需要。
-- 紙張紋理：paper（512×512）。
+**最新的完整清單**（尺寸、透明需求、使用位置）請看 `THEME-NATURE-STAGE4-REPORT.md` 第 5 節。
 
 ## 7. 老師驗收步驟（上傳後）
 1. 先用一般網址打開網站，確認畫面和以前一模一樣。

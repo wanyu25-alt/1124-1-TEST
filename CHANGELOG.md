@@ -1,4 +1,28 @@
-# v22.6.9（建置 20261128-NJ3）｜美術改版第三階段：V3 審核版素材（未推送）
+# v22.6.10（建置 20261128-NJ4）｜美術改版第四階段：V7 素材驗收與整合（未推送）
+- 驗收 V7 素材包：
+  - 12 個 SVG 功能圖示全部通過（status ready）。
+  - 獎勵圖 badge、trophy、star-smile、bunting 通過（ready）。
+  - confetti-1 有白色霧邊，限淺色底使用（preview）。
+- P43 `NJI`（只在 `?theme=nature`）：
+  - 學生端按鈕開頭的 Emoji 包進隱藏 span（textContent 不變），前面插入行內 SVG 圖示，顏色跟隨文字。
+  - 🎖 換成徽章圖，🏆 換成獎盃圖。
+  - 後台不加。
+  - 用 MutationObserver 處理新出現的按鈕。
+  - 關閉預覽時完全還原；載入失敗時沿用 Emoji。
+  - SVG 只接受沒有 script、事件、連結的內容。
+- `theme.css`：
+  - 圖示樣式，線條加粗為 10。
+  - 笑臉星星取代答對飛出的星星（`.star`）和過關飛出的星星（`.fs`）。
+  - 過關卡片上緣三角旗、標題兩側彩帶（有放大動畫，減少動態時不播放）。
+- `manifest.json`：
+  - 共 99 個 ID：ready 16、preview 3、redo 46、missing 2、pending 32。
+  - 原 `star` 改為圖示，新增 `reward-star`（待重製）。
+  - review-only 的 V4 裝飾記為 redo。
+  - 新增 `manifest-v7-audit.json`。
+- 沒有使用 review-only、originals、scene-references；sky.jpg 與 countryside.jpg 沒有被覆蓋。
+- 計分、動畫時間、語音、學習紀錄、預設畫面都不變。
+
+# v22.6.9（建置 20261128-NJ3）｜美術改版第三階段：V3 審核版素材（已推送 ed8c758）
 - 依 V3 審核版素材包規定，只加入 1 張「預覽可用」圖片：`assets/themes/nature-journey/backgrounds/sky.jpg`。原始 PNG 1.6 MB 轉成 JPEG，尺寸 2400×600 不變，檔案 252 KB。
 - 只在 `?theme=nature` 預覽時使用：
   - 首頁上方天空帶。

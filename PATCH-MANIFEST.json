@@ -1,45 +1,120 @@
 {
  "schemaVersion": 1,
  "project": "詞彙特快車 Vocabulary Express",
- "batch": "NJ-3",
- "fromVersion": "v22.6.8",
- "toVersion": "v22.6.9",
- "buildId": "20261128-NJ3",
+ "batch": "NJ-4",
+ "fromVersion": "v22.6.9",
+ "toVersion": "v22.6.10",
+ "buildId": "20261128-NJ4",
  "base": {
   "github": "wanyu25-alt/1124-1-TEST",
-  "commit": "788da6312fa3c5fa08fd6d72b0eaecc1f7ec1667",
-  "indexSha256": "3f78bff00df7ab8fcad0abf3a88a88c7055e96196ca415b40c7af198b4eb05ab",
+  "commit": "ed8c7588d6ba6b23c92f6f6089fd4f11aea745dd",
+  "indexSha256": "cdb0ea8ea7db283145a7acbe8e0ab4c48cbb301db30ee136a767630e8dfb7ec0",
   "note": "直接套用於 GitHub 目前根目錄（v22.6.6，已部署）"
  },
  "dataMigration": {
   "formatChange": false,
-  "notes": "沒有資料遷移；預覽主題接上天空圖（只在 ?theme=nature）"
+  "notes": "沒有資料遷移；預覽主題接上 V7 圖示與獎勵圖（只在 ?theme=nature）"
  },
  "A_deploy": {
   "folder": "1_upload-to-github-root",
   "overwrite": [
    {
     "path": "index.html",
-    "sha256": "cdb0ea8ea7db283145a7acbe8e0ab4c48cbb301db30ee136a767630e8dfb7ec0",
-    "bytes": 1089490,
-    "previousSha256": "3f78bff00df7ab8fcad0abf3a88a88c7055e96196ca415b40c7af198b4eb05ab"
+    "sha256": "ec2cf3755bf89d3bb4962ed8f17bbe9063145e1294f2cd9ad62a8c23fe47767b",
+    "bytes": 1093198,
+    "previousSha256": "cdb0ea8ea7db283145a7acbe8e0ab4c48cbb301db30ee136a767630e8dfb7ec0"
    }
   ],
   "addTheme": [
    {
-    "path": "assets/themes/nature-journey/backgrounds/sky.jpg",
-    "sha256": "e6315d1c315ba1d5e8652f9ba2d179049e3443b835b31b8732033bda5bdb7e72",
-    "bytes": 252003
+    "path": "assets/themes/nature-journey/icons/adult-help.svg",
+    "sha256": "b9faf840586fb1afd8ddb2774d73c9b98a483c015367ca9988b866c7fad3e134",
+    "bytes": 418
    },
    {
-    "path": "assets/themes/nature-journey/manifest-batch-audited.json",
-    "sha256": "eb22dd3de61dd735b65b2b480e3ee9f89c73bb6a77523a88c9c9c2737d4fec00",
-    "bytes": 376
+    "path": "assets/themes/nature-journey/icons/back.svg",
+    "sha256": "526af16c15cae7e9f4f66687a126e49b82c99b86121934b0fa5622b8cf02395f",
+    "bytes": 261
    },
    {
-    "path": "assets/themes/nature-journey/scenes/countryside.jpg",
-    "sha256": "9949580b43f2bc5a0bc64dc166770626307420e8c21400b35d3d638d0533c766",
-    "bytes": 260705
+    "path": "assets/themes/nature-journey/icons/hint.svg",
+    "sha256": "f73a8dfd80595811e91120167db60a6019ecd930dbd3ab75af74a0ceb76eb4c9",
+    "bytes": 421
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/home.svg",
+    "sha256": "8ccbe9cc76455c2dd1c4d9f9c84c53bc168702a30023107c54d07c6721db7f50",
+    "bytes": 372
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/listen.svg",
+    "sha256": "8187d43f9b600f87417ab758753eff1df0bcd02e1c332783b348ef1f2aa2bb2f",
+    "bytes": 364
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/mic.svg",
+    "sha256": "86f44f6706342c5ce18e6209a8e01499c490554fe10ad7e80711d1fa00b81de9",
+    "bytes": 348
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/next.svg",
+    "sha256": "1e9249341e49a3ecbbb64a19f498daca3b676921def059e5cef974c26ddc3f0b",
+    "bytes": 262
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/play.svg",
+    "sha256": "59150a835e688330d65efdeb64ddae11e65b936b21f9a5d11bc5a1b38aecd9ea",
+    "bytes": 283
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/retry.svg",
+    "sha256": "e6b8444ba870c1cbe68bdd9255e0839a67b773a6a41d3f72b4cec4d113513da3",
+    "bytes": 304
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/settings.svg",
+    "sha256": "b9675c4d0602f6adda74025445229126d835a13edc627ab0354079e2c3ba8381",
+    "bytes": 432
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/skip.svg",
+    "sha256": "68e6e224cd78e55bc16a68c9a320d94e474d1f96c5b5eacd8fcd4f77ac0b4313",
+    "bytes": 295
+   },
+   {
+    "path": "assets/themes/nature-journey/icons/star.svg",
+    "sha256": "5b176c043cb88271fd3b928ee8c7bf4e5ad1d31c877fd5274e39467b76536a37",
+    "bytes": 383
+   },
+   {
+    "path": "assets/themes/nature-journey/manifest-v7-audit.json",
+    "sha256": "18ed669bb3dfc1d825b06f9c66e32e1a58fe14f0914a0c35dad8f9756d3c6524",
+    "bytes": 36714
+   },
+   {
+    "path": "assets/themes/nature-journey/rewards/badge.png",
+    "sha256": "c0a00d43857bfd75ad6c55d6589c96bef6d000c60badfa02cf6169b87e4a3f85",
+    "bytes": 179675
+   },
+   {
+    "path": "assets/themes/nature-journey/rewards/bunting.png",
+    "sha256": "bc9837d84af696bc98ea4eda784f7faab230e5fa217035fd59ba2eb494d94bbe",
+    "bytes": 103171
+   },
+   {
+    "path": "assets/themes/nature-journey/rewards/confetti-1.png",
+    "sha256": "4fb729d3e180bba6f9d4f8d5e9e68cd474b0e3776e174830ea8893d50b5a4464",
+    "bytes": 91521
+   },
+   {
+    "path": "assets/themes/nature-journey/rewards/star-smile.png",
+    "sha256": "4e21eb4a20b7fe7cb370394655d7558cbee5a6f07218c36d4b6100b212ff9d18",
+    "bytes": 39574
+   },
+   {
+    "path": "assets/themes/nature-journey/rewards/trophy.png",
+    "sha256": "cebb8becdaca927b301f280a9952b9ad94becc1846cbbbdc3d4840f6b65b9e2c",
+    "bytes": 107235
    }
   ],
   "addVoiceTts": "0 個 m4a（聽句子說詞問句）"
@@ -49,63 +124,75 @@
   "overwrite": [
    {
     "path": "CHANGELOG.md",
-    "sha256": "5ce97f7800f6cab3533628915a4cdc943d41bfe0329fe0656e43b1dccada97ac",
-    "bytes": 93408,
-    "previousSha256": "55d34f8d901b52cf29c45079ac01a5e8ff5332299b49f172b28b35dde75d8d31"
+    "sha256": "7fdc19ae90bcdcb1c76a86011d0b1176e1aa931c3061b674030f98487886a12c",
+    "bytes": 94866,
+    "previousSha256": "5ce97f7800f6cab3533628915a4cdc943d41bfe0329fe0656e43b1dccada97ac"
    },
    {
     "path": "DEVELOPMENT-ROADMAP.md",
-    "sha256": "a1b3770e6d246bab63be417c19ae2a25872f752fae6b2ac7ddddfd7ec0e2cb3c",
-    "bytes": 13622,
-    "previousSha256": "60476decc91fcff75b43b6a48d111595e19a99a8d918e31b3adedc82b84d0318"
+    "sha256": "030e780b08a7be3c4bbe7bc812b41250a8320b5f9a36b0b86c34121f877b6588",
+    "bytes": 13867,
+    "previousSha256": "a1b3770e6d246bab63be417c19ae2a25872f752fae6b2ac7ddddfd7ec0e2cb3c"
    },
    {
     "path": "PATCH-MANIFEST.json",
     "sha256": "（本檔案，不自我校驗）",
-    "bytes": 3777,
-    "previousSha256": "aca8af986454406b00f5439e722098154a5906efc6cfd4dfd0d37ac0919efdab"
+    "bytes": 4207,
+    "previousSha256": "8b0552c757048f0c72f2115ddfa0a3ff888ba8248b15803e3987a904b39434dc"
    },
    {
     "path": "PATCH-README.md",
-    "sha256": "fa69e5de9946a2057754dad4eaa1ddfebee1de4c8836483805b465565ea41975",
-    "bytes": 1604,
-    "previousSha256": "812301b6c5f277f45108e120b67cc2514c8827e7bb58f0400c17f5a62dcc1524"
+    "sha256": "2291696aead67d3cdda00941e929dd9c8c989b5c8cb0bd0903754ab65f26417f",
+    "bytes": 1312,
+    "previousSha256": "fa69e5de9946a2057754dad4eaa1ddfebee1de4c8836483805b465565ea41975"
    },
    {
     "path": "PROJECT-HANDOFF.md",
-    "sha256": "6cc8821363cfa273e43c2f39f8a218b0800b447b1009c10dc35cba5e185a9716",
-    "bytes": 39774,
-    "previousSha256": "a110ca87d626e8a8e3a75c99d263da3d251c9949630294baf0e5a710b674622b"
+    "sha256": "d7cbc327df597065e706638b6239a1422fe8e07c13a5e28fdd991326678cfcbd",
+    "bytes": 40835,
+    "previousSha256": "6cc8821363cfa273e43c2f39f8a218b0800b447b1009c10dc35cba5e185a9716"
+   },
+   {
+    "path": "THEME-NATURE-STAGE3-REPORT.md",
+    "sha256": "b6a5ec61fa15859b5f674b677a05f65bc80a6eb48341a90241bb7288aadc5870",
+    "bytes": 5264,
+    "previousSha256": "6f3aa30ae4f176596424b7472f73b12b7b4387bba93b88794329dcef7102e5b3"
    },
    {
     "path": "tests/e2e/batch05-lang.js",
-    "sha256": "d7ce58821ebdce6af18bd9878bc1cac4ecd284bcea6e21e77f9991f937755106",
-    "bytes": 14360,
-    "previousSha256": "f4963a46e24abb1c6647b7395d8e73960c55077e16326b10b023706541de0587"
+    "sha256": "383e7d71e590bd28fe582d6fc8a86fdc2639d67d6412753f3a50a83ff4f5d85d",
+    "bytes": 14362,
+    "previousSha256": "d7ce58821ebdce6af18bd9878bc1cac4ecd284bcea6e21e77f9991f937755106"
    },
    {
     "path": "tests/e2e/theme-nature-preview.js",
-    "sha256": "1643a82e24ea9eb985c339900877dce2e861300d9fabc612693410e10a5e8312",
-    "bytes": 7978,
-    "previousSha256": "31af9627441a50042863b6cdb8d234da6e32e72239b25c9faa6fbd3d68fc48d0"
+    "sha256": "3f9b5c8a563ceee98292fd258f41d928e72b6fa7b87cdd8200c466d1187cc06c",
+    "bytes": 7988,
+    "previousSha256": "1643a82e24ea9eb985c339900877dce2e861300d9fabc612693410e10a5e8312"
+   },
+   {
+    "path": "tests/e2e/theme-nature-stage3.js",
+    "sha256": "e34e81dc933d8654655617bb51eed4d74a141d0b8ebe27c993f9015476e8ce0c",
+    "bytes": 7767,
+    "previousSha256": "37c197a6977e12972192d3f438844929a2e938c4f0c7767044ff7a5c3cdde962"
    },
    {
     "path": "tests/t230.js",
-    "sha256": "3c59ba66b9d5742cb937c7d4951d0e86d0094e037aed14c22cd9781265dbd422",
-    "bytes": 11537,
-    "previousSha256": "8098b29d42cdd581c550b07f6234d8c60dacdae1b3ae23e98153c2ee04b8aa63"
+    "sha256": "b1b25b75545f57bd63397e53dd6e53d99f6728fb39daa8598cfc40a051f86e28",
+    "bytes": 11538,
+    "previousSha256": "3c59ba66b9d5742cb937c7d4951d0e86d0094e037aed14c22cd9781265dbd422"
    }
   ],
   "add": [
    {
-    "path": "THEME-NATURE-STAGE3-REPORT.md",
-    "sha256": "6f3aa30ae4f176596424b7472f73b12b7b4387bba93b88794329dcef7102e5b3",
-    "bytes": 6632
+    "path": "THEME-NATURE-STAGE4-REPORT.md",
+    "sha256": "0c03d2bf499aadec372c8ee5485a4d8a6608fdd2de31e93f096f8a2518966322",
+    "bytes": 9721
    },
    {
-    "path": "tests/e2e/theme-nature-stage3.js",
-    "sha256": "37c197a6977e12972192d3f438844929a2e938c4f0c7767044ff7a5c3cdde962",
-    "bytes": 7664
+    "path": "tests/e2e/theme-nature-stage4.js",
+    "sha256": "e4fa58c3807ce1b8f8233d1efdeaaf9204a4a2001caede9970b817ec8780567d",
+    "bytes": 9264
    }
   ]
  },
@@ -121,7 +208,7 @@
  ],
  "tests": {
   "jsdom": "1821 通過／10 失敗（10 項與修改前相同）",
-  "e2e": "663 通過／0 失敗（含 theme-nature-stage3 13 項）",
+  "e2e": "678 通過／0 失敗（含 theme-nature-stage4 15 項）",
   "device": "待教師以 ?theme=nature 實看"
  },
  "deployed": "尚未推送"

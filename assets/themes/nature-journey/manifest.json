@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "themeId": "nature-journey",
  "name": "自然旅行繪本風",
- "stage": 3,
+ "stage": 4,
  "note": "素材索引。只有 status 為 ready（正式）或 preview（預覽可用，只在 ?theme=nature 生效）且有 src 的素材才會載入；其餘（pending 待製作、redo 待重製、missing 缺少）一律使用原本畫面（SVG 備援）。review-only 與 scene-references 的圖片不得加入本索引。規格見 THEME-NATURE-STAGE1-REPORT.md 第 7 節。",
  "assets": {
   "sky": {
@@ -39,10 +39,9 @@
     400
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 缺少透明分層。 無縫視覺未通過或未確認。",
-    "source": "2172×181"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [2400, 400]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "bike-mid": {
@@ -56,10 +55,9 @@
     300
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 缺少透明分層。 無縫視覺未通過或未確認。",
-    "source": "2172×179"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [2400, 300]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "car-far": {
@@ -173,10 +171,9 @@
     120
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 缺少透明分層。 無縫視覺未通過或未確認。",
-    "source": "2172×174"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [1200, 120]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "road": {
@@ -201,10 +198,9 @@
     120
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 無縫視覺未通過或未確認。",
-    "source": "1748×63"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [1200, 120]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "runway": {
@@ -240,10 +236,9 @@
     360
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "343×349"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [480, 360]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "car": {
@@ -268,10 +263,9 @@
     360
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "341×232"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [560, 360]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "train-carriage": {
@@ -285,10 +279,9 @@
     300
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "302×218"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [420, 300]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "train-smoke": {
@@ -302,10 +295,9 @@
     200
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "272×101"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [300, 200]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "hsr-head": {
@@ -352,10 +344,9 @@
     420
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "240×294"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [320, 420]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "kid-suitcase": {
@@ -424,10 +415,9 @@
     440
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "266×302"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [320, 440]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "kid-peek": {
@@ -452,10 +442,9 @@
     240
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "202×215"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [240, 240]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "snail": {
@@ -469,10 +458,9 @@
     240
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "215×153"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [240, 240]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "cat": {
@@ -486,10 +474,9 @@
     240
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "175×205"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [240, 240]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "dog": {
@@ -503,10 +490,9 @@
     240
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "185×205"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [240, 240]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "bird": {
@@ -520,10 +506,9 @@
     240
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "190×190"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [240, 240]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "hedgehog": {
@@ -537,10 +522,9 @@
     240
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "210×182"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [240, 240]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "squirrel": {
@@ -554,10 +538,9 @@
     240
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "215×205"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [240, 240]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "butterfly": {
@@ -637,10 +620,9 @@
     440
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 可見鄰近素材殘片。",
-    "source": "218×223"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [360, 440]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "tree-blossom": {
@@ -654,33 +636,42 @@
     440
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "187×210"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [360, 440]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "pine": {
    "category": "decorations",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": false,
    "size": [
     360,
     440
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [360, 440]；組圖裁切或未通過目視驗收，不可自動載入"
+   }
   },
   "flower-bush": {
    "category": "decorations",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": false,
    "size": [
     320,
     200
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [320, 200]；組圖裁切或未通過目視驗收，不可自動載入"
+   }
   },
   "flowers-small": {
    "category": "decorations",
@@ -696,13 +687,18 @@
   "grass-tuft": {
    "category": "decorations",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": false,
    "size": [
     320,
     200
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [320, 200]；組圖裁切或未通過目視驗收，不可自動載入"
+   }
   },
   "fence": {
    "category": "decorations",
@@ -715,10 +711,9 @@
     180
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 無縫視覺未通過或未確認。",
-    "source": "215×145"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [480, 180]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "signpost": {
@@ -732,10 +727,9 @@
     320
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 可見鄰近素材殘片。",
-    "source": "162×200"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [240, 320]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "house": {
@@ -749,10 +743,9 @@
     400
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 可見鄰近素材殘片。",
-    "source": "245×193"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [520, 400]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "station": {
@@ -766,10 +759,9 @@
     400
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "408×221"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V3 來源；實際 [520, 400]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "lamp": {
@@ -783,10 +775,9 @@
     320
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "96×225"
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [160, 320]；組圖裁切或未通過目視驗收，不可自動載入"
    }
   },
   "stump": {
@@ -811,38 +802,26 @@
     320
    ]
   },
-  "star": {
-   "category": "icons",
-   "src": null,
-   "status": "redo",
-   "transparent": true,
-   "tileX": false,
-   "size": [
-    128,
-    128
-   ],
-   "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "134×125"
-   }
-  },
   "star-smile": {
    "category": "rewards",
-   "src": null,
-   "status": "pending",
+   "src": "rewards/star-smile.png",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     200,
     200
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "200×200 獨立生成；透明邊緣乾淨；用於答對與過關時飛出的星星"
+   }
   },
   "badge": {
    "category": "rewards",
-   "src": null,
-   "status": "redo",
+   "src": "rewards/badge.png",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
@@ -850,16 +829,15 @@
     360
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "180×193"
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "300×360 獨立生成；透明邊緣乾淨；用於「抵達車站，獲得徽章」提示"
    }
   },
   "bunting": {
    "category": "rewards",
-   "src": null,
-   "status": "redo",
+   "src": "rewards/bunting.png",
+   "status": "ready",
    "transparent": true,
    "tileX": true,
    "size": [
@@ -867,22 +845,26 @@
     200
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。 無縫視覺未通過或未確認。",
-    "source": "337×125"
+    "batch": "V7",
+    "verdict": "通過（單張使用）",
+    "reason": "800×200；邊緣乾淨；左右無縫接續未驗證，所以只當單張使用，不重複拼接；用於過關畫面上緣"
    }
   },
   "confetti-1": {
    "category": "rewards",
-   "src": null,
-   "status": "pending",
+   "src": "rewards/confetti-1.png",
+   "status": "preview",
    "transparent": true,
    "tileX": false,
    "size": [
     300,
     300
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "預覽可用（限淺色底）",
+    "reason": "300×300；約 39% 半透明像素，深色底上可見白色霧邊；只用在過關卡片的奶油白底上。建議重製去除霧邊"
+   }
   },
   "confetti-2": {
    "category": "rewards",
@@ -919,8 +901,8 @@
   },
   "trophy": {
    "category": "rewards",
-   "src": null,
-   "status": "redo",
+   "src": "rewards/trophy.png",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
@@ -928,132 +910,186 @@
     340
    ],
    "audit": {
-    "batch": "V3-audited",
-    "verdict": "待重製",
-    "reason": "組圖裁切，原生解析度不足；不納入正式載入。",
-    "source": "172×170"
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "300×340 獨立生成；透明邊緣乾淨；用於「我的收藏」按鈕"
    }
   },
   "play": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/play.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "listen": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/listen.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "hint": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/hint.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "retry": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/retry.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "home": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/home.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "settings": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/settings.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "mic": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/mic.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "back": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/back.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "skip": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/skip.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "adult-help": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/adult-help.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "next": {
    "category": "icons",
-   "src": null,
-   "status": "pending",
+   "src": "icons/next.svg",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     128,
     128
-   ]
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
   },
   "paper": {
    "category": "ui",
@@ -1083,6 +1119,248 @@
    "productionApproved": false,
    "use": "arrival-only",
    "note": "V3 審核版 scene-references/countryside.png；老師 2026-11-28 同意只用在過關畫面（完成旅程）的小場景背景，不可當透明視差圖層。轉為 JPEG 1600×533。"
+  },
+  "star": {
+   "category": "icons",
+   "src": "icons/star.svg",
+   "status": "ready",
+   "transparent": true,
+   "size": [
+    128,
+    128
+   ],
+   "audit": {
+    "batch": "V7",
+    "verdict": "通過",
+    "reason": "V5 獨立向量圖示；128×128；無 script／外部連結；以 currentColor 跟隨按鈕文字色；Claude 目視驗收通過"
+   }
+  },
+  "reward-star": {
+   "category": "rewards",
+   "src": null,
+   "status": "redo",
+   "transparent": true,
+   "size": [
+    200,
+    200
+   ],
+   "note": "無臉的一般星星；V4 review-only/rewards/star.png 為組圖裁切（86.55% 透明，星星太小），待重製"
+  },
+  "backpack-blue": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [189, 173]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "bench": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [223, 132]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "birdhouse": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [139, 172]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "flower-bush-blue": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [191, 135]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "flower-bush-pink": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [185, 119]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "guardrail": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [249, 150]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "map": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [233, 166]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "picnic-table": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [262, 126]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "stone-bridge": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [368, 141]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "suitcase-yellow": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [187, 151]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "ticket-plane": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [212, 130]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "ticket-train": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [217, 128]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "traffic-cone": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [119, 125]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "traffic-light": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [91, 210]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "windsock": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [182, 194]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "wood-bridge": {
+   "category": "decorations",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [308, 139]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "gift": {
+   "category": "rewards",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [152, 143]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "treasure-chest": {
+   "category": "rewards",
+   "src": null,
+   "transparent": true,
+   "size": null,
+   "status": "redo",
+   "audit": {
+    "batch": "V7",
+    "verdict": "待重製（review-only）",
+    "reason": "V4 來源；實際 [210, 144]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
   }
  }
 }

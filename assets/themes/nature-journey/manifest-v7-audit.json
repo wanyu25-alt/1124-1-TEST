@@ -1,0 +1,1370 @@
+{
+  "version": "V7",
+  "assets": [
+    {
+      "asset": "animals/bird.png",
+      "path": "review-only/assets/themes/nature-journey/animals/bird.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        240,
+        240
+      ],
+      "expected_size": [
+        240,
+        240
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 38.01,
+      "edge_pixels_equal": true,
+      "sha256": "3f1a047c463f05722f3114909b0099bb0a829074c65592a57abfdcf5182d8aa8",
+      "auto_load": false
+    },
+    {
+      "asset": "animals/cat.png",
+      "path": "review-only/assets/themes/nature-journey/animals/cat.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        240,
+        240
+      ],
+      "expected_size": [
+        240,
+        240
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 40.0,
+      "edge_pixels_equal": true,
+      "sha256": "a87ff3a0100cb1f0c9e272b430cecfe3a91bcad849fd064c95e656c6e76b0258",
+      "auto_load": false
+    },
+    {
+      "asset": "animals/dog.png",
+      "path": "review-only/assets/themes/nature-journey/animals/dog.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        240,
+        240
+      ],
+      "expected_size": [
+        240,
+        240
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 35.7,
+      "edge_pixels_equal": true,
+      "sha256": "cd7268c4ac5cb38f96c393e93a63cd603c9150755be624a727115621b9965ffe",
+      "auto_load": false
+    },
+    {
+      "asset": "animals/hedgehog.png",
+      "path": "review-only/assets/themes/nature-journey/animals/hedgehog.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        240,
+        240
+      ],
+      "expected_size": [
+        240,
+        240
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 38.79,
+      "edge_pixels_equal": true,
+      "sha256": "31a9510e78748aaa5da62de13b7e709ac78153332c806a89a9b9d763fd6ea12f",
+      "auto_load": false
+    },
+    {
+      "asset": "animals/rabbit.png",
+      "path": "review-only/assets/themes/nature-journey/animals/rabbit.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        240,
+        240
+      ],
+      "expected_size": [
+        240,
+        240
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 37.93,
+      "edge_pixels_equal": true,
+      "sha256": "0385e329a48b49500701c2911f73de9470fd24a4540d9bd9c90c1486bc7d3d9a",
+      "auto_load": false
+    },
+    {
+      "asset": "animals/snail.png",
+      "path": "review-only/assets/themes/nature-journey/animals/snail.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        240,
+        240
+      ],
+      "expected_size": [
+        240,
+        240
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 45.51,
+      "edge_pixels_equal": true,
+      "sha256": "0471b3c48e8257112bf7e8042d0d6909db3a1414e97dace88d134870fc23eb40",
+      "auto_load": false
+    },
+    {
+      "asset": "animals/squirrel.png",
+      "path": "review-only/assets/themes/nature-journey/animals/squirrel.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        240,
+        240
+      ],
+      "expected_size": [
+        240,
+        240
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 41.14,
+      "edge_pixels_equal": true,
+      "sha256": "fe0201040243ee9129b87ddb7f352d0f8afae83d528e5cb194b7e755e12a99a5",
+      "auto_load": false
+    },
+    {
+      "asset": "backgrounds/bike-far.png",
+      "path": "review-only/assets/themes/nature-journey/backgrounds/bike-far.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        2400,
+        400
+      ],
+      "expected_size": [
+        2400,
+        400
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 0.0,
+      "edge_pixels_equal": true,
+      "sha256": "6b1d924d2c5ca671187384bb23f010d9f2d9e04c78f1c9e89c4a964caa14f458",
+      "auto_load": false
+    },
+    {
+      "asset": "backgrounds/bike-mid.png",
+      "path": "review-only/assets/themes/nature-journey/backgrounds/bike-mid.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        2400,
+        300
+      ],
+      "expected_size": [
+        2400,
+        300
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 0.0,
+      "edge_pixels_equal": true,
+      "sha256": "87c4cc7374c8020fc92aba49e096c548b89f117250239854559104cef39d7155",
+      "auto_load": false
+    },
+    {
+      "asset": "backgrounds/sky.png",
+      "path": "assets/themes/nature-journey/backgrounds/sky.png",
+      "source": "V3",
+      "status": "preview",
+      "size": [
+        2400,
+        600
+      ],
+      "expected_size": [
+        2400,
+        600
+      ],
+      "size_matches": true,
+      "alpha_channel": false,
+      "fully_transparent_percent": 0.0,
+      "edge_pixels_equal": true,
+      "sha256": "ef65331a837ce6393b9837e6ae0a3fe9e35148e03b8d273a37a1e617655c1129",
+      "auto_load": false
+    },
+    {
+      "asset": "characters/conductor-flag.png",
+      "path": "review-only/assets/themes/nature-journey/characters/conductor-flag.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        320,
+        440
+      ],
+      "expected_size": [
+        320,
+        440
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 62.77,
+      "edge_pixels_equal": true,
+      "sha256": "2716c9c7b9163e81cc7cd0dfebe42fe284f20f7d60f25664a6ed92c100ca0f59",
+      "auto_load": false
+    },
+    {
+      "asset": "characters/kid-wave.png",
+      "path": "review-only/assets/themes/nature-journey/characters/kid-wave.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        320,
+        420
+      ],
+      "expected_size": [
+        320,
+        420
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 50.42,
+      "edge_pixels_equal": true,
+      "sha256": "efcb8c5433017434554bf2e5f10d10ccfa2ecdb6f9a186f135f1d2e5a7aad462",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/backpack-blue.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/backpack-blue.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        189,
+        173
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 36.99,
+      "edge_pixels_equal": true,
+      "sha256": "703bab60249274d5aa8c21476fddd270141467ce207e5002a430c09552f8c2e8",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/bench.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/bench.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        223,
+        132
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 43.91,
+      "edge_pixels_equal": true,
+      "sha256": "b7ee25dae7f8adcf226b5428bd7d22c1bdc4905fb64f782a216cda104089e2db",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/birdhouse.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/birdhouse.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        139,
+        172
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 52.24,
+      "edge_pixels_equal": true,
+      "sha256": "c2a3fe3f36a7ff1b27a9e81b211b06971d27fe2bf631a3b78137b74ef8b756e7",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/fence.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/fence.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        480,
+        180
+      ],
+      "expected_size": [
+        480,
+        180
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 79.49,
+      "edge_pixels_equal": true,
+      "sha256": "a4e09c024acfef42893ed56ea41677f218d19db5d04d8de6af3ee997227b3b4e",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/flower-bush-blue.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/flower-bush-blue.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        191,
+        135
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 45.67,
+      "edge_pixels_equal": true,
+      "sha256": "e3f2482acfc90eae17edebc69e955f76fca5c8ffcbcea2ceaf948beddad808b0",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/flower-bush-pink.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/flower-bush-pink.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        185,
+        119
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 40.17,
+      "edge_pixels_equal": true,
+      "sha256": "b024c4671d8de0b2e5bbb712dde46e0732833b5359e2fd8ed4367dd0c5e7d687",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/flower-bush.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/flower-bush.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        320,
+        200
+      ],
+      "expected_size": [
+        320,
+        200
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 75.6,
+      "edge_pixels_equal": true,
+      "sha256": "a8fd1a4b950eb8ecf81cb2f599a04717b95389d9f786ea3b0a453ce99f42eb79",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/grass-tuft.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/grass-tuft.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        320,
+        200
+      ],
+      "expected_size": [
+        320,
+        200
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 87.22,
+      "edge_pixels_equal": true,
+      "sha256": "ddccadc5349d4ff50d305811d32c8e6298167150259cf4ee4ba9306dac8fbc4c",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/guardrail.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/guardrail.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        249,
+        150
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 43.74,
+      "edge_pixels_equal": true,
+      "sha256": "12303915ae4d220e5e7072dce617a67be0068fbcede8362809dea6efcf69aaf6",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/house.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/house.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        520,
+        400
+      ],
+      "expected_size": [
+        520,
+        400
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 18.64,
+      "edge_pixels_equal": true,
+      "sha256": "9f9a719f7f61310fece119385ea12208b1c890a0b9bb097b9336ba4da27cf28b",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/lamp.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/lamp.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        160,
+        320
+      ],
+      "expected_size": [
+        160,
+        320
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 79.9,
+      "edge_pixels_equal": true,
+      "sha256": "16c4e5735208f96c205eb335d3bf208344f3a621221b9c622ca14c4f0228a886",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/map.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/map.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        233,
+        166
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 22.88,
+      "edge_pixels_equal": true,
+      "sha256": "894de72ebb13524eabbfaae3eee1fcbcc2e8a037938d6a5ac9bb513d3692893b",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/picnic-table.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/picnic-table.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        262,
+        126
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 50.69,
+      "edge_pixels_equal": true,
+      "sha256": "e0093ff4b87c213f44a2fe5583978ff746d93a27f613eef18b11cbb3c9c634c1",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/pine.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/pine.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        360,
+        440
+      ],
+      "expected_size": [
+        360,
+        440
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 90.52,
+      "edge_pixels_equal": true,
+      "sha256": "38ab3f712843fec0ffc2c9f4294b85ff11816b36f3a14a4ef571c96ab6eb1375",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/signpost.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/signpost.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        240,
+        320
+      ],
+      "expected_size": [
+        240,
+        320
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 81.58,
+      "edge_pixels_equal": true,
+      "sha256": "461a229c1002d8da7ad75942d3f3ffffa06d07c68b83062873513f7b74294644",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/station.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/station.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        520,
+        400
+      ],
+      "expected_size": [
+        520,
+        400
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 41.99,
+      "edge_pixels_equal": true,
+      "sha256": "f6edb30d37ee232be849fba5ca260a6bad783514a8dc9959829105093de2e8dd",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/stone-bridge.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/stone-bridge.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        368,
+        141
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 41.36,
+      "edge_pixels_equal": true,
+      "sha256": "8c43517d313f8f3d87b6be2c8764a0af8e2a73e03eb90a5fdbed46d97a15db28",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/suitcase-yellow.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/suitcase-yellow.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        187,
+        151
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 31.05,
+      "edge_pixels_equal": true,
+      "sha256": "c51d3551b777cec1b9ee05a3d6bc0fc45eebc03eb17db1ac7926d848f0204c7b",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/ticket-plane.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/ticket-plane.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        212,
+        130
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 36.08,
+      "edge_pixels_equal": true,
+      "sha256": "7fdbbf1fcd7f6f6c9e84b68f415050ec81b3ac41a84b3a431b2f298f988bd868",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/ticket-train.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/ticket-train.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        217,
+        128
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 35.2,
+      "edge_pixels_equal": true,
+      "sha256": "611402c2b48d35e1669ee8aaa8ea8d5bf0037ab37383969951e8bf1f65cc1d50",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/traffic-cone.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/traffic-cone.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        119,
+        125
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 59.23,
+      "edge_pixels_equal": true,
+      "sha256": "e20bb958e957b2938c108a2d341aa9d22d3286214c6444d79cbb705dd003a0fd",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/traffic-light.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/traffic-light.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        91,
+        210
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 37.38,
+      "edge_pixels_equal": true,
+      "sha256": "699ea5930b74b076205afcd8c94ca8204a82e53279a30e00d6e8b1d721a1c16e",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/tree-blossom.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/tree-blossom.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        360,
+        440
+      ],
+      "expected_size": [
+        360,
+        440
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 79.6,
+      "edge_pixels_equal": true,
+      "sha256": "382c3eb71e39b90398233870cefbe61538b3365add4e887e30249208059870c0",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/tree.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/tree.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        360,
+        440
+      ],
+      "expected_size": [
+        360,
+        440
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 76.02,
+      "edge_pixels_equal": true,
+      "sha256": "9ba5290963257f02f3ad8da651f3e47cb55e23441d3bdf116cc46ccfe581af83",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/windsock.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/windsock.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        182,
+        194
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 68.94,
+      "edge_pixels_equal": true,
+      "sha256": "b4cce0f4d065a231d004413d1b61b471847a3d1b168927e4a88da7510fbfa3d2",
+      "auto_load": false
+    },
+    {
+      "asset": "decorations/wood-bridge.png",
+      "path": "review-only/assets/themes/nature-journey/decorations/wood-bridge.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        308,
+        139
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 49.15,
+      "edge_pixels_equal": true,
+      "sha256": "6c2bc8aaeb030673539f486ef76fccfff55aac9fc6fae4bd3307fdb1b1e3de05",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/adult-help.svg",
+      "path": "assets/themes/nature-journey/icons/adult-help.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "b9faf840586fb1afd8ddb2774d73c9b98a483c015367ca9988b866c7fad3e134",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/back.svg",
+      "path": "assets/themes/nature-journey/icons/back.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "526af16c15cae7e9f4f66687a126e49b82c99b86121934b0fa5622b8cf02395f",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/hint.svg",
+      "path": "assets/themes/nature-journey/icons/hint.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "f73a8dfd80595811e91120167db60a6019ecd930dbd3ab75af74a0ceb76eb4c9",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/home.svg",
+      "path": "assets/themes/nature-journey/icons/home.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "8ccbe9cc76455c2dd1c4d9f9c84c53bc168702a30023107c54d07c6721db7f50",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/listen.svg",
+      "path": "assets/themes/nature-journey/icons/listen.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "8187d43f9b600f87417ab758753eff1df0bcd02e1c332783b348ef1f2aa2bb2f",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/mic.svg",
+      "path": "assets/themes/nature-journey/icons/mic.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "86f44f6706342c5ce18e6209a8e01499c490554fe10ad7e80711d1fa00b81de9",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/next.svg",
+      "path": "assets/themes/nature-journey/icons/next.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "1e9249341e49a3ecbbb64a19f498daca3b676921def059e5cef974c26ddc3f0b",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/play.svg",
+      "path": "assets/themes/nature-journey/icons/play.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "59150a835e688330d65efdeb64ddae11e65b936b21f9a5d11bc5a1b38aecd9ea",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/retry.svg",
+      "path": "assets/themes/nature-journey/icons/retry.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "e6b8444ba870c1cbe68bdd9255e0839a67b773a6a41d3f72b4cec4d113513da3",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/settings.svg",
+      "path": "assets/themes/nature-journey/icons/settings.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "b9675c4d0602f6adda74025445229126d835a13edc627ab0354079e2c3ba8381",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/skip.svg",
+      "path": "assets/themes/nature-journey/icons/skip.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "68e6e224cd78e55bc16a68c9a320d94e474d1f96c5b5eacd8fcd4f77ac0b4313",
+      "auto_load": false
+    },
+    {
+      "asset": "icons/star.svg",
+      "path": "assets/themes/nature-journey/icons/star.svg",
+      "source": "V5",
+      "status": "vector_validated",
+      "size": [
+        128,
+        128
+      ],
+      "expected_size": [
+        128,
+        128
+      ],
+      "size_matches": true,
+      "alpha_channel": null,
+      "fully_transparent_percent": null,
+      "edge_pixels_equal": null,
+      "sha256": "5b176c043cb88271fd3b928ee8c7bf4e5ad1d31c877fd5274e39467b76536a37",
+      "auto_load": false
+    },
+    {
+      "asset": "rewards/badge.png",
+      "path": "assets/themes/nature-journey/rewards/badge.png",
+      "source": "V6",
+      "status": "reward_candidate",
+      "size": [
+        300,
+        360
+      ],
+      "expected_size": [
+        300,
+        360
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 44.77,
+      "edge_pixels_equal": false,
+      "sha256": "c0a00d43857bfd75ad6c55d6589c96bef6d000c60badfa02cf6169b87e4a3f85",
+      "auto_load": false
+    },
+    {
+      "asset": "rewards/bunting.png",
+      "path": "assets/themes/nature-journey/rewards/bunting.png",
+      "source": "V6",
+      "status": "reward_candidate",
+      "size": [
+        800,
+        200
+      ],
+      "expected_size": [
+        800,
+        200
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 70.23,
+      "edge_pixels_equal": true,
+      "sha256": "bc9837d84af696bc98ea4eda784f7faab230e5fa217035fd59ba2eb494d94bbe",
+      "auto_load": false
+    },
+    {
+      "asset": "rewards/confetti-1.png",
+      "path": "assets/themes/nature-journey/rewards/confetti-1.png",
+      "source": "V6",
+      "status": "reward_candidate",
+      "size": [
+        300,
+        300
+      ],
+      "expected_size": [
+        300,
+        300
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 53.53,
+      "edge_pixels_equal": false,
+      "sha256": "4fb729d3e180bba6f9d4f8d5e9e68cd474b0e3776e174830ea8893d50b5a4464",
+      "auto_load": false
+    },
+    {
+      "asset": "rewards/gift.png",
+      "path": "review-only/assets/themes/nature-journey/rewards/gift.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        152,
+        143
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 37.35,
+      "edge_pixels_equal": true,
+      "sha256": "10e2e1a52a3c40ae5021609db3f55e1ae522540e5280eb2798ea68663e8fd2f7",
+      "auto_load": false
+    },
+    {
+      "asset": "rewards/star-smile.png",
+      "path": "assets/themes/nature-journey/rewards/star-smile.png",
+      "source": "V6",
+      "status": "reward_candidate",
+      "size": [
+        200,
+        200
+      ],
+      "expected_size": [
+        200,
+        200
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 55.31,
+      "edge_pixels_equal": true,
+      "sha256": "4e21eb4a20b7fe7cb370394655d7558cbee5a6f07218c36d4b6100b212ff9d18",
+      "auto_load": false
+    },
+    {
+      "asset": "rewards/star.png",
+      "path": "review-only/assets/themes/nature-journey/rewards/star.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        200,
+        200
+      ],
+      "expected_size": [
+        200,
+        200
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 86.55,
+      "edge_pixels_equal": true,
+      "sha256": "f8a9db9a473503aec0beee8aed58b8a1b60223798cb2dcb5b5e27cec672234c9",
+      "auto_load": false
+    },
+    {
+      "asset": "rewards/treasure-chest.png",
+      "path": "review-only/assets/themes/nature-journey/rewards/treasure-chest.png",
+      "source": "V4",
+      "status": "review_only",
+      "size": [
+        210,
+        144
+      ],
+      "expected_size": null,
+      "size_matches": null,
+      "alpha_channel": true,
+      "fully_transparent_percent": 56.03,
+      "edge_pixels_equal": true,
+      "sha256": "c7851bf95d7f203e6b1f13351f78e25160600e345a2d9e93bfb12bc718718e5d",
+      "auto_load": false
+    },
+    {
+      "asset": "rewards/trophy.png",
+      "path": "assets/themes/nature-journey/rewards/trophy.png",
+      "source": "V6",
+      "status": "reward_candidate",
+      "size": [
+        300,
+        340
+      ],
+      "expected_size": [
+        300,
+        340
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 56.2,
+      "edge_pixels_equal": true,
+      "sha256": "cebb8becdaca927b301f280a9952b9ad94becc1846cbbbdc3d4840f6b65b9e2c",
+      "auto_load": false
+    },
+    {
+      "asset": "tracks/path.png",
+      "path": "review-only/assets/themes/nature-journey/tracks/path.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        1200,
+        120
+      ],
+      "expected_size": [
+        1200,
+        120
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 0.0,
+      "edge_pixels_equal": true,
+      "sha256": "bd61710ee58a499cf578af1d5318eed993017139c02e9a00ca43fe69e17a598a",
+      "auto_load": false
+    },
+    {
+      "asset": "tracks/rail.png",
+      "path": "review-only/assets/themes/nature-journey/tracks/rail.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        1200,
+        120
+      ],
+      "expected_size": [
+        1200,
+        120
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 0.93,
+      "edge_pixels_equal": true,
+      "sha256": "6ea015ac2bfada3d443e149d26f10cb048741bca8b7e24a80555033f31baa9f6",
+      "auto_load": false
+    },
+    {
+      "asset": "vehicles/bicycle.png",
+      "path": "review-only/assets/themes/nature-journey/vehicles/bicycle.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        480,
+        360
+      ],
+      "expected_size": [
+        480,
+        360
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 50.05,
+      "edge_pixels_equal": true,
+      "sha256": "9c0731d3eed3a58650b100f24381da17fc6f2e5c0cdf22a0b0026ee651e94e91",
+      "auto_load": false
+    },
+    {
+      "asset": "vehicles/train-carriage.png",
+      "path": "review-only/assets/themes/nature-journey/vehicles/train-carriage.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        420,
+        300
+      ],
+      "expected_size": [
+        420,
+        300
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 21.03,
+      "edge_pixels_equal": true,
+      "sha256": "47a51c518f88cfc6304c7fd682609937b5ecb67222e568ecca0262228bd3fc98",
+      "auto_load": false
+    },
+    {
+      "asset": "vehicles/train-engine.png",
+      "path": "review-only/assets/themes/nature-journey/vehicles/train-engine.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        560,
+        360
+      ],
+      "expected_size": [
+        560,
+        360
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 25.69,
+      "edge_pixels_equal": true,
+      "sha256": "29c6a2b08aac0790708a8f1772e70efd7dc4e775938cd5b15dc0511512b27775",
+      "auto_load": false
+    },
+    {
+      "asset": "vehicles/train-smoke.png",
+      "path": "review-only/assets/themes/nature-journey/vehicles/train-smoke.png",
+      "source": "V3",
+      "status": "review_only",
+      "size": [
+        300,
+        200
+      ],
+      "expected_size": [
+        300,
+        200
+      ],
+      "size_matches": true,
+      "alpha_channel": true,
+      "fully_transparent_percent": 61.16,
+      "edge_pixels_equal": true,
+      "sha256": "827ab0509c8f54a91c5089c56841f799e28e4b8e54d4d6a1a331b8232a08389d",
+      "auto_load": false
+    }
+  ],
+  "missing": [
+    "airplane.png",
+    "bird-fly.png",
+    "butterfly.png",
+    "car-far.png",
+    "car-mid.png",
+    "car.png",
+    "cat-peek.png",
+    "confetti-2.png",
+    "confetti-3.png",
+    "confetti-4.png",
+    "duck.png",
+    "flowers-small.png",
+    "frog.png",
+    "hsr-car.png",
+    "hsr-far.png",
+    "hsr-head.png",
+    "hsr-mid.png",
+    "kid-bench.png",
+    "kid-binoculars.png",
+    "kid-jump.png",
+    "kid-peek.png",
+    "kid-suitcase.png",
+    "kid-ticket.png",
+    "mailbox.png",
+    "paper.png",
+    "plane-far.png",
+    "plane-mid.png",
+    "rabbit-hop.png",
+    "road.png",
+    "runway.png",
+    "stump.png",
+    "train-far.png",
+    "train-mid.png",
+    "viaduct.png"
+  ],
+  "replaced": [
+    {
+      "asset": "backgrounds/sky.png",
+      "source": 3,
+      "reason": "retain preview instead of old review"
+    },
+    {
+      "asset": "rewards/star.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "rewards/badge.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "rewards/trophy.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "decorations/signpost.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "decorations/fence.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "decorations/tree-blossom.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "decorations/tree.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "decorations/lamp.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "rewards/badge.png",
+      "source": 4,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "rewards/trophy.png",
+      "source": 4,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "rewards/bunting.png",
+      "source": 3,
+      "reason": "newer version preferred"
+    },
+    {
+      "asset": "icons/retry.png",
+      "source": 4,
+      "reason": "replaced by SVG"
+    },
+    {
+      "asset": "icons/play.png",
+      "source": 4,
+      "reason": "replaced by SVG"
+    },
+    {
+      "asset": "icons/home.png",
+      "source": 4,
+      "reason": "replaced by SVG"
+    },
+    {
+      "asset": "icons/back.png",
+      "source": 4,
+      "reason": "replaced by SVG"
+    },
+    {
+      "asset": "icons/next.png",
+      "source": 4,
+      "reason": "replaced by SVG"
+    },
+    {
+      "asset": "icons/mic.png",
+      "source": 4,
+      "reason": "replaced by SVG"
+    },
+    {
+      "asset": "icons/skip.png",
+      "source": 4,
+      "reason": "replaced by SVG"
+    },
+    {
+      "asset": "icons/listen.png",
+      "source": 4,
+      "reason": "replaced by SVG"
+    }
+  ],
+  "policy": "No automatic loading; review_only excluded; preview and reward candidates require visual testing; SVG technically validated."
+}

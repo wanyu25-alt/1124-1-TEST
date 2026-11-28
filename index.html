@@ -391,7 +391,7 @@ body.aid-calm #scene{max-height:90px;overflow:hidden}body.aid-calm .stc .ste{dis
 <script src="lib/pinyin-pro.js"></script>
 <script>
 /* ===== 基本工具 ===== */
-const APP={build:'v22.6.9',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
+const APP={build:'v22.6.10',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9);
@@ -6253,7 +6253,7 @@ ZG.KEEP=['ttsRate','recRate','aiGain'];
 {const f=LRN.ensure;LRN.ensure=async function(){const r=await f.apply(this,arguments);try{if(S.set&&!S.set.ttsFix224){(S.lrn&&S.lrn.list||[]).forEach(p=>{const pr=p.ext&&p.ext.pref;if(pr&&+pr.ttsRate===0.5)pr.ttsRate=.75});S.set.ttsFix224=1}}catch(e){}return r}}
 /*P26-END*/
 /*P27-BEGIN v22.4.1 第03-B批：舊版示範教材完全移除（併入 GitHub 15:30 的 P23B 並補強）、materials/ 依賴移除、跨瀏覽器語音備援、版本識別 */
-APP.id='20261128-NJ3';
+APP.id='20261128-NJ4';
 /* ---- 一、舊版內建示範教材（materials/ 18 張、4 個分類）：備份後一次性移除 ----
    只移除「仍與網站原始版本完全相同」的舊版圖卡（以 packSnap 簽章比對，不看名稱）；老師改過的保留為自訂教材；
    舊版分類只有在裡面已經沒有任何保留下來的圖卡時才移除；學習紀錄全部保留；S.legacyGone 標記後不再重複執行。
@@ -6918,6 +6918,33 @@ NJA.clear=()=>{NJA.IDS.forEach(id=>{document.body.classList.remove('nj-'+id);doc
 {const _s=scene;scene=function(){const r=_s.apply(this,arguments);try{if(NJA.ok.sky){const st=$('#strip'),m=st&&/translateX\((-?[\d.]+)px/.exec(st.style.transform),mv=S.set.anim&&!REDUCED();$('#scene').style.setProperty('--njx',(m&&mv?(+m[1])*.05:0).toFixed(1)+'px')}}catch(e){}return r}}
 try{NJA.run()}catch(e){}
 /*P42-END*/
+/*P43-BEGIN v22.6.10 美術改版第四階段（V7 素材）：功能圖示＋獎勵圖（只在 ?theme=nature）
+   - 圖示：manifest 狀態 ready 的 12 個 SVG。只替換學生端按鈕「開頭的 Emoji」：Emoji 包進隱藏的 span（textContent 不變），前面插入行內 SVG（顏色跟隨按鈕文字）。後台（#tch）不加。
+   - 獎勵：徽章（抵達車站提示）、獎盃（我的收藏）、笑臉星星（答對／過關飛出的星星）、三角旗與彩帶（過關畫面）。只換外觀，計分與動畫時間不變。
+   - 圖片或圖示載入失敗、關閉預覽時，畫面沿用原本 Emoji／CSS。 */
+const NJI={on:false,svg:{},t:0,
+ MAP:[['🏠','home'],['⚙','settings'],['←','back'],['🔁','retry'],['↻','retry'],['▶','play'],['🔊','listen'],['🔉','listen'],['🔈','listen'],['🧑‍🏫','adult-help'],['⏭','skip'],['🎤','mic'],['💡','hint'],['🎖','r:badge'],['🏆','r:trophy']],
+ TXT:[['進入這一站','next']],SEL:'nav button,#stu button,.ov button,.toast',
+ ICONS:['play','listen','hint','retry','home','settings','mic','star','back','skip','adult-help','next'],REW:['badge','bunting','confetti-1','star-smile','trophy']};
+NJI.safe=t=>typeof t==='string'&&/^\s*<svg[\s>]/.test(t)&&!/<script|<foreignObject|<image|<style|\son[a-z]+\s*=|href/i.test(t);
+NJI.load=()=>THEME.load().then(()=>Promise.all(NJI.ICONS.map(id=>{const u=THEME.src(id);if(!u||NJI.svg[id])return null;
+ return fetch(u).then(r=>r.ok?r.text():null).then(t=>{if(NJI.safe(t))NJI.svg[id]=t.trim().replace(/\s(width|height|color)="[^"]*"/g,'').replace('<svg','<svg class="nji" data-nji="'+id+'" aria-hidden="true" focusable="false"')}).catch(()=>null)})));
+NJI.one=b=>{if(b.closest('#tch')||b.querySelector(':scope>.nji,:scope>.njr'))return;
+ const tn=[...b.childNodes].find(n=>!(n.nodeType===3&&!n.nodeValue.trim()));if(!tn||tn.nodeType!==3)return;
+ const v=tn.nodeValue,lead=v.match(/^\s*/)[0],rest=v.slice(lead.length);let tok='',id=null;
+ const h=NJI.MAP.find(([k])=>rest.startsWith(k));if(h){tok=h[0];id=h[1];if(rest.charAt(tok.length)==='️')tok+='️'}else{const t=NJI.TXT.find(([k])=>rest.startsWith(k));if(!t)return;id=t[1]}
+ let el;if(id.startsWith('r:')){const r=id.slice(2),u=NJA.ok[r]&&THEME.src(r);if(!u)return;el=document.createElement('img');el.className='njr';el.src=u;el.alt='';el.setAttribute('aria-hidden','true')}
+ else{const s=NJI.svg[id];if(!s)return;const w=document.createElement('span');w.innerHTML=s;el=w.firstElementChild;if(!el)return}
+ const f=document.createDocumentFragment();if(lead)f.append(lead);f.append(el);if(tok){const sp=document.createElement('span');sp.className='nje';sp.textContent=tok;f.append(sp)}f.append(rest.slice(tok.length));tn.replaceWith(f)};
+NJI.deco=()=>{NJI.t=0;if(!NJI.on||!THEME.on())return;try{document.querySelectorAll(NJI.SEL).forEach(NJI.one)}catch(e){console.warn('NJI',e)}};
+NJI.mo=new MutationObserver(()=>{if(NJI.on&&!NJI.t)NJI.t=setTimeout(NJI.deco,30)});
+NJI.start=()=>{if(!THEME.on())return;NJI.on=true;NJI.mo.observe(document.body,{childList:true,subtree:true});NJI.deco()};
+NJI.undo=()=>{NJI.on=false;NJI.mo.disconnect();clearTimeout(NJI.t);NJI.t=0;document.querySelectorAll('.nji,.njr').forEach(e=>e.remove());document.querySelectorAll('.nje').forEach(s=>{const p=s.parentNode;s.replaceWith(s.textContent);if(p)p.normalize()})};
+NJI.run=()=>THEME.on()?NJA.run().then(()=>NJI.load()).then(()=>NJI.start()).catch(()=>{}):(NJI.undo(),Promise.resolve());
+NJI.REW.forEach(id=>{if(!NJA.IDS.includes(id))NJA.IDS.push(id)});
+{const _a=THEME.apply;THEME.apply=function(id){const r=_a.apply(this,arguments);try{THEME.on()?NJI.run():NJI.undo()}catch(e){}return r}}
+try{NJI.run()}catch(e){}
+/*P43-END*/
 (async()=>{let s=await load();if(s&&s.decks&&!s.v){await kvPut('backup-pre-v2',s);s=migrate(s)}const mb=await kvGet('music').catch(()=>null);if(mb)mus.url=URL.createObjectURL(mb);if(s)S={...DEF(),...s,set:{...DEF().set,...s.set}};if(s&&s.set&&s.set.vs==null&&s.set.vol!=null)S.set.vs=s.set.vol;
 await zaLoad();await LRN.ensure();try{if(await LIB.load()){await LIB.defBoot();LIB.sync()}}catch(e){console.warn('LIB boot',e)}if(S.set.stuName===undefined)S.set.stuName='';try{P28.init()}catch(e){}if(S.set.musSrc==='project'&&!S.set.musPicked)S.set.musSrc='builtin';if(!['key','listen','spell','speak'].includes(S.set.mode))S.set.mode='key';if(S.set.ttsMig!==3){S.set.ttsMig=3;S.set.ttsRate=.75;S.set.recRate=1.25;S.set.aiGain=1.5}if(!S.bankMap)S.bankMap={};if((S.banks||[]).some(b=>!(b.id in S.bankMap))||/^b:/.test(S.set.src||'')){if(!(await kvGet('backup-pre-bankmig')))await kvPut('backup-pre-bankmig',JSON.parse(JSON.stringify(S)));migrateBanks()}if(!S.set.musMig){S.set.musMig=1;S.set.musSrc='project';save()}FL.recover();try{FL.applyPref()}catch(e){}save();UI.init();home();mtLbl();packLoad();
  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();
