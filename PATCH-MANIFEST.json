@@ -1,87 +1,73 @@
 {
  "schemaVersion": 1,
  "project": "詞彙特快車 Vocabulary Express",
- "batch": "NJ-5",
- "fromVersion": "v22.6.10",
- "toVersion": "v22.6.11",
- "buildId": "20261128-NJ5",
+ "batch": "ZY-1",
+ "fromVersion": "v22.6.11",
+ "toVersion": "v22.6.12",
+ "buildId": "20261128-ZY",
  "base": {
   "github": "wanyu25-alt/1124-1-TEST",
-  "commit": "7136b7dfa18cbc4ed834f1b582f3c020617df522",
-  "indexSha256": "ec2cf3755bf89d3bb4962ed8f17bbe9063145e1294f2cd9ad62a8c23fe47767b",
+  "commit": "81f59496f07ca642f307415e9d906af1f8ec6d3f",
+  "indexSha256": "b56f1a5b44fa6dfca3e05bacacf4ff755367accc0eb1cab1b6b31b3f05fb6f77",
   "note": "直接套用於 GitHub 目前根目錄（v22.6.6，已部署）"
  },
  "dataMigration": {
   "formatChange": false,
-  "notes": "沒有資料遷移；預覽主題接上 V8 腳踏車與火車素材（只在 ?theme=nature）"
+  "notes": "教材注音修正 19 詞（抹布維持 ㄇㄛˇ）＋輕聲寫法統一為 ㄗ˙；裝置上的教材開網站時自動同步，老師手動修改保留"
  },
  "A_deploy": {
   "folder": "1_upload-to-github-root",
   "overwrite": [
    {
     "path": "index.html",
-    "sha256": "b56f1a5b44fa6dfca3e05bacacf4ff755367accc0eb1cab1b6b31b3f05fb6f77",
-    "bytes": 1095854,
-    "previousSha256": "ec2cf3755bf89d3bb4962ed8f17bbe9063145e1294f2cd9ad62a8c23fe47767b"
+    "sha256": "14cac88f67350f21dfcb05f67c82aeb268133ddd6e458609e78b7caceace50b2",
+    "bytes": 1096069,
+    "previousSha256": "b56f1a5b44fa6dfca3e05bacacf4ff755367accc0eb1cab1b6b31b3f05fb6f77"
+   },
+   {
+    "path": "vocab/lang/05-01.json",
+    "sha256": "7136b4d1623dc5a65f80727cc7bda041d9d7f0ae970c602734084384aa6c0616",
+    "bytes": 109454,
+    "previousSha256": "36ff029e9ea25da7d56581fcb1e085a3b75bb497d5e6730be66949163d58fdab"
+   },
+   {
+    "path": "vocab/lang/05-02.json",
+    "sha256": "0e2a2c11abedfd895cb18d255fab5f11d2d51cdaf3765ceeb5e1b1b51e8884f1",
+    "bytes": 105384,
+    "previousSha256": "ef4737290379db3f84051d7015a7398e60dbd76c5987feab01d249cf6073e2f8"
+   },
+   {
+    "path": "vocab/lang/sample-20.json",
+    "sha256": "b24e67c214696596221332a021cd58be904b89629d39287419420ff7452e3a0d",
+    "bytes": 17818,
+    "previousSha256": "6972d6c7bc402bc298964d44bf16f19d8a77b4f0d8cc1fef592ca6a090655ef0"
+   },
+   {
+    "path": "vocab/language-metadata.json",
+    "sha256": "27056329fcb0876d01c1dabb6fd6b2f368ae2713a721fb2a171ef113d6668566",
+    "bytes": 671790,
+    "previousSha256": "dbf865f6da354bb597c2bcfbe404cae84f92abdf2f12c7239dd29374526f9335"
+   },
+   {
+    "path": "vocab/manifest.json",
+    "sha256": "e0ef0e311eda3347ee8b712cd41fa283991136583686a6c7133216036bb35ef1",
+    "bytes": 283,
+    "previousSha256": "5c629fc0d83a821049326142c4391b6d30166c27389a10f0459aa8d17bcc667f"
+   },
+   {
+    "path": "vocab/pronunciation_changes.csv",
+    "sha256": "ec6f2187d56483c5f6cfd463e283eedd9a5b77c46f3d83cafa48741f6ae215e0",
+    "bytes": 1662,
+    "previousSha256": "839ef6057b9336110d53c5ad3e94267a402e3e1101d1798c2034ffbdf552d76d"
+   },
+   {
+    "path": "vocab/vocabulary.json",
+    "sha256": "24ff11509c76af5dbdd2f4bfe9abdee10604542eda1de2985643cfc615989e2b",
+    "bytes": 391757,
+    "previousSha256": "2f2781a4e632f784b6688829bca52770b97988736ce884ba3c20e4530bb674c0"
    }
   ],
-  "addTheme": [
-   {
-    "path": "assets/themes/nature-journey/backgrounds/bike-far.webp",
-    "sha256": "15c75a2358c4eeb91e8f5e79c1f3f91d15a92c2b851ea9b9dfebe7c626fdb85d",
-    "bytes": 218150
-   },
-   {
-    "path": "assets/themes/nature-journey/backgrounds/bike-mid.webp",
-    "sha256": "b2ad1b857142793b9a1bb12f5e9c76ce8a1b59fc7656fb9b09d2028aaf24fa0f",
-    "bytes": 282054
-   },
-   {
-    "path": "assets/themes/nature-journey/backgrounds/train-far.webp",
-    "sha256": "b2b962b912c088865a01fa0391824e4705e154a8445947e917b8e4c8033859d9",
-    "bytes": 248562
-   },
-   {
-    "path": "assets/themes/nature-journey/backgrounds/train-mid.webp",
-    "sha256": "8a64146ec37a4920bfeee2e6947afa4271091e0aa83b3ea3f2e18518c0b9bd0f",
-    "bytes": 291840
-   },
-   {
-    "path": "assets/themes/nature-journey/manifest-v8-audit.json",
-    "sha256": "fdfdd98f96ebd174a32fe0040412631aabae2c22b55ee9445196803b641440be",
-    "bytes": 4814
-   },
-   {
-    "path": "assets/themes/nature-journey/tracks/path.webp",
-    "sha256": "b8920cb0ee9726afb78b130673b34b99d5b27f1287988fdabf3bdc2513ce8de5",
-    "bytes": 80796
-   },
-   {
-    "path": "assets/themes/nature-journey/tracks/rail.webp",
-    "sha256": "150420809af806612dcb559f82b79d48f453f7be385a009387da5db192119d66",
-    "bytes": 59880
-   },
-   {
-    "path": "assets/themes/nature-journey/vehicles/bicycle.webp",
-    "sha256": "0ee42f7bbbf879d0be72535c6fb51346d5ad21ac0c5c9a3f01f9cf027205722c",
-    "bytes": 64368
-   },
-   {
-    "path": "assets/themes/nature-journey/vehicles/train-carriage.webp",
-    "sha256": "11bddf0618a26099c94bde930617c2c81fd5bb9bbe84bf2b3d56059f011e6c03",
-    "bytes": 37232
-   },
-   {
-    "path": "assets/themes/nature-journey/vehicles/train-engine.webp",
-    "sha256": "c35ea5470c4ffa75e91a57de90adf8496096a2f649580cfe9b307a6ef0ffdef4",
-    "bytes": 86646
-   },
-   {
-    "path": "assets/themes/nature-journey/vehicles/train-smoke.webp",
-    "sha256": "3e39fe656055d7e4260fe9aeee2296ab2f653afa1bc0f63c6dfe0979220b6c90",
-    "bytes": 6734
-   }
-  ],
+  "addTheme": [],
   "addVoiceTts": "0 個 m4a（聽句子說詞問句）"
  },
  "B_optional": {
@@ -89,75 +75,74 @@
   "overwrite": [
    {
     "path": "CHANGELOG.md",
-    "sha256": "e6031f55bfddc070d37522b38e25463d24bbbc142e3953574a53e79182c8f45f",
-    "bytes": 96076,
-    "previousSha256": "7fdc19ae90bcdcb1c76a86011d0b1176e1aa931c3061b674030f98487886a12c"
+    "sha256": "91a5c991431890b6cc73d5f5b969e0d33ab65d5d91a4505d62a8d343de0a0583",
+    "bytes": 98110,
+    "previousSha256": "e6031f55bfddc070d37522b38e25463d24bbbc142e3953574a53e79182c8f45f"
    },
    {
     "path": "DEVELOPMENT-ROADMAP.md",
-    "sha256": "a8eabad429b55a00b26f3f44e646441dd045fc103272a9baecdc50c26e3f0bc1",
-    "bytes": 14165,
-    "previousSha256": "030e780b08a7be3c4bbe7bc812b41250a8320b5f9a36b0b86c34121f877b6588"
+    "sha256": "2652d7c07b190525383549abd75514ef7ba8e78f50297d1dc65ec1df946796eb",
+    "bytes": 14473,
+    "previousSha256": "a8eabad429b55a00b26f3f44e646441dd045fc103272a9baecdc50c26e3f0bc1"
    },
    {
     "path": "PATCH-MANIFEST.json",
     "sha256": "（本檔案，不自我校驗）",
-    "bytes": 7282,
-    "previousSha256": "2c82ca63d76c7d3cae8e8f63e257030965a45cec88dd6bc803d1076f2393c6a0"
+    "bytes": 4615,
+    "previousSha256": "cfe95e9446d30e8f7692c1b15b3bdc8d2e7a49b891704950c40c7b599e991b55"
    },
    {
     "path": "PATCH-README.md",
-    "sha256": "e395f4f377f13611d12347c7d66e292ad13c1cf246b53a1ed36963c906365e35",
-    "bytes": 1477,
-    "previousSha256": "2291696aead67d3cdda00941e929dd9c8c989b5c8cb0bd0903754ab65f26417f"
+    "sha256": "b2327d2d0fdb5eaf3474af0dec187910947f23685c53a9bd1a78d3bde59e386b",
+    "bytes": 1846,
+    "previousSha256": "e395f4f377f13611d12347c7d66e292ad13c1cf246b53a1ed36963c906365e35"
    },
    {
     "path": "PROJECT-HANDOFF.md",
-    "sha256": "95671a2c5c5e97bc2a9f24b755ddac724a47bdc1defbdc04e5bf07ed806f77f8",
-    "bytes": 41986,
-    "previousSha256": "d7cbc327df597065e706638b6239a1422fe8e07c13a5e28fdd991326678cfcbd"
-   },
-   {
-    "path": "THEME-NATURE-STAGE4-REPORT.md",
-    "sha256": "fa6fb9c27ff8eef0f5421ba0bd85f36dab56a8d7f8d96ff2fe728aa791efa14f",
-    "bytes": 9897,
-    "previousSha256": "0c03d2bf499aadec372c8ee5485a4d8a6608fdd2de31e93f096f8a2518966322"
+    "sha256": "76fd90158d0be6cf86a871de9cc3419c05d8757614a13af6cf36f9e016926a16",
+    "bytes": 42966,
+    "previousSha256": "95671a2c5c5e97bc2a9f24b755ddac724a47bdc1defbdc04e5bf07ed806f77f8"
    },
    {
     "path": "tests/e2e/batch05-lang.js",
-    "sha256": "05728172ce1abfdc7c2af52a3f2910edf4527855879dc4453be81720a7d7d9b4",
+    "sha256": "48bb3a3f98fb0d0197ce3757a7d45e8d6809625680b3ae1e08c08e290116731f",
     "bytes": 14362,
-    "previousSha256": "383e7d71e590bd28fe582d6fc8a86fdc2639d67d6412753f3a50a83ff4f5d85d"
+    "previousSha256": "05728172ce1abfdc7c2af52a3f2910edf4527855879dc4453be81720a7d7d9b4"
    },
    {
-    "path": "tests/e2e/theme-nature-stage3.js",
-    "sha256": "59947348eef44cb6935ccc3839ce33f08b4046fdd9cd2c4e8955d4c9da32ce0e",
-    "bytes": 7803,
-    "previousSha256": "e34e81dc933d8654655617bb51eed4d74a141d0b8ebe27c993f9015476e8ce0c"
-   },
-   {
-    "path": "tests/e2e/theme-nature-stage4.js",
-    "sha256": "eb7f3e347a11cef4430cd6031d61d723908c263daa448f273005131ea3c0b296",
-    "bytes": 9256,
-    "previousSha256": "e4fa58c3807ce1b8f8233d1efdeaaf9204a4a2001caede9970b817ec8780567d"
+    "path": "tests/t180.js",
+    "sha256": "199ad39213202048fb1ea4c45f07bf3ab7fd94e3ba4511cb61c9ca653926f631",
+    "bytes": 15947,
+    "previousSha256": "c7dbd9668e14fe372769b94539d480110bca901b1e3c2ae7b0a68de5be63747a"
    },
    {
     "path": "tests/t230.js",
-    "sha256": "967fab10198ec83540ec9c1d08e7a425b7478f9c622c5b005cb33e3e1a2cd6f3",
+    "sha256": "100e180e4a38c757a637db9341035c3c8363208bbce4a97ddd76501142293c8f",
     "bytes": 11538,
-    "previousSha256": "b1b25b75545f57bd63397e53dd6e53d99f6728fb39daa8598cfc40a051f86e28"
+    "previousSha256": "967fab10198ec83540ec9c1d08e7a425b7478f9c622c5b005cb33e3e1a2cd6f3"
+   },
+   {
+    "path": "tools/lang-src/05-01.mjs",
+    "sha256": "4183617d186942fe1b06245ee1a0c2c1c33e72202c468c34ced0b03a09332903",
+    "bytes": 44548,
+    "previousSha256": "faa42d24e418b02588c40636534fe581f3877a4b6f280328b3c715d44eeb125c"
    }
   ],
   "add": [
    {
-    "path": "THEME-NATURE-STAGE5-REPORT.md",
-    "sha256": "f55cbe070334119b9a7546ff707483f53431866f2164c5f0bbcc1fada61a0df0",
-    "bytes": 6611
+    "path": "VOCAB-AUDIT-REPORT.md",
+    "sha256": "8ec3ca156c8473d84df0f9ddd65a140562dc66311694372f3c42bab1adbcd34d",
+    "bytes": 5625
    },
    {
-    "path": "tests/e2e/theme-nature-stage5.js",
-    "sha256": "aa1c074f31df555988b800209e4eb3a507f69481e4059a4005b408022f06801b",
-    "bytes": 9364
+    "path": "VOCAB-AUDIT.csv",
+    "sha256": "37bb7afdb565540e1663feaff946729e30e2e2b004589da3c91364e100cd2b24",
+    "bytes": 9700
+   },
+   {
+    "path": "tests/e2e/vocab-zhuyin-fix.js",
+    "sha256": "b239726abf00775b145325a2d0345ad37492bb24a3133ab787f4e7eec1c535e1",
+    "bytes": 4945
    }
   ]
  },
@@ -173,7 +158,7 @@
  ],
  "tests": {
   "jsdom": "1821 通過／10 失敗（10 項與修改前相同）",
-  "e2e": "694 通過／0 失敗（含 theme-nature-stage5 16 項）",
+  "e2e": "702 通過／0 失敗（含 vocab-zhuyin-fix 8 項）",
   "device": "待教師以 ?theme=nature 實看"
  },
  "deployed": "尚未推送"

@@ -2,7 +2,7 @@
  {
   "id": "VOC0001",
   "word": "爸爸",
-  "zhuyin": "ㄅㄚˋ ˙ㄅㄚ",
+  "zhuyin": "ㄅㄚˋ ㄅㄚ˙",
   "category": "人物",
   "images": [
    "images/VOC0001_01.webp"
@@ -18,7 +18,7 @@
  {
   "id": "VOC0002",
   "word": "媽媽",
-  "zhuyin": "ㄇㄚ ˙ㄇㄚ",
+  "zhuyin": "ㄇㄚ ㄇㄚ˙",
   "category": "人物",
   "images": [
    "images/VOC0002_01.webp"
@@ -34,7 +34,7 @@
  {
   "id": "VOC0003",
   "word": "哥哥",
-  "zhuyin": "ㄍㄜ ˙ㄍㄜ",
+  "zhuyin": "ㄍㄜ ㄍㄜ˙",
   "category": "人物",
   "images": [
    "images/VOC0003_01.webp"
@@ -50,7 +50,7 @@
  {
   "id": "VOC0004",
   "word": "姐姐",
-  "zhuyin": "ㄐㄧㄝˇ ˙ㄐㄧㄝ",
+  "zhuyin": "ㄐㄧㄝˇ ㄐㄧㄝ˙",
   "category": "人物",
   "images": [
    "images/VOC0004_01.webp"
@@ -66,7 +66,7 @@
  {
   "id": "VOC0005",
   "word": "弟弟",
-  "zhuyin": "ㄉㄧˋ ˙ㄉㄧ",
+  "zhuyin": "ㄉㄧˋ ㄉㄧ˙",
   "category": "人物",
   "images": [
    "images/VOC0005_01.webp"
@@ -82,7 +82,7 @@
  {
   "id": "VOC0006",
   "word": "妹妹",
-  "zhuyin": "ㄇㄟˋ ˙ㄇㄟ",
+  "zhuyin": "ㄇㄟˋ ㄇㄟ˙",
   "category": "人物",
   "images": [
    "images/VOC0006_01.webp"
@@ -98,7 +98,7 @@
  {
   "id": "VOC0007",
   "word": "爺爺",
-  "zhuyin": "ㄧㄝˊ ˙ㄧㄝ",
+  "zhuyin": "ㄧㄝˊ ㄧㄝ˙",
   "category": "人物",
   "images": [
    "images/VOC0007_01.webp"
@@ -114,7 +114,7 @@
  {
   "id": "VOC0008",
   "word": "奶奶",
-  "zhuyin": "ㄋㄞˇ ˙ㄋㄞ",
+  "zhuyin": "ㄋㄞˇ ㄋㄞ˙",
   "category": "人物",
   "images": [
    "images/VOC0008_01.webp"
@@ -190,7 +190,7 @@
  {
   "id": "VOC0013",
   "word": "叔叔",
-  "zhuyin": "ㄕㄨ ˙ㄕㄨ",
+  "zhuyin": "ㄕㄨ ㄕㄨ˙",
   "category": "人物",
   "images": [],
   "primaryImage": "",
@@ -218,7 +218,7 @@
  {
   "id": "VOC0015",
   "word": "舅舅",
-  "zhuyin": "ㄐㄧㄡˋ ˙ㄐㄧㄡ",
+  "zhuyin": "ㄐㄧㄡˋ ㄐㄧㄡ˙",
   "category": "人物",
   "images": [],
   "primaryImage": "",
@@ -246,7 +246,7 @@
  {
   "id": "VOC0017",
   "word": "姑姑",
-  "zhuyin": "ㄍㄨ ˙ㄍㄨ",
+  "zhuyin": "ㄍㄨ ㄍㄨ˙",
   "category": "人物",
   "images": [],
   "primaryImage": "",
@@ -346,7 +346,7 @@
  {
   "id": "VOC0024",
   "word": "朋友",
-  "zhuyin": "ㄆㄥˊ ˙ㄧㄡ",
+  "zhuyin": "ㄆㄥˊ ㄧㄡ˙",
   "category": "人物",
   "images": [
    "images/VOC0024_01.webp"
@@ -742,7 +742,7 @@
  {
   "id": "VOC0050",
   "word": "鼻子",
-  "zhuyin": "ㄅㄧˊ ˙ㄗ",
+  "zhuyin": "ㄅㄧˊ ㄗ˙",
   "category": "身體",
   "images": [
    "images/VOC0050_01.webp"
@@ -774,7 +774,7 @@
  {
   "id": "VOC0052",
   "word": "嘴巴",
-  "zhuyin": "ㄗㄨㄟˇ ˙ㄅㄚ",
+  "zhuyin": "ㄗㄨㄟˇ ㄅㄚ˙",
   "category": "身體",
   "images": [
    "images/VOC0052_01.webp"
@@ -822,7 +822,7 @@
  {
   "id": "VOC0055",
   "word": "舌頭",
-  "zhuyin": "ㄕㄜˊ ˙ㄊㄡ",
+  "zhuyin": "ㄕㄜˊ ㄊㄡ˙",
   "category": "身體",
   "images": [
    "images/VOC0055_01.webp"
@@ -838,7 +838,7 @@
  {
   "id": "VOC0056",
   "word": "耳朵",
-  "zhuyin": "ㄦˇ ˙ㄉㄨㄛ",
+  "zhuyin": "ㄦˇ ㄉㄨㄛ˙",
   "category": "身體",
   "images": [
    "images/VOC0056_01.webp"
@@ -886,7 +886,7 @@
  {
   "id": "VOC0059",
   "word": "脖子",
-  "zhuyin": "ㄅㄛˊ ˙ㄗ",
+  "zhuyin": "ㄅㄛˊ ㄗ˙",
   "category": "身體",
   "images": [
    "images/VOC0059_01.webp"
@@ -1046,7 +1046,7 @@
  {
   "id": "VOC0069",
   "word": "肚子",
-  "zhuyin": "ㄉㄨˋ ˙ㄗ",
+  "zhuyin": "ㄉㄨˋ ㄗ˙",
   "category": "身體",
   "images": [
    "images/VOC0069_01.webp"
@@ -1238,7 +1238,7 @@
  {
   "id": "VOC0081",
   "word": "骨頭",
-  "zhuyin": "ㄍㄨˇ ˙ㄊㄡ",
+  "zhuyin": "ㄍㄨˇ ㄊㄡ˙",
   "category": "身體",
   "images": [
    "images/VOC0081_01.webp"
@@ -1318,7 +1318,7 @@
  {
   "id": "VOC0086",
   "word": "血液",
-  "zhuyin": "ㄒㄩㄝˋ ㄧㄝˋ",
+  "zhuyin": "ㄒㄩㄝˋ ㄧˋ",
   "category": "身體",
   "images": [
    "images/VOC0086_01.webp"
@@ -1432,7 +1432,7 @@
  {
   "id": "VOC0093",
   "word": "橘子",
-  "zhuyin": "ㄐㄩˊ ˙ㄗ",
+  "zhuyin": "ㄐㄩˊ ㄗ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0093_01.webp"
@@ -1592,7 +1592,7 @@
  {
   "id": "VOC0103",
   "word": "柚子",
-  "zhuyin": "ㄧㄡˋ ˙ㄗ",
+  "zhuyin": "ㄧㄡˋ ㄗ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0103_01.webp"
@@ -1720,7 +1720,7 @@
  {
   "id": "VOC0111",
   "word": "柿子",
-  "zhuyin": "ㄕˋ ㄗˇ",
+  "zhuyin": "ㄕˋ ㄗ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0111_01.webp"
@@ -1944,7 +1944,7 @@
  {
   "id": "VOC0125",
   "word": "胡蘿蔔",
-  "zhuyin": "ㄏㄨˊ ㄌㄨㄛˊ ˙ㄅㄛ",
+  "zhuyin": "ㄏㄨˊ ㄌㄨㄛˊ ㄅㄛ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0125_01.webp"
@@ -1960,7 +1960,7 @@
  {
   "id": "VOC0126",
   "word": "白蘿蔔",
-  "zhuyin": "ㄅㄞˊ ㄌㄨㄛˊ ˙ㄅㄛ",
+  "zhuyin": "ㄅㄞˊ ㄌㄨㄛˊ ㄅㄛ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0126_01.webp",
@@ -1994,7 +1994,7 @@
  {
   "id": "VOC0128",
   "word": "番茄",
-  "zhuyin": "ㄈㄢ ㄐㄧㄚ",
+  "zhuyin": "ㄈㄢ ㄑㄧㄝˊ",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0128_01.webp"
@@ -2026,7 +2026,7 @@
  {
   "id": "VOC0130",
   "word": "茄子",
-  "zhuyin": "ㄐㄧㄚ ㄗˇ",
+  "zhuyin": "ㄑㄧㄝˊ ㄗ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0130_01.webp"
@@ -2267,7 +2267,7 @@
  {
   "id": "VOC0145",
   "word": "餅乾",
-  "zhuyin": "ㄅㄧㄥˇ ㄑㄧㄢˊ",
+  "zhuyin": "ㄅㄧㄥˇ ㄍㄢ",
   "category": "食物飲料",
   "images": [
    "images/VOC0145_01.webp"
@@ -2283,7 +2283,7 @@
  {
   "id": "VOC0146",
   "word": "饅頭",
-  "zhuyin": "ㄇㄢˊ ˙ㄊㄡ",
+  "zhuyin": "ㄇㄢˊ ㄊㄡ˙",
   "category": "食物飲料",
   "images": [
    "images/VOC0146_01.webp"
@@ -2523,7 +2523,7 @@
  {
   "id": "VOC0161",
   "word": "蘿蔔糕",
-  "zhuyin": "ㄌㄨㄛˊ ˙ㄅㄛ ㄍㄠ",
+  "zhuyin": "ㄌㄨㄛˊ ㄅㄛ˙ ㄍㄠ",
   "category": "食物飲料",
   "images": [
    "images/VOC0161_01.webp"
@@ -2795,7 +2795,7 @@
  {
   "id": "VOC0178",
   "word": "豆腐",
-  "zhuyin": "ㄉㄡˋ ˙ㄈㄨ",
+  "zhuyin": "ㄉㄡˋ ㄈㄨ˙",
   "category": "食物飲料",
   "images": [
    "images/VOC0178_01.webp"
@@ -3340,7 +3340,7 @@
  {
   "id": "VOC0212",
   "word": "蝦子",
-  "zhuyin": "ㄒㄧㄚ ˙ㄗ",
+  "zhuyin": "ㄒㄧㄚ ㄗ˙",
   "category": "食物飲料",
   "images": [
    "images/VOC0212_01.webp"
@@ -3552,7 +3552,7 @@
  {
   "id": "VOC0225",
   "word": "兔子",
-  "zhuyin": "ㄊㄨˋ ˙ㄗ",
+  "zhuyin": "ㄊㄨˋ ㄗ˙",
   "category": "動物昆蟲",
   "images": [
    "images/VOC0225_01.webp"
@@ -3584,7 +3584,7 @@
  {
   "id": "VOC0227",
   "word": "獅子",
-  "zhuyin": "ㄕ ˙ㄗ",
+  "zhuyin": "ㄕ ㄗ˙",
   "category": "動物昆蟲",
   "images": [
    "images/VOC0227_01.webp"
@@ -3616,7 +3616,7 @@
  {
   "id": "VOC0229",
   "word": "猴子",
-  "zhuyin": "ㄏㄡˊ ˙ㄗ",
+  "zhuyin": "ㄏㄡˊ ㄗ˙",
   "category": "動物昆蟲",
   "images": [
    "images/VOC0229_01.webp"
@@ -4193,7 +4193,7 @@
  {
   "id": "VOC0265",
   "word": "鴿子",
-  "zhuyin": "ㄍㄜ ˙ㄗ",
+  "zhuyin": "ㄍㄜ ㄗ˙",
   "category": "動物昆蟲",
   "images": [
    "images/VOC0265_01.webp"
@@ -4225,7 +4225,7 @@
  {
   "id": "VOC0267",
   "word": "燕子",
-  "zhuyin": "ㄧㄢˋ ˙ㄗ",
+  "zhuyin": "ㄧㄢˋ ㄗ˙",
   "category": "動物昆蟲",
   "images": [
    "images/VOC0267_01.webp"
@@ -4641,7 +4641,7 @@
  {
   "id": "VOC0293",
   "word": "蚊子",
-  "zhuyin": "ㄨㄣˊ ˙ㄗ",
+  "zhuyin": "ㄨㄣˊ ㄗ˙",
   "category": "動物昆蟲",
   "images": [
    "images/VOC0293_01.webp"
@@ -4817,7 +4817,7 @@
  {
   "id": "VOC0304",
   "word": "蠍子",
-  "zhuyin": "ㄒㄧㄝ ˙ㄗ",
+  "zhuyin": "ㄒㄧㄝ ㄗ˙",
   "category": "動物昆蟲",
   "images": [
    "images/VOC0304_01.webp"
@@ -5233,7 +5233,7 @@
  {
   "id": "VOC0330",
   "word": "竹子",
-  "zhuyin": "ㄓㄨˊ ˙ㄗ",
+  "zhuyin": "ㄓㄨˊ ㄗ˙",
   "category": "植物自然",
   "images": [
    "images/VOC0330_01.webp"
@@ -5425,7 +5425,7 @@
  {
   "id": "VOC0342",
   "word": "湖泊",
-  "zhuyin": "ㄏㄨˊ ㄆㄛˋ",
+  "zhuyin": "ㄏㄨˊ ㄆㄛ",
   "category": "植物自然",
   "images": [
    "images/VOC0342_01.webp"
@@ -5489,7 +5489,7 @@
  {
   "id": "VOC0346",
   "word": "沙子",
-  "zhuyin": "ㄕㄚ ˙ㄗ",
+  "zhuyin": "ㄕㄚ ㄗ˙",
   "category": "植物自然",
   "images": [
    "images/VOC0346_01.webp"
@@ -5505,7 +5505,7 @@
  {
   "id": "VOC0347",
   "word": "石頭",
-  "zhuyin": "ㄕˊ ˙ㄊㄡ",
+  "zhuyin": "ㄕˊ ㄊㄡ˙",
   "category": "植物自然",
   "images": [
    "images/VOC0347_01.webp"
@@ -5665,7 +5665,7 @@
  {
   "id": "VOC0357",
   "word": "月亮",
-  "zhuyin": "ㄩㄝˋ ˙ㄌㄧㄤ",
+  "zhuyin": "ㄩㄝˋ ㄌㄧㄤ˙",
   "category": "植物自然",
   "images": [
    "images/VOC0357_01.webp"
@@ -5681,7 +5681,7 @@
  {
   "id": "VOC0358",
   "word": "星星",
-  "zhuyin": "ㄒㄧㄥ ˙ㄒㄧㄥ",
+  "zhuyin": "ㄒㄧㄥ ㄒㄧㄥ˙",
   "category": "植物自然",
   "images": [
    "images/VOC0358_01.webp"
@@ -6193,7 +6193,7 @@
  {
   "id": "VOC0390",
   "word": "帆船",
-  "zhuyin": "ㄈㄢ ㄔㄨㄢˊ",
+  "zhuyin": "ㄈㄢˊ ㄔㄨㄢˊ",
   "category": "交通",
   "images": [
    "images/VOC0390_01.webp"
@@ -6465,7 +6465,7 @@
  {
   "id": "VOC0407",
   "word": "褲子",
-  "zhuyin": "ㄎㄨˋ ˙ㄗ",
+  "zhuyin": "ㄎㄨˋ ㄗ˙",
   "category": "衣物",
   "images": [
    "images/VOC0407_01.webp"
@@ -6481,7 +6481,7 @@
  {
   "id": "VOC0408",
   "word": "帽子",
-  "zhuyin": "ㄇㄠˋ ˙ㄗ",
+  "zhuyin": "ㄇㄠˋ ㄗ˙",
   "category": "衣物",
   "images": [
    "images/VOC0408_01.webp"
@@ -6497,7 +6497,7 @@
  {
   "id": "VOC0409",
   "word": "襪子",
-  "zhuyin": "ㄨㄚˋ ˙ㄗ",
+  "zhuyin": "ㄨㄚˋ ㄗ˙",
   "category": "衣物",
   "images": [
    "images/VOC0409_01.webp"
@@ -6513,7 +6513,7 @@
  {
   "id": "VOC0410",
   "word": "鞋子",
-  "zhuyin": "ㄒㄧㄝˊ ˙ㄗ",
+  "zhuyin": "ㄒㄧㄝˊ ㄗ˙",
   "category": "衣物",
   "images": [
    "images/VOC0410_01.webp"
@@ -6593,7 +6593,7 @@
  {
   "id": "VOC0415",
   "word": "裙子",
-  "zhuyin": "ㄑㄩㄣˊ ˙ㄗ",
+  "zhuyin": "ㄑㄩㄣˊ ㄗ˙",
   "category": "衣物",
   "images": [
    "images/VOC0415_01.webp"
@@ -6657,7 +6657,7 @@
  {
   "id": "VOC0419",
   "word": "牛仔褲",
-  "zhuyin": "ㄋㄧㄡˊ ㄗˇ ㄎㄨˋ",
+  "zhuyin": "ㄋㄧㄡˊ ㄗㄞˇ ㄎㄨˋ",
   "category": "衣物",
   "images": [
    "images/VOC0419_01.webp"
@@ -6881,7 +6881,7 @@
  {
   "id": "VOC0433",
   "word": "靴子",
-  "zhuyin": "ㄒㄩㄝ ˙ㄗ",
+  "zhuyin": "ㄒㄩㄝ ㄗ˙",
   "category": "衣物",
   "images": [
    "images/VOC0433_01.webp"
@@ -7137,7 +7137,7 @@
  {
   "id": "VOC0449",
   "word": "桌子",
-  "zhuyin": "ㄓㄨㄛ ˙ㄗ",
+  "zhuyin": "ㄓㄨㄛ ㄗ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0449_01.webp"
@@ -7153,7 +7153,7 @@
  {
   "id": "VOC0450",
   "word": "椅子",
-  "zhuyin": "ㄧˇ ˙ㄗ",
+  "zhuyin": "ㄧˇ ㄗ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0450_01.webp"
@@ -7201,7 +7201,7 @@
  {
   "id": "VOC0453",
   "word": "枕頭",
-  "zhuyin": "ㄓㄣˇ ˙ㄊㄡ",
+  "zhuyin": "ㄓㄣˇ ㄊㄡ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0453_01.webp"
@@ -7249,7 +7249,7 @@
  {
   "id": "VOC0456",
   "word": "毯子",
-  "zhuyin": "ㄊㄢˇ ˙ㄗ",
+  "zhuyin": "ㄊㄢˇ ㄗ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0456_01.webp"
@@ -7649,7 +7649,7 @@
  {
   "id": "VOC0481",
   "word": "微波爐",
-  "zhuyin": "ㄨㄟ ㄅㄛ ㄌㄨˊ",
+  "zhuyin": "ㄨㄟˊ ㄅㄛ ㄌㄨˊ",
   "category": "居家用品",
   "images": [
    "images/VOC0481_01.webp"
@@ -7825,7 +7825,7 @@
  {
   "id": "VOC0492",
   "word": "鏡子",
-  "zhuyin": "ㄐㄧㄥˋ ˙ㄗ",
+  "zhuyin": "ㄐㄧㄥˋ ㄗ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0492_01.webp"
@@ -7985,7 +7985,7 @@
  {
   "id": "VOC0502",
   "word": "鑰匙",
-  "zhuyin": "ㄧㄠˋ ˙ㄕ",
+  "zhuyin": "ㄧㄠˋ ㄕ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0502_01.webp"
@@ -8081,7 +8081,7 @@
  {
   "id": "VOC0508",
   "word": "相框",
-  "zhuyin": "ㄒㄧㄤ ㄎㄨㄤˋ",
+  "zhuyin": "ㄒㄧㄤ ㄎㄨㄤ",
   "category": "居家用品",
   "images": [
    "images/VOC0508_01.webp"
@@ -8097,7 +8097,7 @@
  {
   "id": "VOC0509",
   "word": "籃子",
-  "zhuyin": "ㄌㄢˊ ˙ㄗ",
+  "zhuyin": "ㄌㄢˊ ㄗ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0509_01.webp"
@@ -8113,7 +8113,7 @@
  {
   "id": "VOC0510",
   "word": "箱子",
-  "zhuyin": "ㄒㄧㄤ ˙ㄗ",
+  "zhuyin": "ㄒㄧㄤ ㄗ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0510_01.webp"
@@ -8129,7 +8129,7 @@
  {
   "id": "VOC0511",
   "word": "盒子",
-  "zhuyin": "ㄏㄜˊ ˙ㄗ",
+  "zhuyin": "ㄏㄜˊ ㄗ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0511_01.webp"
@@ -8209,7 +8209,7 @@
  {
   "id": "VOC0516",
   "word": "繩子",
-  "zhuyin": "ㄕㄥˊ ˙ㄗ",
+  "zhuyin": "ㄕㄥˊ ㄗ˙",
   "category": "居家用品",
   "images": [
    "images/VOC0516_01.webp"
@@ -8241,7 +8241,7 @@
  {
   "id": "VOC0518",
   "word": "盤子",
-  "zhuyin": "ㄆㄢˊ ˙ㄗ",
+  "zhuyin": "ㄆㄢˊ ㄗ˙",
   "category": "餐廚衛生",
   "images": [
    "images/VOC0518_01.webp"
@@ -8257,7 +8257,7 @@
  {
   "id": "VOC0519",
   "word": "杯子",
-  "zhuyin": "ㄅㄟ ˙ㄗ",
+  "zhuyin": "ㄅㄟ ㄗ˙",
   "category": "餐廚衛生",
   "images": [
    "images/VOC0519_01.webp"
@@ -8273,7 +8273,7 @@
  {
   "id": "VOC0520",
   "word": "筷子",
-  "zhuyin": "ㄎㄨㄞˋ ˙ㄗ",
+  "zhuyin": "ㄎㄨㄞˋ ㄗ˙",
   "category": "餐廚衛生",
   "images": [
    "images/VOC0520_01.webp"
@@ -8305,7 +8305,7 @@
  {
   "id": "VOC0522",
   "word": "叉子",
-  "zhuyin": "ㄔㄚ ˙ㄗ",
+  "zhuyin": "ㄔㄚ ㄗ˙",
   "category": "餐廚衛生",
   "images": [
    "images/VOC0522_01.webp"
@@ -8369,7 +8369,7 @@
  {
   "id": "VOC0526",
   "word": "鍋子",
-  "zhuyin": "ㄍㄨㄛ ˙ㄗ",
+  "zhuyin": "ㄍㄨㄛ ㄗ˙",
   "category": "餐廚衛生",
   "images": [
    "images/VOC0526_01.webp"
@@ -8849,7 +8849,7 @@
  {
   "id": "VOC0556",
   "word": "梳子",
-  "zhuyin": "ㄕㄨ ˙ㄗ",
+  "zhuyin": "ㄕㄨ ㄗ˙",
   "category": "餐廚衛生",
   "images": [
    "images/VOC0556_01.webp"
@@ -9617,7 +9617,7 @@
  {
   "id": "VOC0604",
   "word": "娃娃",
-  "zhuyin": "ㄨㄚˊ ˙ㄨㄚ",
+  "zhuyin": "ㄨㄚˊ ㄨㄚ˙",
   "category": "學校休閒",
   "images": [
    "images/VOC0604_01.webp"
@@ -11369,7 +11369,7 @@
  {
   "id": "VOC0713",
   "word": "咳嗽",
-  "zhuyin": "ㄎㄜˊ ˙ㄙㄡ",
+  "zhuyin": "ㄎㄜˊ ㄙㄡ˙",
   "category": "動作",
   "images": [
    "images/VOC0713_01.webp"
@@ -11385,7 +11385,7 @@
  {
   "id": "VOC0714",
   "word": "打哈欠",
-  "zhuyin": "ㄉㄚˇ ㄏㄚ ˙ㄑㄧㄢ",
+  "zhuyin": "ㄉㄚˇ ㄏㄚ ㄑㄧㄢ˙",
   "category": "動作",
   "images": [
    "images/VOC0714_01.webp"
@@ -11769,7 +11769,7 @@
  {
   "id": "VOC0738",
   "word": "微笑",
-  "zhuyin": "ㄨㄟ ㄒㄧㄠˋ",
+  "zhuyin": "ㄨㄟˊ ㄒㄧㄠˋ",
   "category": "動作",
   "images": [
    "images/VOC0738_01.webp"
@@ -12009,7 +12009,7 @@
  {
   "id": "VOC0753",
   "word": "擦桌子",
-  "zhuyin": "ㄘㄚ ㄓㄨㄛ ˙ㄗ",
+  "zhuyin": "ㄘㄚ ㄓㄨㄛ ㄗ˙",
   "category": "動作",
   "images": [
    "images/VOC0753_01.webp"
@@ -13831,7 +13831,7 @@
  {
   "id": "VOC0867",
   "word": "星期一",
-  "zhuyin": "ㄒㄧㄥ ㄑㄧ ㄧ",
+  "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄧ",
   "category": "時間方位",
   "images": [
    "images/VOC0867_01.webp"
@@ -13847,7 +13847,7 @@
  {
   "id": "VOC0868",
   "word": "星期二",
-  "zhuyin": "ㄒㄧㄥ ㄑㄧ ㄦˋ",
+  "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄦˋ",
   "category": "時間方位",
   "images": [
    "images/VOC0868_01.webp"
@@ -13863,7 +13863,7 @@
  {
   "id": "VOC0869",
   "word": "星期三",
-  "zhuyin": "ㄒㄧㄥ ㄑㄧ ㄙㄢ",
+  "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄙㄢ",
   "category": "時間方位",
   "images": [
    "images/VOC0869_01.webp"
@@ -13879,7 +13879,7 @@
  {
   "id": "VOC0870",
   "word": "星期四",
-  "zhuyin": "ㄒㄧㄥ ㄑㄧ ㄙˋ",
+  "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄙˋ",
   "category": "時間方位",
   "images": [
    "images/VOC0870_01.webp"
@@ -13895,7 +13895,7 @@
  {
   "id": "VOC0871",
   "word": "星期五",
-  "zhuyin": "ㄒㄧㄥ ㄑㄧ ㄨˇ",
+  "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄨˇ",
   "category": "時間方位",
   "images": [
    "images/VOC0871_01.webp"
@@ -13911,7 +13911,7 @@
  {
   "id": "VOC0872",
   "word": "星期六",
-  "zhuyin": "ㄒㄧㄥ ㄑㄧ ㄌㄧㄡˋ",
+  "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄌㄧㄡˋ",
   "category": "時間方位",
   "images": [
    "images/VOC0872_01.webp"
@@ -13927,7 +13927,7 @@
  {
   "id": "VOC0873",
   "word": "星期日",
-  "zhuyin": "ㄒㄧㄥ ㄑㄧ ㄖˋ",
+  "zhuyin": "ㄒㄧㄥ ㄑㄧˊ ㄖˋ",
   "category": "時間方位",
   "images": [
    "images/VOC0873_01.webp"
@@ -15367,7 +15367,7 @@
  {
   "id": "VOC0963",
   "word": "肚子餓",
-  "zhuyin": "ㄉㄨˋ ˙ㄗ ㄜˋ",
+  "zhuyin": "ㄉㄨˋ ㄗ˙ ㄜˋ",
   "category": "狀態情緒需求",
   "images": [
    "images/VOC0963_01.webp"
@@ -15415,7 +15415,7 @@
  {
   "id": "VOC0966",
   "word": "肚子痛",
-  "zhuyin": "ㄉㄨˋ ˙ㄗ ㄊㄨㄥˋ",
+  "zhuyin": "ㄉㄨˋ ㄗ˙ ㄊㄨㄥˋ",
   "category": "狀態情緒需求",
   "images": [
    "images/VOC0966_01.webp"
@@ -15543,7 +15543,7 @@
  {
   "id": "VOC0974",
   "word": "危險",
-  "zhuyin": "ㄨㄟ ㄒㄧㄢˇ",
+  "zhuyin": "ㄨㄟˊ ㄒㄧㄢˇ",
   "category": "狀態情緒需求",
   "images": [
    "images/VOC0974_01.webp"
@@ -15615,7 +15615,7 @@
  {
   "id": "VOC0979",
   "word": "謝謝",
-  "zhuyin": "ㄒㄧㄝˋ ˙ㄒㄧㄝ",
+  "zhuyin": "ㄒㄧㄝˋ ㄒㄧㄝ˙",
   "category": "狀態情緒需求",
   "images": [],
   "primaryImage": "",
@@ -15811,7 +15811,7 @@
  {
   "id": "VOC0993",
   "word": "我們",
-  "zhuyin": "ㄨㄛˇ ˙ㄇㄣ",
+  "zhuyin": "ㄨㄛˇ ㄇㄣ˙",
   "category": "狀態情緒需求",
   "images": [],
   "primaryImage": "",
@@ -15825,7 +15825,7 @@
  {
   "id": "VOC0994",
   "word": "你們",
-  "zhuyin": "ㄋㄧˇ ˙ㄇㄣ",
+  "zhuyin": "ㄋㄧˇ ㄇㄣ˙",
   "category": "狀態情緒需求",
   "images": [],
   "primaryImage": "",
@@ -15839,7 +15839,7 @@
  {
   "id": "VOC0995",
   "word": "他們",
-  "zhuyin": "ㄊㄚ ˙ㄇㄣ",
+  "zhuyin": "ㄊㄚ ㄇㄣ˙",
   "category": "狀態情緒需求",
   "images": [],
   "primaryImage": "",
@@ -15881,7 +15881,7 @@
  {
   "id": "VOC0998",
   "word": "什麼",
-  "zhuyin": "ㄕㄣˊ ˙ㄇㄜ",
+  "zhuyin": "ㄕㄣˊ ㄇㄜ˙",
   "category": "狀態情緒需求",
   "images": [],
   "primaryImage": "",

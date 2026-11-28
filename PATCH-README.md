@@ -1,31 +1,31 @@
-# PATCH-README｜v22.6.10（GitHub 目前）→ v22.6.11 美術改版第五階段（V8 腳踏車與火車）
+# PATCH-README｜v22.6.11（GitHub 目前）→ v22.6.12 詞彙注音修正（A 類 19 詞＋輕聲寫法 ㄗ˙）
 
-- **更新前**：GitHub main 提交 `7136b7d`（v22.6.10，已部署）
-- **更新後**：v22.6.11（建置 `20261128-NJ5`）
-- **資料遷移**：沒有。預設畫面不變。
+- **更新前**：GitHub main 提交 `81f5949`（v22.6.11，已部署）
+- **更新後**：v22.6.12（建置 `20261128-ZY`）
+- **資料遷移**：不需要。學生裝置上的教材在開網站時會自動換成新注音；老師在後台手動改過的注音會保留。
 
 ## 要上傳的網站檔案
 | 檔案 | 說明 |
 |---|---|
-| `index.html` | P44：腳踏車與火車的背景、路面、交通工具圖片 |
-| `assets/themes/nature-journey/theme.css` | 圖層、路面、交通工具、蒸汽樣式 |
-| `assets/themes/nature-journey/manifest.json` | 素材狀態更新 |
-| `assets/themes/nature-journey/manifest-v8-audit.json` | V8 驗收紀錄（新增） |
-| `assets/themes/nature-journey/backgrounds/*.webp` | 4 張背景（新增） |
-| `assets/themes/nature-journey/tracks/*.webp` | 小徑、鐵軌（新增） |
-| `assets/themes/nature-journey/vehicles/*.webp` | 腳踏車、火車頭、車廂、蒸汽（新增） |
+| `vocab/vocabulary.json` | 19 個詞的注音修正（抹布維持 ㄇㄛˇ ㄅㄨˋ）；所有輕聲改寫成 ㄗ˙ |
+| `vocab/language-metadata.json` | 說明文字中的輕聲改寫成 ㄗ˙ |
+| `vocab/pronunciation_changes.csv` | 修改紀錄（新增 19 筆） |
+| `vocab/manifest.json` | 修改筆數 9 → 28 |
+| `index.html` | 輕聲顯示與轉換（`zyFix`）；版本號 |
 
-開發用的檔案也一起上傳，不影響網站：`tests/`、文件。
+開發用的檔案也一起上傳，不影響網站：`tests/`、文件、`VOCAB-AUDIT-REPORT.md`、`VOCAB-AUDIT.csv`。
 
 ## 部署方式（GitHub Desktop）
 1. 勾選全部變更。
-2. Commit，例如「v22.6.11 腳踏車與火車圖片」。
+2. Commit，例如「v22.6.12 注音修正」。
 3. Push origin。
 
 ## 更新後驗收
-見 `THEME-NATURE-STAGE5-REPORT.md` 第 8 節。
+1. 等 1～2 分鐘，按 ⌘ + Shift + R 重新整理網站。
+2. 後台更改 → 詞彙庫，搜尋「餅乾」「番茄」「星期一」「微笑」，看注音是否已更新。
+3. 用有這些詞的分類練習一次，看注音輸入格的提示是否為新注音。
+4. 練習「爸爸」「橘子」等輕聲詞：注音顯示為 ㄅㄚ˙、ㄗ˙，打字時先打注音、最後打 ˙。
 
 ## 測試結果
 - jsdom：1821 通過／10 失敗（和修改前相同，是測試環境缺少舊版樣本檔）。
-- e2e：694 通過／0 失敗，包含新增的 `theme-nature-stage5.js` 16 項。
-- 尚未在 iPad、iPhone 上看過預覽。
+- e2e：**702 通過／0 失敗**，包含 `tests/e2e/vocab-zhuyin-fix.js` 8 項（19 詞修正、抹布維持、舊裝置同步、老師修改保留、提示讀法、輕聲寫法 ㄗ˙、舊寫法相容、沒有錯誤）。

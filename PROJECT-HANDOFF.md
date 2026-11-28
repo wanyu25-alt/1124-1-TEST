@@ -5,7 +5,20 @@
 > **重要教訓**：增量包必須以 GitHub 實際提交為基準（不是舊 ZIP）；交付前比對校驗碼；部署後用 Console `APP.build+' '+APP.id` 確認版本。教師以 GitHub 網頁版「Add file → Upload files」上傳，**只能拖入檔案本身，不能拖整個資料夾**（曾因此產生子資料夾 vocabulary-express-v22_2-patch／v22_3-patch，待刪除）。
 > 新對話請提供：GitHub 目前的實際檔案（或最新完整網站）＋本文件＋DEVELOPMENT-ROADMAP.md。
 
-## 0-S. 美術改版第五階段：V8 腳踏車與火車素材（最新，v22.6.11，建置 20261128-NJ5，未推送）
+## 0-T. 詞彙注音修正（最新，v22.6.12，建置 20261128-ZY，未推送）
+- 檢查報告：`VOCAB-AUDIT-REPORT.md`、`VOCAB-AUDIT.csv`（A 很可能錯誤 20、B 兩種讀法 12、C 沒有圖片 50）。
+- A 類 19 詞已修正（抹布老師決定維持 ㄇㄛˇ ㄅㄨˋ）；B 類等老師決定。
+- 注音只存在 `vocab/vocabulary.json`；裝置上的 `S.cards[].zy` 由 `LIB.sync()` 依 `LIB.eff(id)` 重建。
+  - 老師覆寫的注音存在 `S.lib.ov[id].zy`，會優先使用。
+- 逐音提示 `ZG.charPlan` 依詞的注音和 pinyin-pro 預設讀音動態決定播放方式，注音修正後會自動調整。
+- **輕聲寫法**：統一為「注音在前、˙ 在後」（ㄗ˙）。
+  - `zyFix(z)` 把舊寫法 ˙ㄗ 轉成 ㄗ˙。
+  - `py2zy` 輸出新寫法。
+  - `LIB.SYL` 兩種寫法都接受。
+  - 打字順序仍由 `ZG.norm` 保證是 ˙ 最後。
+- 測試：`tests/e2e/vocab-zhuyin-fix.js`（8 項）；`t180` ⑨ 的血液注音改為新值。
+
+## 0-S. 美術改版第五階段：V8 腳踏車與火車素材（v22.6.11，建置 20261128-NJ5，已推送 81f5949）
 - P44（P43 之後）`NJV`：
   - `NJV.F`：每種交通工具各圖層的視差速度。
   - `NJV.html(k)`：交通工具的圖片標記，只在主題開啟且 manifest 有 src 時產生。

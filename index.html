@@ -391,7 +391,7 @@ body.aid-calm #scene{max-height:90px;overflow:hidden}body.aid-calm .stc .ste{dis
 <script src="lib/pinyin-pro.js"></script>
 <script>
 /* ===== 基本工具 ===== */
-const APP={build:'v22.6.11',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
+const APP={build:'v22.6.12',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9);
@@ -483,7 +483,7 @@ function py2zy(p){
   if('jqx'.includes(ini)&&ini&&fin[0]==='u')fin='v'+fin.slice(1);
   if(['zh','ch','sh','r','z','c','s'].includes(ini)&&fin==='i')fin=''}
  const f=fin===''?'':FIN[fin];if(f===undefined)return '?';
- return(t===5?'˙':'')+(INI[ini]||'')+f+(t===5?'':TONE[t]);
+ return(INI[ini]||'')+f+TONE[t];/* v22.6.12 輕聲符號放在最後（ㄗ˙），和打字順序一致 */
 }
 function autoZy(text){
  if(!window.pinyinPro)return null;
@@ -739,7 +739,7 @@ function startRound(){RE.flush();{const ao=document.getElementById('arr');if(ao)
 }
 function showQ(reveal){if(typed())return showK();if(S.set.mode==='speak')return showS(reveal);if(S.set.mode==='pick')return PICK.show(reveal);if(S.set.mode==='expose')return EXP.show();if(CBG.is(S.set.mode))return CBG.show(reveal);
  const c=G.cur,ch=[...c.text],zy=(c.zy||'').split(/\s+/),h=G.used.zy&&G.used.zyBtn?'full':S.set.hint;
- const rt=i=>{const z0=zy[i]||'',z=/˙$/.test(z0)?'˙'+z0.slice(0,-1):z0;return h==='full'?z:h==='partial'?([...z].find(x=>x!=='˙')||''):''};
+ const rt=i=>{const z=zyFix(zy[i]||'');return h==='full'?z:h==='partial'?([...z].find(x=>x!=='˙')||''):''};
  const showT=reveal||S.set.showText;
  $('#mid').innerHTML=(c.img?`<img id="pic" src="${c.img}" alt="">`:'')+
   `<div id="word">${ch.map((x,i)=>`<ruby>${showT?esc(x):'□'}<rt>${esc(rt(i))}</rt></ruby>`).join('')}</div>`;
@@ -1374,6 +1374,8 @@ function goHome(){
 function hmGo(c){$('#hm').remove();G.paused=false;if(c){G.pause=(G.pause||0)+Date.now()-G.pt;foc();if(V2.stp)V2.listen();return}quitLog();leave()}
 function leave(){PH.restore();AM.stop();document.body.classList.remove('ig');stopSpeak();stopAsr();micStop();musStop();G.on=false;G.paused=false;if(window.speechSynthesis)speechSynthesis.cancel();document.querySelectorAll('.ov').forEach(o=>o.remove());tab(1)}
 const ZS=/[\u3105-\u3129ˊˇˋ˙]/;
+/* v22.6.12 輕聲統一寫成「注音在前、˙ 在後」（ㄗ˙）；舊資料的 ˙ㄗ 自動轉換 */
+const zyFix=z=>String(z||'').replace(/˙([\u3105-\u3129]+)/g,'$1˙');
 const zyToks=z=>(z||'').split(/\s+/).map(t=>{const one=/一聲/.test(t),a=[...t.replace(/二聲/g,'ˊ').replace(/三聲/g,'ˇ').replace(/四聲/g,'ˋ').replace(/輕聲/g,'˙').replace(/一聲/g,'')].filter(c=>ZS.test(c));
  if(a.length&&(one||!a.some(c=>/[ˊˇˋ˙]/.test(c))))a.push(' ');return a}).filter(a=>a.length);
 const DEV=()=>/iPad|Android/.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Macintosh/.test(navigator.userAgent))?'tablet':'desktop';
@@ -2472,7 +2474,7 @@ CB.relOn=(id,on)=>{const p=LRN.cur(),o=CB.p3();LRN.upd(p.id,{p3:{...(p.p3||{}),r
 CB.addForm=()=>{const g=k=>($('#'+k)||{}).value||'',s=CBUI.sel;const cb=CB.add({rel:g('cb_rel'),parts:[g('cb_a'),g('cb_b'),g('cb_c')],text:g('cb_text'),ctx:g('cb_ctx'),ok:$('#cb_ok').checked,alts:lst2(g('cb_alt')),approx:lst2(g('cb_apx'))});if(cb){CBUI.sel.rel=cb.rel;tch()}};
 CB.newCard=()=>{const t=($('#cw_t')||{}).value.replace(/[^一-鿿]/g,''),z=($('#cw_z')||{}).value.trim()||autoZy(t)||'';if(!t)return alert('請輸入詞彙');if(S.cards.some(c=>c.text===t))return alert('已有這個詞彙');
  S.cards.push({id:'w'+uid(),text:t,zy:z,img:'',audio:'',cats:[],part:true,created:Date.now(),modified:Date.now()});save();tch()};
-const STARTW=[['喝','ㄏㄜ','動詞'],['吃','ㄔ','動詞'],['穿','ㄔㄨㄢ','動詞'],['拿','ㄋㄚˊ','動詞'],['水','ㄕㄨㄟˇ','名詞'],['飯','ㄈㄢˋ','名詞'],['鞋','ㄒㄧㄝˊ','名詞'],['要','ㄧㄠˋ',''],['不要','ㄅㄨˋ ㄧㄠˋ',''],['玩具','ㄨㄢˊ ㄐㄩˋ','名詞'],['外套','ㄨㄞˋ ㄊㄠˋ','名詞'],['大','ㄉㄚˋ','形容詞／特徵詞'],['小','ㄒㄧㄠˇ','形容詞／特徵詞'],['球','ㄑㄧㄡˊ','名詞'],['媽媽','ㄇㄚ ˙ㄇㄚ','名詞'],['爸爸','ㄅㄚˋ ˙ㄅㄚ','名詞'],['跑','ㄆㄠˇ','動詞'],['鞋子','ㄒㄧㄝˊ ˙ㄗ','名詞'],['在','ㄗㄞˋ',''],['門口','ㄇㄣˊ ㄎㄡˇ','名詞'],['去','ㄑㄩˋ','動詞'],['廁所','ㄘㄜˋ ㄙㄨㄛˇ','名詞'],['家','ㄐㄧㄚ','名詞'],['睡覺','ㄕㄨㄟˋ ㄐㄧㄠˋ','動詞'],['好','ㄏㄠˇ',''],['冷','ㄌㄥˇ',''],['肚子','ㄉㄨˋ ˙ㄗ','名詞'],['痛','ㄊㄨㄥˋ',''],['再','ㄗㄞˋ',''],['一次','ㄧ ㄘˋ',''],['還','ㄏㄞˊ',''],['了','˙ㄌㄜ',''],['蘋果','ㄆㄧㄥˊ ㄍㄨㄛˇ','名詞'],['香蕉','ㄒㄧㄤ ㄐㄧㄠ','名詞'],['麵包','ㄇㄧㄢˋ ㄅㄠ','名詞']];
+const STARTW=[['喝','ㄏㄜ','動詞'],['吃','ㄔ','動詞'],['穿','ㄔㄨㄢ','動詞'],['拿','ㄋㄚˊ','動詞'],['水','ㄕㄨㄟˇ','名詞'],['飯','ㄈㄢˋ','名詞'],['鞋','ㄒㄧㄝˊ','名詞'],['要','ㄧㄠˋ',''],['不要','ㄅㄨˋ ㄧㄠˋ',''],['玩具','ㄨㄢˊ ㄐㄩˋ','名詞'],['外套','ㄨㄞˋ ㄊㄠˋ','名詞'],['大','ㄉㄚˋ','形容詞／特徵詞'],['小','ㄒㄧㄠˇ','形容詞／特徵詞'],['球','ㄑㄧㄡˊ','名詞'],['媽媽','ㄇㄚ ㄇㄚ˙','名詞'],['爸爸','ㄅㄚˋ ㄅㄚ˙','名詞'],['跑','ㄆㄠˇ','動詞'],['鞋子','ㄒㄧㄝˊ ㄗ˙','名詞'],['在','ㄗㄞˋ',''],['門口','ㄇㄣˊ ㄎㄡˇ','名詞'],['去','ㄑㄩˋ','動詞'],['廁所','ㄘㄜˋ ㄙㄨㄛˇ','名詞'],['家','ㄐㄧㄚ','名詞'],['睡覺','ㄕㄨㄟˋ ㄐㄧㄠˋ','動詞'],['好','ㄏㄠˇ',''],['冷','ㄌㄥˇ',''],['肚子','ㄉㄨˋ ㄗ˙','名詞'],['痛','ㄊㄨㄥˋ',''],['再','ㄗㄞˋ',''],['一次','ㄧ ㄘˋ',''],['還','ㄏㄞˊ',''],['了','ㄌㄜ˙',''],['蘋果','ㄆㄧㄥˊ ㄍㄨㄛˇ','名詞'],['香蕉','ㄒㄧㄤ ㄐㄧㄠ','名詞'],['麵包','ㄇㄧㄢˋ ㄅㄠ','名詞']];
 const STARTC=[['act_obj','喝,水'],['act_obj','吃,飯'],['act_obj','穿,鞋'],['act_obj','喝,飯',0],['act_obj','吃,水',0],['act_obj','穿,水',0],['need_obj','要,水'],['need_obj','要,玩具'],['refuse_obj','不要,飯'],['refuse_obj','不要,外套'],['feat_obj','大,球'],['feat_obj','小,球'],['person_act','媽媽,吃'],['person_act','爸爸,跑'],['obj_loc','鞋子,在,門口'],['act_place','去,廁所'],['act_place','在,家,睡覺'],['state','好,冷'],['state','肚子,痛'],['again_end','再,一次'],['again_end','還,要'],['again_end','好,了']];
 CB.starter=()=>{if(!confirm('載入示範教材？會新增約 35 個文字詞彙（標示為「詞彙零件」，不會出現在一般練習）與約 22 個示範組合及一個 3×3 矩陣；已有的詞彙不會重複。'))return;
  const idOf=t=>{let c=S.cards.find(x=>x.text===t);return c?c.id:null};
@@ -2629,7 +2631,7 @@ MV.relSoon=()=>{const my=++MV.rel;let n=0;const f=()=>{if(MV.rel!==my||!mus.hold
 MV.syncMusic=()=>{try{if(G.on&&S.set.mode==='speak'&&V2.micAllowed()&&!V2.noMic)MV.hold();else if(mus.hold)MV.relSoon()}catch(e){}};
 /* ---------- 語音辨識結果判斷 ---------- */
 MV.zy=t=>{try{return window.pinyinPro&&/[一-鿿]/.test(t)?autoZy(t).split(/\s+/).filter(Boolean):null}catch(e){return null}};
-MV.tgtZy=c=>{const a=MV.zy(c.text),b=(c.zy||'').trim().split(/\s+/).filter(Boolean);return[a,b.length?b:null].filter(Boolean)};
+MV.tgtZy=c=>{const a=MV.zy(c.text),b=zyFix(c.zy||'').trim().split(/\s+/).filter(Boolean);return[a,b.length?b:null].filter(Boolean)};
 /* 回傳 {by:'homophone'} 可視為正確；{near:true} 接近但不算對（不扣分、不算錯）；null 無關 */
 MV.judge=alts=>{const c=G.cur;if(!c)return null;const tz=MV.tgtZy(c),tl=[...nz(c.text)].length;if(!tz.length)return null;
  let near=false;for(const t of alts){if(!t||!/[一-鿿]/.test(t))continue;const hz=MV.zy(t);if(!hz)continue;
@@ -4859,7 +4861,7 @@ const LIB={base:null,cats:null,man:null,err:'',loading:null,ui:{q:'',cat:'',img:
  /* ---- 把「已啟用」的詞彙放進 S.cards（相對網址圖片；教師自己加的圖才是 data URL）---- */
  card(w){const o=w.ov,s=LIB.st(),approved=w.rv==='approved',prim=w.prim,
   cm=s.cm[w.catId],lcm=w.lvId?s.cm[w.lvId]:null,cats=[...new Set([cm,lcm,...w.extraCats].filter(Boolean))];
-  return{id:w.id,text:w.text,zy:w.zy,img:approved&&prim?LIB.url(prim):'',imgs:w.imgs.map(LIB.url),libPrim:prim?LIB.url(prim):'',audio:o.audio||'',cats,created:o.created||Date.now(),modified:Date.now(),lib:1,libRv:w.rv}},
+  return{id:w.id,text:w.text,zy:zyFix(w.zy),img:approved&&prim?LIB.url(prim):'',imgs:w.imgs.map(LIB.url),libPrim:prim?LIB.url(prim):'',audio:o.audio||'',cats,created:o.created||Date.now(),modified:Date.now(),lib:1,libRv:w.rv}},
  sync(){const s=LIB.st();if(!LIB.base)return 0;LIB.catSync();let n=0;
   /* 保存要被拿掉的詞彙錄音，之後再啟用能還原 */
   S.cards.forEach(c=>{if(c.lib&&c.audio){(s.ov[c.id]=s.ov[c.id]||{}).audio=c.audio}});
@@ -4883,7 +4885,7 @@ const LIB={base:null,cats:null,man:null,err:'',loading:null,ui:{q:'',cat:'',img:
   else if(m==='random'){const last=(L.last||{})[q.id];const c=q.imgs.filter(x=>x!==last);u=(c.length?c:q.imgs)[Math.floor(Math.random()*(c.length||n))];(L.last=L.last||{})[q.id]=u}
   q.img=u;q._alts=q.imgs.filter(x=>x!==u);const o=byId(q.id);if(o)o.img=u;L._q={k:key,id:q.id,u};const nm=u.startsWith('data:')?'自行新增圖片':u.split('/').pop();(L.use[q.id]=L.use[q.id]||{})[nm]=(L.use[q.id][nm]||0)+1},
  /* ---- 注音：格式檢查與「需人工確認」清單（不自動改注音）---- */
- SYL:/^˙?[ㄅ-ㄩ]+[ˊˇˋ]?$/,
+ SYL:/^(˙?[ㄅ-ㄩ]+[ˊˇˋ]?|[ㄅ-ㄩ]+˙)$/,
  POLY:{行:'行（ㄒㄧㄥˊ／ㄏㄤˊ）',長:'長（ㄔㄤˊ／ㄓㄤˇ）',重:'重（ㄓㄨㄥˋ／ㄔㄨㄥˊ）',樂:'樂（ㄌㄜˋ／ㄩㄝˋ）',了:'了（ㄌㄜ˙／ㄌㄧㄠˇ）',還:'還（ㄏㄞˊ／ㄏㄨㄢˊ）',為:'為（ㄨㄟˊ／ㄨㄟˋ）',得:'得（ㄉㄜˊ／˙ㄉㄜ／ㄉㄟˇ）',著:'著（ㄓㄜ˙／ㄓㄠˊ／ㄓㄨㄛˊ）',都:'都（ㄉㄡ／ㄉㄨ）',沒:'沒（ㄇㄟˊ／ㄇㄛˋ）',背:'背（ㄅㄟˋ／ㄅㄟ）',數:'數（ㄕㄨˋ／ㄕㄨˇ）',降:'降（ㄐㄧㄤˋ／ㄒㄧㄤˊ）',曲:'曲（ㄑㄩ／ㄑㄩˇ）',差:'差（ㄔㄚ／ㄔㄚˋ／ㄔㄞ）',和:'和（ㄏㄜˊ／ㄏㄢˋ／ㄏㄨㄛˋ）',調:'調（ㄊㄧㄠˊ／ㄉㄧㄠˋ）',切:'切（ㄑㄧㄝ／ㄑㄧㄝˋ）',血:'血（ㄒㄧㄝˇ／ㄒㄩㄝˋ）',假:'假（ㄐㄧㄚˇ／ㄐㄧㄚˋ）',朝:'朝（ㄔㄠˊ／ㄓㄠ）',便:'便（ㄅㄧㄢˋ／ㄆㄧㄢˊ）',好:'好（ㄏㄠˇ／ㄏㄠˋ）',甚:'甚（ㄕㄣˊ／ㄕㄣˋ）',累:'累（ㄌㄟˋ／ㄌㄟˇ）',參:'參（ㄘㄢ／ㄕㄣ）',似:'似（ㄙˋ／ㄕˋ）',率:'率（ㄌㄩˋ／ㄕㄨㄞˋ）'},
  LIGHT:/[的子們嗎呢吧啊麼頭]$/,
  zyIssues(id){const b=LIB.idx.get(id),w=LIB.eff(id),r=[],t=w.text,zy=w.zy.trim(),ch=[...t].filter(x=>/[一-鿿]/.test(x)),sy=zy?zy.split(/\s+/):[];
@@ -4895,9 +4897,9 @@ const LIB={base:null,cats:null,man:null,err:'',loading:null,ui:{q:'',cat:'',img:
    [...t].forEach((x,i)=>{if(LIB.POLY[x])r.push({k:'poly',m:'多音字：'+LIB.POLY[x]+'，請依詞義確認'})});
    if(/[一不]/.test(t))r.push({k:'sandhi',m:'含「一／不」：標準注音寫原調，口語變調另計；請確認教材要用的標示'});
    for(let i=0;i+1<sy.length;i++)if(/ˇ$/.test(sy[i])&&/ˇ$/.test(sy[i+1])){r.push({k:'sandhi',m:'連續三聲：標準注音保留原調，口語會變調（不改標準注音）'});break}
-   if(LIB.light(t)&&sy.length&&!/^˙/.test(sy[sy.length-1]))r.push({k:'light',m:'詞尾「'+t.slice(-1)+'」常為輕聲，目前沒有輕聲點，請查辭典確認'});
-   if(sy.some((s,i)=>i<sy.length-1&&/^˙/.test(s)))r.push({k:'light',m:'輕聲出現在詞中，請確認'});
-   if(ch.length>=2&&ch[0]===ch[1]&&sy[0]&&sy[1]&&sy[0].replace(/[ˊˇˋ˙]/g,'')===sy[1].replace(/[ˊˇˋ˙]/g,'')&&!/^˙/.test(sy[1])&&ch.length===2&&LIB.KIN.test(t))r.push({k:'light',m:'疊字稱謂（'+t+'）常見第二字輕聲，請查辭典確認'})}
+   if(LIB.light(t)&&sy.length&&!/˙/.test(sy[sy.length-1]))r.push({k:'light',m:'詞尾「'+t.slice(-1)+'」常為輕聲，目前沒有輕聲點，請查辭典確認'});
+   if(sy.some((s,i)=>i<sy.length-1&&/˙/.test(s)))r.push({k:'light',m:'輕聲出現在詞中，請確認'});
+   if(ch.length>=2&&ch[0]===ch[1]&&sy[0]&&sy[1]&&sy[0].replace(/[ˊˇˋ˙]/g,'')===sy[1].replace(/[ˊˇˋ˙]/g,'')&&!/˙/.test(sy[1])&&ch.length===2&&LIB.KIN.test(t))r.push({k:'light',m:'疊字稱謂（'+t+'）常見第二字輕聲，請查辭典確認'})}
   return r},
  KIN:/^(爸爸|媽媽|哥哥|姊姊|弟弟|妹妹|爺爺|奶奶|公公|婆婆|叔叔|姨姨|娃娃|星星|太太)$/,
  light:t=>LIB.LIGHT.test(t)&&t.length>1&&!/^(頭|麼)$/.test(t)&&!/(骨頭|石頭|木頭)$/.test(t)?true:false,
@@ -6253,7 +6255,7 @@ ZG.KEEP=['ttsRate','recRate','aiGain'];
 {const f=LRN.ensure;LRN.ensure=async function(){const r=await f.apply(this,arguments);try{if(S.set&&!S.set.ttsFix224){(S.lrn&&S.lrn.list||[]).forEach(p=>{const pr=p.ext&&p.ext.pref;if(pr&&+pr.ttsRate===0.5)pr.ttsRate=.75});S.set.ttsFix224=1}}catch(e){}return r}}
 /*P26-END*/
 /*P27-BEGIN v22.4.1 第03-B批：舊版示範教材完全移除（併入 GitHub 15:30 的 P23B 並補強）、materials/ 依賴移除、跨瀏覽器語音備援、版本識別 */
-APP.id='20261128-NJ5';
+APP.id='20261128-ZY';
 /* ---- 一、舊版內建示範教材（materials/ 18 張、4 個分類）：備份後一次性移除 ----
    只移除「仍與網站原始版本完全相同」的舊版圖卡（以 packSnap 簽章比對，不看名稱）；老師改過的保留為自訂教材；
    舊版分類只有在裡面已經沒有任何保留下來的圖卡時才移除；學習紀錄全部保留；S.legacyGone 標記後不再重複執行。

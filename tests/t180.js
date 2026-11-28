@@ -90,7 +90,7 @@ const J=(E,c)=>JSON.parse(E('JSON.stringify('+c+')'));
  T('polyphone / 一不 sandhi / consecutive 3rd tone are listed for human confirmation with reasons',(()=>{E(`LIB.idx.set('TST4',{id:'TST4',word:'長',zhuyin:'ㄔㄤˊ',category:'x',categoryId:'CAT13',images:[]});LIB.idx.set('TST5',{id:'TST5',word:'一樣',zhuyin:'ㄧˊ ㄧㄤˋ',category:'x',categoryId:'CAT13',images:[]});LIB.idx.set('TST6',{id:'TST6',word:'洗腳',zhuyin:'ㄒㄧˇ ㄐㄧㄠˇ',category:'x',categoryId:'CAT13',images:[]})`);
   return iss('TST4').some(x=>/多音字/.test(x))&&iss('TST5').some(x=>/一／不/.test(x))&&iss('TST6').some(x=>/連續三聲/.test(x))})());
  E(`['TST1','TST2','TST3','TST4','TST5','TST6'].forEach(i=>LIB.idx.delete(i))`);
- T('9 provider pronunciation corrections are applied in source data (血液/長 etc.) and still pending review',V.find(v=>v.word==='血液').zhuyin==='ㄒㄩㄝˋ ㄧㄝˋ'&&E(`LIB.eff('${V.find(v=>v.word==='血液').id}').zyRev`)==='pending');
+ T('9 provider pronunciation corrections are applied in source data (血液/長 etc.) and still pending review',V.find(v=>v.word==='血液').zhuyin==='ㄒㄩㄝˋ ㄧˋ'/* v22.6.12 依台灣讀音再修正：液 ㄧˋ */&&E(`LIB.eff('${V.find(v=>v.word==='血液').id}').zyRev`)==='pending');
  // ⑰ 更新機制
  const nv=JSON.parse(JSON.stringify(V));nv.push({id:'VOC9001',word:'新詞',zhuyin:'ㄒㄧㄣ ㄘˊ',category:'人物',categoryId:'CAT01',images:[],primaryImage:'',reviewStatus:'pending_teacher_review',pronunciationReview:'preliminary_not_dictionary_verified',hasImage:false});
  const w1=nv.find(v=>v.id===ap.id);w1.images=[...w1.images,'images/VOC0087_03.webp'];
