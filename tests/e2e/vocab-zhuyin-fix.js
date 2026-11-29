@@ -3,12 +3,12 @@ const {chromium}=require('playwright');const fs=require('fs'),path=require('path
 const BASE='http://localhost:'+(process.env.E2E_PORT||8124)+'/1124-1-TEST/';let P=0,F=0;
 const T=(n,c,x)=>{c?P++:F++;console.log(c?'PASS':'FAIL',n,c?'':JSON.stringify(x===undefined?null:x).slice(0,900))};
 const AS=fs.readFileSync(path.join(__dirname,'lib','audio-stub.js'),'utf8');
-const FIX={VOC0145:'ㄅㄧㄥˇ ㄍㄢ',VOC0128:'ㄈㄢ ㄑㄧㄝˊ',VOC0130:'ㄑㄧㄝˊ ㄗ˙',VOC0111:'ㄕˋ ㄗ˙',VOC0867:'ㄒㄧㄥ ㄑㄧˊ ㄧ',VOC0868:'ㄒㄧㄥ ㄑㄧˊ ㄦˋ',VOC0869:'ㄒㄧㄥ ㄑㄧˊ ㄙㄢ',VOC0870:'ㄒㄧㄥ ㄑㄧˊ ㄙˋ',VOC0871:'ㄒㄧㄥ ㄑㄧˊ ㄨˇ',VOC0872:'ㄒㄧㄥ ㄑㄧˊ ㄌㄧㄡˋ',VOC0873:'ㄒㄧㄥ ㄑㄧˊ ㄖˋ',VOC0738:'ㄨㄟˊ ㄒㄧㄠˋ',VOC0481:'ㄨㄟˊ ㄅㄛ ㄌㄨˊ',VOC0974:'ㄨㄟˊ ㄒㄧㄢˇ',VOC0390:'ㄈㄢˊ ㄔㄨㄢˊ',VOC0086:'ㄒㄩㄝˋ ㄧˋ',VOC0508:'ㄒㄧㄤ ㄎㄨㄤ',VOC0342:'ㄏㄨˊ ㄆㄛ',VOC0419:'ㄋㄧㄡˊ ㄗㄞˇ ㄎㄨˋ'};
+const FIX={VOC0145:'ㄅㄧㄥˇ ㄍㄢ',VOC0128:'ㄈㄢ ㄑㄧㄝˊ',VOC0130:'ㄑㄧㄝˊ ㄗ˙',VOC0111:'ㄕˋ ㄗ˙',VOC0867:'ㄒㄧㄥ ㄑㄧˊ ㄧ',VOC0868:'ㄒㄧㄥ ㄑㄧˊ ㄦˋ',VOC0869:'ㄒㄧㄥ ㄑㄧˊ ㄙㄢ',VOC0870:'ㄒㄧㄥ ㄑㄧˊ ㄙˋ',VOC0871:'ㄒㄧㄥ ㄑㄧˊ ㄨˇ',VOC0872:'ㄒㄧㄥ ㄑㄧˊ ㄌㄧㄡˋ',VOC0873:'ㄒㄧㄥ ㄑㄧˊ ㄖˋ',VOC0738:'ㄨㄟˊ ㄒㄧㄠˋ',VOC0481:'ㄨㄟˊ ㄅㄛ ㄌㄨˊ',VOC0974:'ㄨㄟˊ ㄒㄧㄢˇ',VOC0390:'ㄈㄢˊ ㄔㄨㄢˊ',VOC0086:'ㄒㄩㄝˋ ㄧˋ',VOC0508:'ㄒㄧㄤ ㄎㄨㄤ',VOC0342:'ㄏㄨˊ ㄆㄛ',VOC0419:'ㄋㄧㄡˊ ㄗㄞˇ ㄎㄨˋ',VOC0115:'ㄙㄤ ㄕㄣˋ',VOC0971:'ㄒㄧㄡ ㄒㄧ˙'};
 (async()=>{const b=await chromium.launch();const ctx=await b.newContext({viewport:{width:1180,height:820}});await ctx.addInitScript({content:AS});const p=await ctx.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));
  await p.goto(BASE);await p.waitForFunction(()=>typeof S!=='undefined'&&S.cards&&S.cards.length>=1000&&LIB.base,null,{timeout:60000});await p.waitForTimeout(500);
  const m=await p.evaluate(()=>LIB.base.find(w=>w.id==='VOC0498').zhuyin);T('Z0 抹布依老師決定維持 ㄇㄛˇ ㄅㄨˋ',m==='ㄇㄛˇ ㄅㄨˋ',m);
  const d=await p.evaluate(F=>{const bad=[];for(const [id,z] of Object.entries(F)){const b=LIB.base.find(w=>w.id===id),c=S.cards.find(x=>x.id===id);if(!b||b.zhuyin!==z||(c&&c.zy!==z))bad.push({id,base:b&&b.zhuyin,card:c&&c.zy,want:z})}return{bad,n:Object.keys(F).length}},FIX);
- T('Z1 十九個詞的注音已修正：詞彙庫與本機教材都是新注音（餅乾 ㄍㄢ、番茄 ㄑㄧㄝˊ、星期 ㄑㄧˊ…）',!d.bad.length&&d.n===19,d);
+ T('Z1 二十一個詞的注音已修正（含 B 類桑葚、休息）：詞彙庫與本機教材都是新注音（餅乾 ㄍㄢ、番茄 ㄑㄧㄝˊ、星期 ㄑㄧˊ…）',!d.bad.length&&d.n===21,d);
  /* 模擬「舊版已存在裝置上的教材」：先改回舊注音，再執行開網站時的同步 */
  const s=await p.evaluate(()=>{const c=S.cards.find(x=>x.id==='VOC0145');c.zy='ㄅㄧㄥˇ ㄑㄧㄢˊ';const c2=S.cards.find(x=>x.id==='VOC0867');if(c2)c2.zy='ㄒㄧㄥ ㄑㄧ ㄧ';LIB.sync();return{a:S.cards.find(x=>x.id==='VOC0145').zy,b:c2?S.cards.find(x=>x.id==='VOC0867').zy:'(未啟用)'}});
  T('Z2 已存在裝置上的舊注音，開網站同步後自動換成新注音',s.a==='ㄅㄧㄥˇ ㄍㄢ'&&(s.b==='ㄒㄧㄥ ㄑㄧˊ ㄧ'||s.b==='(未啟用)'),s);

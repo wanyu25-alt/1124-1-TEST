@@ -25,44 +25,20 @@
     "previousSha256": "b56f1a5b44fa6dfca3e05bacacf4ff755367accc0eb1cab1b6b31b3f05fb6f77"
    },
    {
-    "path": "vocab/lang/05-01.json",
-    "sha256": "7136b4d1623dc5a65f80727cc7bda041d9d7f0ae970c602734084384aa6c0616",
-    "bytes": 109454,
-    "previousSha256": "36ff029e9ea25da7d56581fcb1e085a3b75bb497d5e6730be66949163d58fdab"
-   },
-   {
-    "path": "vocab/lang/05-02.json",
-    "sha256": "0e2a2c11abedfd895cb18d255fab5f11d2d51cdaf3765ceeb5e1b1b51e8884f1",
-    "bytes": 105384,
-    "previousSha256": "ef4737290379db3f84051d7015a7398e60dbd76c5987feab01d249cf6073e2f8"
-   },
-   {
-    "path": "vocab/lang/sample-20.json",
-    "sha256": "b24e67c214696596221332a021cd58be904b89629d39287419420ff7452e3a0d",
-    "bytes": 17818,
-    "previousSha256": "6972d6c7bc402bc298964d44bf16f19d8a77b4f0d8cc1fef592ca6a090655ef0"
-   },
-   {
-    "path": "vocab/language-metadata.json",
-    "sha256": "27056329fcb0876d01c1dabb6fd6b2f368ae2713a721fb2a171ef113d6668566",
-    "bytes": 671790,
-    "previousSha256": "dbf865f6da354bb597c2bcfbe404cae84f92abdf2f12c7239dd29374526f9335"
-   },
-   {
     "path": "vocab/manifest.json",
-    "sha256": "e0ef0e311eda3347ee8b712cd41fa283991136583686a6c7133216036bb35ef1",
+    "sha256": "3605dc5e5a29a0b6c6447c6ff40702638efad449f52b09111526015523d6ab6e",
     "bytes": 283,
     "previousSha256": "5c629fc0d83a821049326142c4391b6d30166c27389a10f0459aa8d17bcc667f"
    },
    {
     "path": "vocab/pronunciation_changes.csv",
-    "sha256": "ec6f2187d56483c5f6cfd463e283eedd9a5b77c46f3d83cafa48741f6ae215e0",
-    "bytes": 1662,
+    "sha256": "2014dd3903a9ce28ae8209035c985be2793b16e7c482c99b577eeafa8de55a84",
+    "bytes": 1709,
     "previousSha256": "839ef6057b9336110d53c5ad3e94267a402e3e1101d1798c2034ffbdf552d76d"
    },
    {
     "path": "vocab/vocabulary.json",
-    "sha256": "24ff11509c76af5dbdd2f4bfe9abdee10604542eda1de2985643cfc615989e2b",
+    "sha256": "2d7d4924d3687537633e5f552849498fb7e2c361cd99605fd9d6ebf399af109e",
     "bytes": 391757,
     "previousSha256": "2f2781a4e632f784b6688829bca52770b97988736ce884ba3c20e4530bb674c0"
    }
@@ -75,76 +51,51 @@
   "overwrite": [
    {
     "path": "CHANGELOG.md",
-    "sha256": "91a5c991431890b6cc73d5f5b969e0d33ab65d5d91a4505d62a8d343de0a0583",
-    "bytes": 98110,
+    "sha256": "987181da302ad58275a98e57b0fc8c2096629f378746236db05ac2f97638d267",
+    "bytes": 98263,
     "previousSha256": "e6031f55bfddc070d37522b38e25463d24bbbc142e3953574a53e79182c8f45f"
    },
    {
     "path": "DEVELOPMENT-ROADMAP.md",
-    "sha256": "2652d7c07b190525383549abd75514ef7ba8e78f50297d1dc65ec1df946796eb",
-    "bytes": 14473,
+    "sha256": "dfcc5bdf30d01c04c317de78cfcee2907e6e00e6011d1cdb67ad173f74b7bfa3",
+    "bytes": 14517,
     "previousSha256": "a8eabad429b55a00b26f3f44e646441dd045fc103272a9baecdc50c26e3f0bc1"
    },
    {
     "path": "PATCH-MANIFEST.json",
     "sha256": "（本檔案，不自我校驗）",
-    "bytes": 4615,
+    "bytes": 5790,
     "previousSha256": "cfe95e9446d30e8f7692c1b15b3bdc8d2e7a49b891704950c40c7b599e991b55"
    },
    {
     "path": "PATCH-README.md",
-    "sha256": "b2327d2d0fdb5eaf3474af0dec187910947f23685c53a9bd1a78d3bde59e386b",
-    "bytes": 1846,
+    "sha256": "24a04a52647c47a7a9a2c4359d81c7945e8aaf250fe4d0c7bef9bf9fe574533f",
+    "bytes": 1883,
     "previousSha256": "e395f4f377f13611d12347c7d66e292ad13c1cf246b53a1ed36963c906365e35"
    },
    {
     "path": "PROJECT-HANDOFF.md",
-    "sha256": "76fd90158d0be6cf86a871de9cc3419c05d8757614a13af6cf36f9e016926a16",
-    "bytes": 42966,
+    "sha256": "16c1cc17e3ecec7df5e5e9537af3c4ea28e7c2a4dabdafdab29b7e22930f157d",
+    "bytes": 43013,
     "previousSha256": "95671a2c5c5e97bc2a9f24b755ddac724a47bdc1defbdc04e5bf07ed806f77f8"
    },
    {
-    "path": "tests/e2e/batch05-lang.js",
-    "sha256": "48bb3a3f98fb0d0197ce3757a7d45e8d6809625680b3ae1e08c08e290116731f",
-    "bytes": 14362,
-    "previousSha256": "05728172ce1abfdc7c2af52a3f2910edf4527855879dc4453be81720a7d7d9b4"
-   },
-   {
-    "path": "tests/t180.js",
-    "sha256": "199ad39213202048fb1ea4c45f07bf3ab7fd94e3ba4511cb61c9ca653926f631",
-    "bytes": 15947,
-    "previousSha256": "c7dbd9668e14fe372769b94539d480110bca901b1e3c2ae7b0a68de5be63747a"
-   },
-   {
-    "path": "tests/t230.js",
-    "sha256": "100e180e4a38c757a637db9341035c3c8363208bbce4a97ddd76501142293c8f",
-    "bytes": 11538,
-    "previousSha256": "967fab10198ec83540ec9c1d08e7a425b7478f9c622c5b005cb33e3e1a2cd6f3"
-   },
-   {
-    "path": "tools/lang-src/05-01.mjs",
-    "sha256": "4183617d186942fe1b06245ee1a0c2c1c33e72202c468c34ced0b03a09332903",
-    "bytes": 44548,
-    "previousSha256": "faa42d24e418b02588c40636534fe581f3877a4b6f280328b3c715d44eeb125c"
-   }
-  ],
-  "add": [
-   {
     "path": "VOCAB-AUDIT-REPORT.md",
-    "sha256": "8ec3ca156c8473d84df0f9ddd65a140562dc66311694372f3c42bab1adbcd34d",
-    "bytes": 5625
+    "sha256": "2eb52dcf91e90cae5a420e174b630bdae42e2ef40415cc8742183e662f888ee4",
+    "bytes": 5716
    },
    {
     "path": "VOCAB-AUDIT.csv",
-    "sha256": "37bb7afdb565540e1663feaff946729e30e2e2b004589da3c91364e100cd2b24",
-    "bytes": 9700
+    "sha256": "115fc12245da2b3f41cb917efd824c7f66b611df48b6f4740b577a859bbbbe0d",
+    "bytes": 9703
    },
    {
     "path": "tests/e2e/vocab-zhuyin-fix.js",
-    "sha256": "b239726abf00775b145325a2d0345ad37492bb24a3133ab787f4e7eec1c535e1",
-    "bytes": 4945
+    "sha256": "4f4ab28aabb769af7227912821602dc77f773a45bd7df51522ce038811f2690a",
+    "bytes": 4992
    }
-  ]
+  ],
+  "add": []
  },
  "deleteBeforeDeploy": [],
  "notIncluded": [

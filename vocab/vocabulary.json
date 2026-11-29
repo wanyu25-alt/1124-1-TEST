@@ -1784,7 +1784,7 @@
  {
   "id": "VOC0115",
   "word": "桑葚",
-  "zhuyin": "ㄙㄤ ㄖㄣˋ",
+  "zhuyin": "ㄙㄤ ㄕㄣˋ",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0115_01.webp"
@@ -15495,7 +15495,7 @@
  {
   "id": "VOC0971",
   "word": "休息",
-  "zhuyin": "ㄒㄧㄡ ㄒㄧ",
+  "zhuyin": "ㄒㄧㄡ ㄒㄧ˙",
   "category": "狀態情緒需求",
   "images": [
    "images/VOC0971_01.webp"
