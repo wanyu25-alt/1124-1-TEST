@@ -391,7 +391,7 @@ body.aid-calm #scene{max-height:90px;overflow:hidden}body.aid-calm .stc .ste{dis
 <script src="lib/pinyin-pro.js"></script>
 <script>
 /* ===== 基本工具 ===== */
-const APP={build:'v22.6.12',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
+const APP={build:'v22.6.13',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9);
@@ -6255,7 +6255,7 @@ ZG.KEEP=['ttsRate','recRate','aiGain'];
 {const f=LRN.ensure;LRN.ensure=async function(){const r=await f.apply(this,arguments);try{if(S.set&&!S.set.ttsFix224){(S.lrn&&S.lrn.list||[]).forEach(p=>{const pr=p.ext&&p.ext.pref;if(pr&&+pr.ttsRate===0.5)pr.ttsRate=.75});S.set.ttsFix224=1}}catch(e){}return r}}
 /*P26-END*/
 /*P27-BEGIN v22.4.1 第03-B批：舊版示範教材完全移除（併入 GitHub 15:30 的 P23B 並補強）、materials/ 依賴移除、跨瀏覽器語音備援、版本識別 */
-APP.id='20261128-ZY';
+APP.id='20261129-NJ6';
 /* ---- 一、舊版內建示範教材（materials/ 18 張、4 個分類）：備份後一次性移除 ----
    只移除「仍與網站原始版本完全相同」的舊版圖卡（以 packSnap 簽章比對，不看名稱）；老師改過的保留為自訂教材；
    舊版分類只有在裡面已經沒有任何保留下來的圖卡時才移除；學習紀錄全部保留；S.legacyGone 標記後不再重複執行。
@@ -6970,6 +6970,32 @@ NJV.refresh=()=>{try{const sc=$('#scene');if(!sc||!$('#train'))return;SC.th=null
 {const _a=THEME.apply;THEME.apply=function(){const r=_a.apply(this,arguments);try{NJA.run().then(NJV.refresh)}catch(e){}return r}}
 try{NJA.run().then(NJV.refresh)}catch(e){}
 /*P44-END*/
+/*P45-BEGIN v22.6.13 美術改版第六階段（V9 素材）：汽車、高鐵、飛機的路面與車體；腳踏車分層（車輪會轉）；高鐵車頭＋車廂組裝（只在 ?theme=nature）
+   - 只接 manifest 狀態 ready 的素材。汽車／高鐵／飛機的遠景、中景是 preview（原生寬度不足），沒有接上，沿用原本 SVG 背景。
+   - 腳踏車：車身＋前後輪三張都載入成功才用分層版（依 V9 清單座標：畫布 480×414、輪徑 156、軸點）；否則用完整腳踏車圖；再不行用原本 SVG。
+   - 高鐵：車廂＋車頭都載入成功才顯示（畫布 960×240，車頭 473×170 放在 470,31）；否則用原本 SVG。兩張在同一個容器，一起移動。
+   - 手機直式（只在預覽主題）：上方進度縮成一行，讓交通工具不被擋住。
+   - 只換外觀：前進距離、答題、星星、紀錄都不變。 */
+const NJW={IDS:['road','viaduct','runway','car','hsr-head','hsr-car','airplane','bicycle-body','bicycle-wheel-front','bicycle-wheel-rear'],
+ BA:{cw:480,ch:414,bh:360,d:156,src:240,rear:{m:[130,325],p:[119,119]},front:{m:[375,325],p:[119,120]}},
+ HA:{cw:960,ch:240,car:[0,0,480,240],head:[470,31,473,170]}};
+NJA.IDS.push(...NJW.IDS.filter(i=>!NJA.IDS.includes(i)));
+NJW.pc=v=>(v*100).toFixed(2)+'%';
+NJW.im=(id,cls,st)=>{const u=THEME.src(id);return u?`<img class="${cls}" src="${u}" alt="" aria-hidden="true" draggable="false"${st?` style="${st}"`:''}>`:''};
+NJW.bikeParts=()=>{const B=NJW.BA,s=B.d/B.src,pc=NJW.pc,wh=k=>{const w=B[k];return NJW.im('bicycle-wheel-'+k,'njwh njwh-'+k,`left:${pc((w.m[0]-w.p[0]*s)/B.cw)};top:${pc((w.m[1]-w.p[1]*s)/B.ch)};width:${pc(B.d/B.cw)};height:${pc(B.d/B.ch)};transform-origin:${pc(w.p[0]/B.src)} ${pc(w.p[1]/B.src)}`)};
+ const r=wh('rear'),f=wh('front'),b=NJW.im('bicycle-body','njbb',`left:0;top:0;width:100%;height:${pc(B.bh/B.ch)}`);return r&&f&&b?`<span class="njba">${r}${f}${b}</span>`:''};
+NJW.hsr=()=>{const H=NJW.HA,pc=NJW.pc,pos=([x,y,w,h])=>`left:${pc(x/H.cw)};top:${pc(y/H.ch)};width:${pc(w/H.cw)};height:${pc(h/H.ch)}`;
+ const c=NJW.im('hsr-car','njhc',pos(H.car)),h=NJW.im('hsr-head','njhh',pos(H.head));return c&&h?`<span class="njv njv-hsr">${c}${h}</span>`:''};
+{const _h=NJV.html;NJV.html=k=>{if(!THEME.on())return'';
+ if(k==='bike'){const full=NJV.img('bicycle','njb'),parts=NJW.bikeParts();return full||parts?`<span class="njv njv-bike">${full}${parts}</span>`:''}
+ if(k==='car'){const c=NJW.im('car','njcar');return c?`<span class="njv njv-car">${c}</span>`:''}
+ if(k==='hsr')return NJW.hsr();
+ if(k==='plane'){const p=NJW.im('airplane','njpl');return p?`<span class="njv njv-plane">${p}</span>`:''}
+ return _h(k)}}
+/* 手機直式的一行進度：「第幾題／共幾題」縮成「3/10」 */
+{const _j=journey;journey=function(done,n){const r=_j.apply(this,arguments);try{const jt=$('#prog .jt');if(jt&&!THEME.on())jt.querySelectorAll('.jqs').forEach(x=>x.remove());else if(jt&&G.on){let e=jt.querySelector('.jqs');if(!e){e=document.createElement('span');e.className='jqs';jt.prepend(e)}e.textContent=Math.min(done+1,n)+'/'+n}}catch(e){}return r}}
+try{NJA.run().then(NJV.refresh)}catch(e){}
+/*P45-END*/
 (async()=>{let s=await load();if(s&&s.decks&&!s.v){await kvPut('backup-pre-v2',s);s=migrate(s)}const mb=await kvGet('music').catch(()=>null);if(mb)mus.url=URL.createObjectURL(mb);if(s)S={...DEF(),...s,set:{...DEF().set,...s.set}};if(s&&s.set&&s.set.vs==null&&s.set.vol!=null)S.set.vs=s.set.vol;
 await zaLoad();await LRN.ensure();try{if(await LIB.load()){await LIB.defBoot();LIB.sync()}}catch(e){console.warn('LIB boot',e)}if(S.set.stuName===undefined)S.set.stuName='';try{P28.init()}catch(e){}if(S.set.musSrc==='project'&&!S.set.musPicked)S.set.musSrc='builtin';if(!['key','listen','spell','speak'].includes(S.set.mode))S.set.mode='key';if(S.set.ttsMig!==3){S.set.ttsMig=3;S.set.ttsRate=.75;S.set.recRate=1.25;S.set.aiGain=1.5}if(!S.bankMap)S.bankMap={};if((S.banks||[]).some(b=>!(b.id in S.bankMap))||/^b:/.test(S.set.src||'')){if(!(await kvGet('backup-pre-bankmig')))await kvPut('backup-pre-bankmig',JSON.parse(JSON.stringify(S)));migrateBanks()}if(!S.set.musMig){S.set.musMig=1;S.set.musSrc='project';save()}FL.recover();try{FL.applyPref()}catch(e){}save();UI.init();home();mtLbl();packLoad();
  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();

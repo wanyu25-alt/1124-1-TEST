@@ -232,3 +232,80 @@ body.th-nature.nj-path #scene[data-th=bike] .stn{bottom:21%}
 body.th-nature.nj-path #scene[data-th=bike] .stn .pl{height:calc(var(--t)*.16);background:#C9A877;border-radius:6px;opacity:.9}
 body.th-nature.nj-rail #scene[data-th=train] .stn{bottom:18%}
 body.th-nature.nj-rail #scene[data-th=train] .stn .pl{height:calc(var(--t)*.3);background:linear-gradient(#EFE4CC,#D9C7A3);border-top:3px solid #C9A877;border-radius:3px 3px 0 0}
+/* ===== 第六階段（v22.6.13）：V9 汽車／高鐵／飛機的路面與車體、腳踏車分層、高鐵組裝 =====
+   同樣要求 body 已有 nj-<id>（圖片載入成功）才生效；缺圖時沿用原本 SVG。汽車／高鐵／飛機的遠景與中景沒有 ready 圖，沿用 SVG 背景。 */
+/* 路面：跟前景同速；圖片本身就是可左右接續的圖塊，所以停用原本的流動紋理動畫（避免圖塊跳動） */
+body.th-nature.nj-road #scene[data-th=car] #rail{background:var(--nj-img-road) 0 0/auto 100% repeat-x;height:24%;bottom:0;border-radius:0}
+body.th-nature.nj-viaduct #scene[data-th=hsr] #rail{background:var(--nj-img-viaduct) 0 0/auto 100% repeat-x;height:30%;bottom:0;border-radius:0}
+body.th-nature.nj-runway #scene[data-th=plane] #rail{background:var(--nj-img-runway) 0 0/auto 100% repeat-x;height:22%;bottom:0;border-radius:0}
+body.th-nature.nj-road #scene[data-th=car] #rail:after,body.th-nature.nj-viaduct #scene[data-th=hsr] #rail:after,body.th-nature.nj-runway #scene[data-th=plane] #rail:after{display:none}
+body.th-nature.nj-path #scene[data-th=bike] #rail,body.th-nature.nj-rail #scene[data-th=train] #rail,body.th-nature.nj-road #scene[data-th=car] #rail,body.th-nature.nj-viaduct #scene[data-th=hsr] #rail,body.th-nature.nj-runway #scene[data-th=plane] #rail{animation:none!important}
+/* V9 鐵軌圖已含碎石道床：拿掉第五階段暫用的 CSS 碎石帶 */
+body.th-nature.nj-rail #scene[data-th=train] #rail{background:var(--nj-img-rail) 0 0/auto 100% repeat-x;height:16%;bottom:3%}
+/* V9 蒸汽是手繪水彩：不再加深色描邊 */
+.njv-train .njs{filter:none}
+/* 交通工具顯示：圖片載入成功才隱藏原本 SVG */
+body.th-nature.nj-car #scene[data-th=car] #train>.vh,body.th-nature.nj-car .arrsc.v-car .vv>.vh,
+body.th-nature.nj-hsr-head.nj-hsr-car #scene[data-th=hsr] #train>.vh,body.th-nature.nj-hsr-head.nj-hsr-car .arrsc.v-hsr .vv>.vh,
+body.th-nature.nj-airplane #scene[data-th=plane] #train>.vh,body.th-nature.nj-airplane .arrsc.v-plane .vv>.vh,
+body.th-nature.nj-bicycle-body.nj-bicycle-wheel-front.nj-bicycle-wheel-rear #scene[data-th=bike] #train>.vh,body.th-nature.nj-bicycle-body.nj-bicycle-wheel-front.nj-bicycle-wheel-rear .arrsc.v-bike .vv>.vh{display:none}
+body.th-nature.nj-car #scene[data-th=car] .njv-car,body.th-nature.nj-car .arrsc.v-car .njv-car,
+body.th-nature.nj-hsr-head.nj-hsr-car #scene[data-th=hsr] .njv-hsr,body.th-nature.nj-hsr-head.nj-hsr-car .arrsc.v-hsr .njv-hsr,
+body.th-nature.nj-airplane #scene[data-th=plane] .njv-plane,body.th-nature.nj-airplane .arrsc.v-plane .njv-plane,
+body.th-nature.nj-bicycle-body.nj-bicycle-wheel-front.nj-bicycle-wheel-rear #scene[data-th=bike] .njv-bike,body.th-nature.nj-bicycle-body.nj-bicycle-wheel-front.nj-bicycle-wheel-rear .arrsc.v-bike .njv-bike{display:block}
+/* 腳踏車分層：畫布 480×414（車身 480×360 在上方、前後輪 156 直徑）。三張都成功才用分層版，否則用完整腳踏車圖 */
+.njv-bike .njba{display:none;position:relative;height:calc(var(--vu)*2.7);aspect-ratio:480/414;transform:translateY(3%)}
+.njv-bike .njba img{position:absolute;display:block}
+body.th-nature.nj-bicycle-body.nj-bicycle-wheel-front.nj-bicycle-wheel-rear .njv-bike .njba{display:block}
+body.th-nature.nj-bicycle-body.nj-bicycle-wheel-front.nj-bicycle-wheel-rear .njv-bike .njb{display:none}
+#train.mv .njwh{animation:spin calc(var(--spd,1)*.4s*var(--bs,1)) linear infinite}
+.arrsc .njwh{animation:spin .7s linear infinite}
+/* 汽車 */
+.njv-car .njcar{height:calc(var(--vu)*2.1);width:auto;display:block;transform:translateY(3%)}
+/* 高鐵：畫布 960×240，車廂在左、車頭在右，同一個容器一起移動；高速列車不上下晃 */
+.njv-hsr{position:relative;height:calc(var(--vu)*1.75);aspect-ratio:960/240;transform:translateY(12%)}
+.njv-hsr img{position:absolute;display:block}
+body.th-nature #train.mv .njv-hsr{animation:none}
+/* 飛機：起飛與飛行時平緩上升、機頭微微抬起；平常輕輕漂浮 */
+.njv-plane .njpl{height:calc(var(--vu)*2.1);width:auto;display:block}
+.njv-plane{transition:transform 1.6s cubic-bezier(.5,0,.8,.6)}
+#train.fly .njv-plane{transform:translateY(calc(var(--t)*-1.2)) rotate(-2deg)}
+#train.fly.mv .njv-plane{transform:translateY(calc(var(--t)*-1.35)) rotate(-4deg)}
+body.th-nature #train.mv .njv-plane{animation:none}
+body.ig #scene[data-th=plane] .njv-plane .njpl{animation:flt 3.2s ease-in-out infinite}
+/* 減少動態／關閉動畫：車輪不轉、飛機不漂浮也不滑動（位置直接就定位） */
+@media (prefers-reduced-motion:reduce){body.th-nature .njwh,body.th-nature .njv-plane,body.th-nature .njv-plane .njpl{animation:none!important;transition:none!important}}
+body.th-nature.noanim .njwh,body.th-nature.noanim .njv-plane,body.th-nature.noanim .njv-plane .njpl{animation:none!important;transition:none!important}
+/* 交通工具位置（配合新路面） */
+body.th-nature.nj-road #scene[data-th=car] #train{bottom:9%}
+body.th-nature.nj-viaduct #scene[data-th=hsr] #train{bottom:24%}
+body.th-nature.nj-runway #scene[data-th=plane] #train{bottom:9%}
+/* 手機直式：上方進度縮成一行（題數＋進度條），讓交通工具不被擋住 */
+#prog .jqs{display:none}
+@media (max-width:760px) and (orientation:portrait){
+ body.th-nature.ig #prog .jp{display:flex;align-items:center;gap:6px;width:auto;margin:0 4px;padding:1px 8px;line-height:1.2}
+ body.th-nature.ig #prog .jt{flex:none;flex-wrap:nowrap}
+ body.th-nature.ig #prog .jt b,body.th-nature.ig #prog #jq,body.th-nature.ig #prog #jx,body.th-nature.ig #prog .jb small,body.th-nature.ig #prog .jl{display:none}
+ body.th-nature.ig #prog .jqs{display:inline;font-weight:800;white-space:nowrap}
+ body.th-nature.ig #prog .jb{flex:1;min-width:0}
+ body.th-nature.ig #prog .jtrack{margin:0 8px;height:8px}
+ body.th-nature.ig #prog .jtrack u{width:8px;height:8px;margin-left:-4px}
+ body.th-nature.ig #prog #jv{font-size:15px;top:-10px}
+}
+/* 車站月台：配合 V9 路面（汽車＝人行道、高鐵＝高架月台、飛機＝停機坪邊） */
+body.th-nature.nj-road #scene[data-th=car] .stn{bottom:20%}
+body.th-nature.nj-road #scene[data-th=car] .stn .pl{height:calc(var(--t)*.18);background:#D8CFC0;border-top:2px solid #BFB3A0;border-radius:3px 3px 0 0}
+body.th-nature.nj-viaduct #scene[data-th=hsr] .stn{bottom:27%}
+body.th-nature.nj-viaduct #scene[data-th=hsr] .stn .pl{height:calc(var(--t)*.22);background:linear-gradient(#F2EEE6,#DCD5C8);border-top:2px solid #C9BFAE;border-radius:3px 3px 0 0}
+body.th-nature.nj-runway #scene[data-th=plane] .stn{bottom:20%}
+body.th-nature.nj-runway #scene[data-th=plane] .stn .pl{height:calc(var(--t)*.16);background:#C9CFC9;border-radius:3px 3px 0 0;opacity:.85}
+/* 手機直式：場景較矮，交通工具稍微縮小、飛機起飛高度降低，避免被一行進度擋住 */
+@media (max-width:760px) and (orientation:portrait){
+ body.th-nature.ig #scene #train .njv{--vu:calc(var(--t)*.92)}
+ body.th-nature.ig #train.fly .njv-plane{transform:translateY(calc(var(--t)*-.45)) rotate(-2deg)}
+ body.th-nature.ig #train.fly.mv .njv-plane{transform:translateY(calc(var(--t)*-.55)) rotate(-3deg)}
+}
+@media (max-width:760px) and (orientation:portrait) and (max-height:700px){
+ body.th-nature.ig #scene #train .njv{--vu:calc(var(--t)*.68)}
+ body.th-nature.ig #train.fly .njv-plane,body.th-nature.ig #train.fly.mv .njv-plane{transform:translateY(calc(var(--t)*-.2)) rotate(-2deg)}
+}

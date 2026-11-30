@@ -1,31 +1,37 @@
-# PATCH-README｜v22.6.11（GitHub 目前）→ v22.6.12 詞彙注音修正（A 類 19 詞＋輕聲寫法 ㄗ˙）
+# PATCH-README｜v22.6.12（GitHub 目前）→ v22.6.13 美術改版第六階段（V9 素材）
 
-- **更新前**：GitHub main 提交 `81f5949`（v22.6.11，已部署）
-- **更新後**：v22.6.12（建置 `20261128-ZY`）
-- **資料遷移**：不需要。學生裝置上的教材在開網站時會自動換成新注音；老師在後台手動改過的注音會保留。
+- **更新前**：GitHub main 提交 `82e697a`（v22.6.12＋桑葚、休息注音，已部署）
+- **更新後**：v22.6.13（建置 `20261129-NJ6`）
+- **資料遷移**：不需要。學習紀錄、教材、設定都沒有改。
+- **預設畫面不變**：新圖只在網址加 `?theme=nature` 時出現。
 
 ## 要上傳的網站檔案
 | 檔案 | 說明 |
 |---|---|
-| `vocab/vocabulary.json` | 19 個詞的注音修正（抹布維持 ㄇㄛˇ ㄅㄨˋ）＋桑葚 ㄙㄤ ㄕㄣˋ、休息 ㄒㄧㄡ ㄒㄧ˙；所有輕聲改寫成 ㄗ˙ |
-| `vocab/language-metadata.json` | 說明文字中的輕聲改寫成 ㄗ˙ |
-| `vocab/pronunciation_changes.csv` | 修改紀錄（新增 21 筆） |
-| `vocab/manifest.json` | 修改筆數 9 → 30 |
-| `index.html` | 輕聲顯示與轉換（`zyFix`）；版本號 |
+| `index.html` | P45：汽車／高鐵／飛機車體、腳踏車分層（車輪轉動）、高鐵組裝、手機一行進度；版本號 |
+| `assets/themes/nature-journey/theme.css` | 第六階段樣式：新路面、車體位置、月台、飛機起飛、減少動態、手機一行進度 |
+| `assets/themes/nature-journey/manifest.json` | 素材索引：13 張 V9 ready；6 張遠景／中景標為待重製（不載入） |
+| `assets/themes/nature-journey/manifest-v9-audit.json` | V9 原始驗收紀錄（網站不讀取，留作紀錄） |
+| `assets/themes/nature-journey/tracks/` | 新增 road、viaduct、runway；rail 換新（有碎石） |
+| `assets/themes/nature-journey/vehicles/` | 新增 car、airplane、hsr-head、hsr-car、bicycle-body、兩個車輪；bicycle（紅色）、train-smoke 換新 |
 
-開發用的檔案也一起上傳，不影響網站：`tests/`、文件、`VOCAB-AUDIT-REPORT.md`、`VOCAB-AUDIT.csv`。
+開發用的檔案也一起上傳，不影響網站：`tests/`、`CHANGELOG.md`、`PROJECT-HANDOFF.md`、`DEVELOPMENT-ROADMAP.md`、`THEME-NATURE-STAGE6-REPORT.md`。
 
 ## 部署方式（GitHub Desktop）
-1. 勾選全部變更。
-2. Commit，例如「v22.6.12 注音修正」。
+1. 勾選全部變更（約 30 個檔案）。
+2. Commit，例如「v22.6.13 V9 美術素材」。
 3. Push origin。
 
 ## 更新後驗收
 1. 等 1～2 分鐘，按 ⌘ + Shift + R 重新整理網站。
-2. 後台更改 → 詞彙庫，搜尋「餅乾」「番茄」「星期一」「微笑」「桑葚」「休息」，看注音是否已更新。
-3. 用有這些詞的分類練習一次，看注音輸入格的提示是否為新注音。
-4. 練習「爸爸」「橘子」等輕聲詞：注音顯示為 ㄅㄚ˙、ㄗ˙，打字時先打注音、最後打 ˙。
+2. 一般網址：畫面和以前一樣。
+3. 打開 `https://wanyu25-alt.github.io/1124-1-TEST/?theme=nature`，五種交通工具各練幾題：
+   - 腳踏車是紅色，前進時輪子會轉。
+   - 汽車在馬路上，高鐵在高架橋上，飛機會從跑道慢慢爬升。
+   - 火車的鐵軌有碎石。
+4. 用手機直式打開預覽網址：上方進度只有一行，看得到交通工具，答題不用捲動。
+5. 按左下角「回到原本畫面」，全部恢復。
 
 ## 測試結果
 - jsdom：1821 通過／10 失敗（和修改前相同，是測試環境缺少舊版樣本檔）。
-- e2e：**702 通過／0 失敗**，包含 `tests/e2e/vocab-zhuyin-fix.js` 8 項（19 詞修正、抹布維持、舊裝置同步、老師修改保留、提示讀法、輕聲寫法 ㄗ˙、舊寫法相容、沒有錯誤）。
+- e2e：**723 通過／0 失敗**，包含新增的 `tests/e2e/theme-nature-stage6.js` 21 項。

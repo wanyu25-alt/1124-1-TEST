@@ -1,0 +1,1168 @@
+{
+  "version": "V9",
+  "baseline": {
+    "version": "v22.6.11",
+    "build": "20261128-NJ5"
+  },
+  "theme_query": "?theme=nature",
+  "asset_root": "assets/themes/nature-journey",
+  "coordinates": "PNG 左上角為原點，x 向右、y 向下，單位 px。",
+  "assets": {
+    "bicycle": {
+      "id": "bicycle",
+      "status": "ready",
+      "scene": "bicycle",
+      "category": "vehicles",
+      "target_size": [
+        480,
+        360
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "隨車體位移",
+      "checks": {
+        "transparent_edge": "保留草帽、車輪及原圖邊緣，輸出有透明留邊",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "朝右",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/bicycle.png",
+      "preview_path": null,
+      "original_size": [
+        1448,
+        1086
+      ],
+      "source_file": "handoff/candidate-originals/bicycle.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/bicycle.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        172,
+        0,
+        1259,
+        1086
+      ],
+      "output_size": [
+        480,
+        360
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "a8cf0e289f9692ece980f3ea9da55c505239d6d449a0611687665420091054ee"
+    },
+    "bicycle-wheel-front": {
+      "id": "bicycle-wheel-front",
+      "status": "ready",
+      "scene": "bicycle",
+      "category": "vehicles",
+      "target_size": [
+        240,
+        240
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "輪圖依前輪中心旋轉",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "前輪 (119,120)；輪輻開口可透底",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/bicycle-wheel-front.png",
+      "preview_path": null,
+      "original_size": [
+        1254,
+        1254
+      ],
+      "source_file": "revised-raw/bicycle-wheel-front.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/bicycle-wheel-front.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        19,
+        20,
+        1229,
+        1237
+      ],
+      "output_size": [
+        240,
+        240
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "71c8ab9068e7fb6d7dba3ab01368a5d9f4e14c9d1d2caac68ae459976b1202a5",
+      "inner_wheel_clear_fraction": 0.692,
+      "pivot_px": [
+        119,
+        120
+      ]
+    },
+    "bicycle-wheel-rear": {
+      "id": "bicycle-wheel-rear",
+      "status": "ready",
+      "scene": "bicycle",
+      "category": "vehicles",
+      "target_size": [
+        240,
+        240
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "輪圖依後輪中心旋轉",
+      "checks": {
+        "transparent_edge": "輸出輪圖清理低 Alpha 霧，原圖另存",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "後輪 (119,119)；清理低 Alpha 霧後，輪輻開口可透底",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/bicycle-wheel-rear.png",
+      "preview_path": null,
+      "original_size": [
+        1254,
+        1254
+      ],
+      "source_file": "handoff/candidate-originals/bicycle-wheel-rear.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/bicycle-wheel-rear.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        68,
+        82,
+        1172,
+        1207
+      ],
+      "output_size": [
+        240,
+        240
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "e2e6d3643b39d256e602bf6291db0b930d73c8a56e3a7d5b916c3d29e4d70fa2",
+      "inner_wheel_clear_fraction": 0.727,
+      "pivot_px": [
+        119,
+        119
+      ]
+    },
+    "rail": {
+      "id": "rail",
+      "status": "ready",
+      "scene": "train",
+      "category": "tracks",
+      "target_size": [
+        1200,
+        120
+      ],
+      "repeat_x": true,
+      "issues": [],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：鋼軌延續，木枕與灰褐碎石無明顯斷口",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/tracks/rail.png",
+      "preview_path": null,
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "handoff/candidate-originals/rail.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/rail.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        0,
+        215,
+        2172,
+        508
+      ],
+      "output_size": [
+        1200,
+        120
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "ba93af14e24da4c06d6118bb1e7c425bc67a8b6d19148af4d65ee13d92a53541",
+      "seam_test": "preview-tests/rail-repeat-2x.jpg"
+    },
+    "train-smoke": {
+      "id": "train-smoke",
+      "status": "ready",
+      "scene": "train",
+      "category": "vehicles",
+      "target_size": [
+        300,
+        200
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "相對火車煙囪錨定，保留原有蒸汽動畫",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/train-smoke.png",
+      "preview_path": null,
+      "original_size": [
+        1536,
+        1024
+      ],
+      "source_file": "handoff/candidate-originals/train-smoke.png",
+      "alpha_native_extrema": [
+        0,
+        254
+      ],
+      "original_path": "originals/train-smoke.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        47,
+        106,
+        1504,
+        923
+      ],
+      "output_size": [
+        300,
+        200
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "9da70f932848808ecd0c79558783b931d85cb110484bf4849f0899316ccbfd8f"
+    },
+    "car-far": {
+      "id": "car-far",
+      "status": "preview",
+      "scene": "car",
+      "category": "backgrounds",
+      "target_size": [
+        2400,
+        400
+      ],
+      "repeat_x": true,
+      "issues": [
+        "原生 2172×724，未達 2400 px 原生寬度。",
+        "山廓接點有淡霧過渡。"
+      ],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：山廓接合處仍有可見的淡霧過渡",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": null,
+      "preview_path": "review-only/backgrounds/car-far.png",
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "revised-raw/car-far.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/car-far.png",
+      "source_has_target_pixel_dimensions": false,
+      "visible_source_bbox": [
+        0,
+        468,
+        2172,
+        697
+      ],
+      "output_size": [
+        2400,
+        400
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "4569fcdeb548883ba5d2fb986f96b22b799a498ffff0472a9b207dc62597c031",
+      "seam_test": "preview-tests/car-far-repeat-2x.jpg"
+    },
+    "car-mid": {
+      "id": "car-mid",
+      "status": "preview",
+      "scene": "car",
+      "category": "backgrounds",
+      "target_size": [
+        2400,
+        300
+      ],
+      "repeat_x": true,
+      "issues": [
+        "原生 2172×724，未達指定原生尺寸。輸出僅供預覽。"
+      ],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：屋舍與植栽可接續",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": null,
+      "preview_path": "review-only/backgrounds/car-mid.png",
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "revised-raw/car-mid.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/car-mid.png",
+      "source_has_target_pixel_dimensions": false,
+      "visible_source_bbox": [
+        3,
+        293,
+        2168,
+        644
+      ],
+      "output_size": [
+        2400,
+        300
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "2902a2b57097c23feb7cd1b1f49e1a6d39a8ae7123eadb0dbc32d2ce0d4161f4",
+      "seam_test": "preview-tests/car-mid-repeat-2x.jpg"
+    },
+    "road": {
+      "id": "road",
+      "status": "ready",
+      "scene": "car",
+      "category": "tracks",
+      "target_size": [
+        1200,
+        120
+      ],
+      "repeat_x": true,
+      "issues": [],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：水平路緣延續，接點處標線間距略有變化",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/tracks/road.png",
+      "preview_path": null,
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "generated/road.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/road.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        0,
+        183,
+        2172,
+        557
+      ],
+      "output_size": [
+        1200,
+        120
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "57c277e5b54a0ba2c7864c76c4bd2c4d686db083a0adf0e4a63907a2737d3f2b",
+      "seam_test": "preview-tests/road-repeat-2x.jpg"
+    },
+    "car": {
+      "id": "car",
+      "status": "ready",
+      "scene": "car",
+      "category": "vehicles",
+      "target_size": [
+        520,
+        320
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "隨車體位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "朝右",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/car.png",
+      "preview_path": null,
+      "original_size": [
+        1774,
+        887
+      ],
+      "source_file": "revised-raw/car.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/car.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        147,
+        2,
+        1619,
+        887
+      ],
+      "output_size": [
+        520,
+        320
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "0da9692f6eae16f29945f26508e182a073da16ac2294a98f690ce23ce9415f5c"
+    },
+    "hsr-far": {
+      "id": "hsr-far",
+      "status": "preview",
+      "scene": "high-speed-rail",
+      "category": "backgrounds",
+      "target_size": [
+        2400,
+        400
+      ],
+      "repeat_x": true,
+      "issues": [
+        "原生 2172×724，未達指定原生尺寸。輸出僅供預覽。"
+      ],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：平原底線連續，山脈色調有柔和過渡",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": null,
+      "preview_path": "review-only/backgrounds/hsr-far.png",
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "revised-raw/hsr-far.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/hsr-far.png",
+      "source_has_target_pixel_dimensions": false,
+      "visible_source_bbox": [
+        0,
+        371,
+        2172,
+        610
+      ],
+      "output_size": [
+        2400,
+        400
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "3636e3fc6484adc4b45fc1ea20facbfb06f991203e53a5515a6d91cae70c5666",
+      "seam_test": "preview-tests/hsr-far-repeat-2x.jpg"
+    },
+    "hsr-mid": {
+      "id": "hsr-mid",
+      "status": "preview",
+      "scene": "high-speed-rail",
+      "category": "backgrounds",
+      "target_size": [
+        2400,
+        300
+      ],
+      "repeat_x": true,
+      "issues": [
+        "原生 2172×724，未達指定原生尺寸。輸出僅供預覽。"
+      ],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：稻田與草地連續",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": null,
+      "preview_path": "review-only/backgrounds/hsr-mid.png",
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "revised-raw/hsr-mid.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/hsr-mid.png",
+      "source_has_target_pixel_dimensions": false,
+      "visible_source_bbox": [
+        0,
+        429,
+        2172,
+        691
+      ],
+      "output_size": [
+        2400,
+        300
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "b82057ed0fec16df232d73736338e76a4e8552bbd673cbce3bb1d22285866625",
+      "seam_test": "preview-tests/hsr-mid-repeat-2x.jpg"
+    },
+    "viaduct": {
+      "id": "viaduct",
+      "status": "ready",
+      "scene": "high-speed-rail",
+      "category": "tracks",
+      "target_size": [
+        1200,
+        200
+      ],
+      "repeat_x": true,
+      "issues": [],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：橋面、護欄與橋墩跨距連續",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/tracks/viaduct.png",
+      "preview_path": null,
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "generated/viaduct.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/viaduct.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        0,
+        220,
+        2172,
+        655
+      ],
+      "output_size": [
+        1200,
+        200
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "aea45c5b2eba9fce2f5f25fbccf15f07ff25d402af38faba32bfd80faff8e13d",
+      "seam_test": "preview-tests/viaduct-repeat-2x.jpg"
+    },
+    "hsr-head": {
+      "id": "hsr-head",
+      "status": "ready",
+      "scene": "high-speed-rail",
+      "category": "vehicles",
+      "target_size": [
+        640,
+        240
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "隨車體位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "朝右",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "不適用",
+        "coupling": "車頭使用縮放與偏移，使腰線、窗列與輪底貼齊車廂；詳見組裝圖"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/hsr-head.png",
+      "preview_path": null,
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "handoff/candidate-originals/hsr-head.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/hsr-head.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        321,
+        126,
+        1862,
+        599
+      ],
+      "output_size": [
+        640,
+        240
+      ],
+      "alpha_output_extrema": [
+        0,
+        254
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "aac502ba807ad56a0ec330fd9b6f9306223f11bea7e2c359ef09db813c133302",
+      "coupler_px": [
+        6,
+        181.4
+      ]
+    },
+    "hsr-car": {
+      "id": "hsr-car",
+      "status": "ready",
+      "scene": "high-speed-rail",
+      "category": "vehicles",
+      "target_size": [
+        480,
+        240
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "隨車體位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "不適用",
+        "coupling": "與車頭以組裝座標對齊腰線、窗列、輪底及接點"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/hsr-car.png",
+      "preview_path": null,
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "revised-raw/hsr-car.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/hsr-car.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        215,
+        143,
+        1957,
+        611
+      ],
+      "output_size": [
+        480,
+        240
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "bfe971440d22f5818155bc72c9e04fa4122a9808fb78699a16aac4a83626e225",
+      "coupler_px": {
+        "left": [
+          10,
+          159
+        ],
+        "right": [
+          470,
+          159
+        ]
+      }
+    },
+    "plane-far": {
+      "id": "plane-far",
+      "status": "preview",
+      "scene": "airplane",
+      "category": "backgrounds",
+      "target_size": [
+        2400,
+        400
+      ],
+      "repeat_x": true,
+      "issues": [
+        "原生 2172×724，未達 2400 px 原生寬度。",
+        "遠山接點仍有色調疊影。"
+      ],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：海平面連續，遠山接合處仍有淡霧疊影",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": null,
+      "preview_path": "review-only/backgrounds/plane-far.png",
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "revised-raw/plane-far.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/plane-far.png",
+      "source_has_target_pixel_dimensions": false,
+      "visible_source_bbox": [
+        0,
+        446,
+        2172,
+        666
+      ],
+      "output_size": [
+        2400,
+        400
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "ee316269643786dd21de5e2444db1c8ade0e08eb9924ea53426118456fc77a03",
+      "seam_test": "preview-tests/plane-far-repeat-2x.jpg"
+    },
+    "plane-mid": {
+      "id": "plane-mid",
+      "status": "preview",
+      "scene": "airplane",
+      "category": "backgrounds",
+      "target_size": [
+        2400,
+        300
+      ],
+      "repeat_x": true,
+      "issues": [
+        "原生 2172×724，未達 2400 px 原生寬度。",
+        "為保留塔臺比例，輸出左右保留透明留白。"
+      ],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：雲朵與塔臺保留比例；接點為全透明空白",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": null,
+      "preview_path": "review-only/backgrounds/plane-mid.png",
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "revised-raw/plane-mid.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/plane-mid.png",
+      "source_has_target_pixel_dimensions": false,
+      "visible_source_bbox": [
+        20,
+        88,
+        2155,
+        649
+      ],
+      "output_size": [
+        2400,
+        300
+      ],
+      "alpha_output_extrema": [
+        0,
+        254
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "20bbbca8e2edb498c0fcec69fd1d126d0b7dd15ada7462c822e095326021462d",
+      "seam_test": "preview-tests/plane-mid-repeat-2x.jpg"
+    },
+    "runway": {
+      "id": "runway",
+      "status": "ready",
+      "scene": "airplane",
+      "category": "tracks",
+      "target_size": [
+        1200,
+        120
+      ],
+      "repeat_x": true,
+      "issues": [],
+      "animation": "水平視差或循環位移",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "不適用",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "雙拼：跑道邊線與草地邊界連續",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/tracks/runway.png",
+      "preview_path": null,
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "generated/runway.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/runway.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        0,
+        196,
+        2172,
+        503
+      ],
+      "output_size": [
+        1200,
+        120
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "25ff9869a6929339c93cacffa52c4654ac903ada348524a6cb5e5bedd6767758",
+      "seam_test": "preview-tests/runway-repeat-2x.jpg"
+    },
+    "airplane": {
+      "id": "airplane",
+      "status": "ready",
+      "scene": "airplane",
+      "category": "vehicles",
+      "target_size": [
+        600,
+        300
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "飛機車體獨立平移，配合既有減少動態設定",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "朝右",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "不適用",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/airplane.png",
+      "preview_path": null,
+      "original_size": [
+        2172,
+        724
+      ],
+      "source_file": "handoff/candidate-originals/airplane.png",
+      "alpha_native_extrema": [
+        0,
+        254
+      ],
+      "original_path": "originals/airplane.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        296,
+        14,
+        1870,
+        635
+      ],
+      "output_size": [
+        600,
+        300
+      ],
+      "alpha_output_extrema": [
+        0,
+        254
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "c68b139ae357e0236f6b703d8b1432c4bb3b9f33528ab0e2e4da787bc78872cf"
+    },
+    "bicycle-body": {
+      "id": "bicycle-body",
+      "status": "ready",
+      "scene": "bicycle",
+      "category": "vehicles",
+      "target_size": [
+        480,
+        360
+      ],
+      "repeat_x": false,
+      "issues": [],
+      "animation": "車身固定層，疊於前後輪上方",
+      "checks": {
+        "transparent_edge": "目視檢查",
+        "unwanted_background": "無",
+        "text_watermark": "未見",
+        "vehicle_direction": "朝右",
+        "standalone": "單張來源",
+        "layer_independence": "獨立素材",
+        "style": "與 V8 水彩風格相容",
+        "seam": "不適用",
+        "pivot": "後軸 (130,325)，前軸 (375,325)",
+        "coupling": "不適用"
+      },
+      "ready_path": "assets/themes/nature-journey/vehicles/bicycle-body.png",
+      "preview_path": null,
+      "original_size": [
+        1448,
+        1086
+      ],
+      "source_file": "revised-raw/bicycle-body.png",
+      "alpha_native_extrema": [
+        0,
+        255
+      ],
+      "original_path": "originals/bicycle-body.png",
+      "source_has_target_pixel_dimensions": true,
+      "visible_source_bbox": [
+        168,
+        3,
+        1197,
+        979
+      ],
+      "output_size": [
+        480,
+        360
+      ],
+      "alpha_output_extrema": [
+        0,
+        255
+      ],
+      "actual_alpha_transparency": true,
+      "sha256": "3644b7c0e780a24df0d0f84e9790e1e2fe104ffa4e0cf3e19ac1d8921bb69be7",
+      "wheel_mounts_px": {
+        "rear": [
+          130,
+          325
+        ],
+        "front": [
+          375,
+          325
+        ]
+      }
+    }
+  },
+  "bicycle_assembly": {
+    "canvas_px": [
+      480,
+      414
+    ],
+    "body_offset_px": [
+      0,
+      0
+    ],
+    "mounts_px": {
+      "rear": [
+        130,
+        325
+      ],
+      "front": [
+        375,
+        325
+      ]
+    },
+    "wheel_display_size_px": {
+      "rear": 156,
+      "front": 156
+    },
+    "layer_order_back_to_front": [
+      "bicycle-wheel-rear",
+      "bicycle-wheel-front",
+      "bicycle-body"
+    ],
+    "fallback": "bicycle",
+    "test": "preview-tests/bicycle-assembly.png",
+    "body_clipped_by_canvas": false
+  },
+  "hsr_assembly": {
+    "canvas_px": [
+      960,
+      240
+    ],
+    "hsr-car": {
+      "display_size_px": [
+        480,
+        240
+      ],
+      "position_px": [
+        0,
+        0
+      ]
+    },
+    "hsr-head": {
+      "display_size_px": [
+        473,
+        170
+      ],
+      "position_px": [
+        470,
+        31
+      ]
+    },
+    "additional_car_step_x_px": 463,
+    "draw_order": [
+      "hsr-car",
+      "hsr-head"
+    ],
+    "test": "preview-tests/hsr-assembly.png"
+  },
+  "counts": {
+    "ready": 13,
+    "preview": 6,
+    "redo": 0,
+    "pending": 0
+  },
+  "delivery_status": "partial"
+}

@@ -2,7 +2,7 @@
  "schemaVersion": 1,
  "themeId": "nature-journey",
  "name": "自然旅行繪本風",
- "stage": 5,
+ "stage": "V9（v22.6.13）",
  "note": "素材索引。只有 status 為 ready（正式）或 preview（預覽可用，只在 ?theme=nature 生效）且有 src 的素材才會載入；其餘（pending 待製作、redo 待重製、missing 缺少）一律使用原本畫面（SVG 備援）。review-only 與 scene-references 的圖片不得加入本索引。規格見 THEME-NATURE-STAGE1-REPORT.md 第 7 節。",
  "assets": {
   "sky": {
@@ -65,24 +65,34 @@
   "car-far": {
    "category": "backgrounds",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": true,
    "size": [
     2400,
     400
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "預覽（未匯入）",
+    "reason": "原生 2172×724，未達 2400 px 原生寬度。；山廓接點有淡霧過渡。；依匯入規則只接 ready，網站沿用原本 SVG 背景"
+   }
   },
   "car-mid": {
    "category": "backgrounds",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": true,
    "size": [
     2400,
     300
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "預覽（未匯入）",
+    "reason": "原生 2172×724，未達指定原生尺寸。輸出僅供預覽。；依匯入規則只接 ready，網站沿用原本 SVG 背景"
+   }
   },
   "train-far": {
    "category": "backgrounds",
@@ -121,46 +131,66 @@
   "hsr-far": {
    "category": "backgrounds",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": true,
    "size": [
     2400,
     400
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "預覽（未匯入）",
+    "reason": "原生 2172×724，未達指定原生尺寸。輸出僅供預覽。；依匯入規則只接 ready，網站沿用原本 SVG 背景"
+   }
   },
   "hsr-mid": {
    "category": "backgrounds",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": true,
    "size": [
     2400,
     300
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "預覽（未匯入）",
+    "reason": "原生 2172×724，未達指定原生尺寸。輸出僅供預覽。；依匯入規則只接 ready，網站沿用原本 SVG 背景"
+   }
   },
   "plane-far": {
    "category": "backgrounds",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": true,
    "size": [
     2400,
     400
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "預覽（未匯入）",
+    "reason": "原生 2172×724，未達 2400 px 原生寬度。；遠山接點仍有色調疊影。；依匯入規則只接 ready，網站沿用原本 SVG 背景"
+   }
   },
   "plane-mid": {
    "category": "backgrounds",
    "src": null,
-   "status": "pending",
+   "status": "redo",
    "transparent": true,
    "tileX": true,
    "size": [
     2400,
     300
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "預覽（未匯入）",
+    "reason": "原生 2172×724，未達 2400 px 原生寬度。；為保留塔臺比例，輸出左右保留透明留白。；依匯入規則只接 ready，網站沿用原本 SVG 背景"
+   }
   },
   "path": {
    "category": "tracks",
@@ -181,19 +211,8 @@
   },
   "road": {
    "category": "tracks",
-   "src": null,
-   "status": "pending",
-   "transparent": true,
-   "tileX": true,
-   "size": [
-    1200,
-    120
-   ]
-  },
-  "rail": {
-   "category": "tracks",
-   "src": "tracks/rail.webp",
-   "status": "preview",
+   "src": "tracks/road.webp",
+   "status": "ready",
    "transparent": true,
    "tileX": true,
    "size": [
@@ -201,38 +220,67 @@
     120
    ],
    "audit": {
-    "batch": "V8",
-    "verdict": "需要調整（缺碎石底）",
-    "reason": "左右接續自然；沒有碎石道床，暫時以 CSS 在下方補一條灰褐色碎石帶",
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "雙拼：水平路緣延續，接點處標線間距略有變化",
     "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
-  "runway": {
+  "rail": {
    "category": "tracks",
-   "src": null,
-   "status": "pending",
+   "src": "tracks/rail.webp",
+   "status": "ready",
    "transparent": true,
    "tileX": true,
    "size": [
     1200,
     120
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "雙拼：鋼軌延續，木枕與灰褐碎石無明顯斷口",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   }
+  },
+  "runway": {
+   "category": "tracks",
+   "src": "tracks/runway.webp",
+   "status": "ready",
+   "transparent": true,
+   "tileX": true,
+   "size": [
+    1200,
+    120
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "雙拼：跑道邊線與草地邊界連續",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   }
   },
   "viaduct": {
    "category": "tracks",
-   "src": null,
-   "status": "pending",
+   "src": "tracks/viaduct.webp",
+   "status": "ready",
    "transparent": true,
    "tileX": true,
    "size": [
     1200,
     200
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "雙拼：橋面、護欄與橋墩跨距連續",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   }
   },
   "bicycle": {
    "category": "vehicles",
    "src": "vehicles/bicycle.webp",
-   "status": "preview",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
@@ -240,22 +288,28 @@
     360
    ],
    "audit": {
-    "batch": "V8",
-    "verdict": "需要調整（顏色）",
-    "reason": "透明乾淨、面向右；腳踏車是綠色，不是規格的紅色；輪子是圖片的一部分，不會轉動",
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "隨車體位移",
     "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "car": {
    "category": "vehicles",
-   "src": null,
-   "status": "pending",
+   "src": "vehicles/car.webp",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     520,
     320
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "隨車體位移",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   }
   },
   "train-engine": {
    "category": "vehicles",
@@ -294,7 +348,7 @@
   "train-smoke": {
    "category": "vehicles",
    "src": "vehicles/train-smoke.webp",
-   "status": "preview",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
@@ -302,44 +356,62 @@
     200
    ],
    "audit": {
-    "batch": "V8",
-    "verdict": "預覽可用（暫用）",
-    "reason": "程式繪製的柔霧蒸汽，不是水彩原圖；從煙囪往左上飄散並淡出",
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "相對火車煙囪錨定，保留原有蒸汽動畫",
     "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   },
   "hsr-head": {
    "category": "vehicles",
-   "src": null,
-   "status": "pending",
+   "src": "vehicles/hsr-head.webp",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     640,
     240
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "隨車體位移",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   }
   },
   "hsr-car": {
    "category": "vehicles",
-   "src": null,
-   "status": "pending",
+   "src": "vehicles/hsr-car.webp",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     480,
     240
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "隨車體位移",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   }
   },
   "airplane": {
    "category": "vehicles",
-   "src": null,
-   "status": "pending",
+   "src": "vehicles/airplane.webp",
+   "status": "ready",
    "transparent": true,
    "tileX": false,
    "size": [
     600,
     300
-   ]
+   ],
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "飛機車體獨立平移，配合既有減少動態設定",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   }
   },
   "kid-wave": {
    "category": "characters",
@@ -1368,6 +1440,65 @@
     "batch": "V7",
     "verdict": "待重製（review-only）",
     "reason": "V4 來源；實際 [210, 144]；沒有指定尺寸、比 2 倍顯示尺寸小；組圖裁切或未通過目視驗收，不可自動載入"
+   }
+  },
+  "bicycle-wheel-front": {
+   "category": "vehicles",
+   "transparent": true,
+   "tileX": false,
+   "size": [
+    240,
+    240
+   ],
+   "src": "vehicles/bicycle-wheel-front.webp",
+   "status": "ready",
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "輪圖依前輪中心旋轉",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   },
+   "pivot": [
+    119,
+    120
+   ]
+  },
+  "bicycle-wheel-rear": {
+   "category": "vehicles",
+   "transparent": true,
+   "tileX": false,
+   "size": [
+    240,
+    240
+   ],
+   "src": "vehicles/bicycle-wheel-rear.webp",
+   "status": "ready",
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "輪圖依後輪中心旋轉",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
+   },
+   "pivot": [
+    119,
+    119
+   ]
+  },
+  "bicycle-body": {
+   "category": "vehicles",
+   "transparent": true,
+   "tileX": false,
+   "size": [
+    480,
+    360
+   ],
+   "src": "vehicles/bicycle-body.webp",
+   "status": "ready",
+   "audit": {
+    "batch": "V9",
+    "verdict": "通過（ready）",
+    "reason": "車身固定層，疊於前後輪上方",
+    "format": "原始 PNG 以 Chromium 轉為 WebP（品質 0.86，尺寸不變，保留透明）"
    }
   }
  }

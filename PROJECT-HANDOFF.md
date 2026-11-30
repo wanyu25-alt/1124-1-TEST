@@ -5,7 +5,15 @@
 > **重要教訓**：增量包必須以 GitHub 實際提交為基準（不是舊 ZIP）；交付前比對校驗碼；部署後用 Console `APP.build+' '+APP.id` 確認版本。教師以 GitHub 網頁版「Add file → Upload files」上傳，**只能拖入檔案本身，不能拖整個資料夾**（曾因此產生子資料夾 vocabulary-express-v22_2-patch／v22_3-patch，待刪除）。
 > 新對話請提供：GitHub 目前的實際檔案（或最新完整網站）＋本文件＋DEVELOPMENT-ROADMAP.md。
 
-## 0-T. 詞彙注音修正（最新，v22.6.12，建置 20261128-ZY，未推送）
+## 0-U. 美術改版第六階段 V9（最新，v22.6.13，建置 20261129-NJ6，未推送）
+- 只接 V9 `manifest-v9.json` 中 ready 的 13 張（WebP）；汽車／高鐵／飛機遠景、中景是 preview，索引標 redo、沒有路徑，沿用 SVG。
+- P45（P44 之後）`NJW`：包裝 `NJV.html` 加入 car／hsr／plane／腳踏車分層；包裝 `journey` 加 `.jqs` 短題數。
+  - 腳踏車分層座標 `NJW.BA`、高鐵組裝座標 `NJW.HA`（來自 `manifest-v9-audit.json` 的 bicycle_assembly／hsr_assembly）。
+  - 備援順序：腳踏車分層 → 完整 bicycle → SVG；高鐵需 head＋car 都成功，否則 SVG。
+- `theme.css` 第六階段：新路面停用 `flowbg`；手機直式（預覽主題）一行進度、交通工具縮小。
+- 驗收報告：`THEME-NATURE-STAGE6-REPORT.md`；測試 `tests/e2e/theme-nature-stage6.js`。
+
+## 0-T. 詞彙注音修正（v22.6.12，建置 20261128-ZY，已推送 e6cd11a；B 類兩詞已推送 82e697a）
 - 檢查報告：`VOCAB-AUDIT-REPORT.md`、`VOCAB-AUDIT.csv`（A 很可能錯誤 20、B 兩種讀法 12、C 沒有圖片 50）。
 - A 類 19 詞已修正（抹布老師決定維持 ㄇㄛˇ ㄅㄨˋ）；B 類改桑葚 ㄙㄤ ㄕㄣˋ、休息 ㄒㄧㄡ ㄒㄧ˙，其餘 10 詞老師決定維持。
 - 注音只存在 `vocab/vocabulary.json`；裝置上的 `S.cards[].zy` 由 `LIB.sync()` 依 `LIB.eff(id)` 重建。

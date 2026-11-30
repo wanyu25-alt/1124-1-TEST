@@ -17,11 +17,12 @@ const info=p=>p.evaluate(()=>{const sc=document.getElementById('scene'),L=[...sc
  const {ctx,p,req}=await mk();await p.goto(BASE+'?theme=nature');await ready(p);await p.waitForFunction(ids=>ids.every(i=>NJA.ok[i]),V8,{timeout:20000});
  /* 二、索引 */
  const man=await p.evaluate(async ids=>{const m=await THEME.load();return ids.map(i=>i+':'+m.assets[i].status+':'+m.assets[i].src)},V8);
- T('V2 素材索引：V8 十張都是「預覽可用」，路徑為壓縮後的 WebP；四張背景都載入成功',man.every(x=>/:preview:(backgrounds|tracks|vehicles)\/[a-z-]+\.webp$/.test(x)),man);
+ T('V2 素材索引：V8 十張都可用（v22.6.13 起腳踏車、鐵軌、蒸汽換成 V9 正式版），路徑為壓縮後的 WebP；四張背景都載入成功',man.every(x=>/:(preview|ready):(backgrounds|tracks|vehicles)\/[a-z-]+\.webp$/.test(x)),man);
  /* 三、腳踏車 */
  await go(p,'bike');const bk=await info(p);
  T('V3 腳踏車：遠景（速度 0.1）與中景（速度 0.4）換成新圖，遠景比中景慢；原本第 2、4 層與路邊 Emoji 隱藏',bk.L[0].f===.1&&/bike-far/.test(bk.L[0].bg)&&bk.L[2].f===.4&&/bike-mid/.test(bk.L[2].bg)&&bk.L[1].d==='none'&&bk.L[3].d==='none'&&!bk.bg1&&bk.L[0].f<bk.L[2].f,bk.L);
- T('V4 腳踏車：鄉村小徑取代原本路面；腳踏車圖片取代 SVG，輪子落在小徑上',/path/.test(bk.rail)&&bk.vh==='none'&&bk.nv==='block'&&bk.imgs[0]&&bk.imgs[0].ok&&bk.imgs[0].b>bk.railRect[0]&&bk.imgs[0].b<bk.railRect[1],{rail:bk.rail,img:bk.imgs,railRect:bk.railRect});
+ const bkv=bk.imgs.filter(i=>i.h>0),bkb=Math.max(...bkv.map(i=>i.b));/* v22.6.13 起腳踏車可能是 V9 分層版（車身＋前後輪），取看得到的圖 */
+ T('V4 腳踏車：鄉村小徑取代原本路面；腳踏車圖片取代 SVG，輪子落在小徑上',/path/.test(bk.rail)&&bk.vh==='none'&&bk.nv==='block'&&bkv.length&&bkv.every(i=>i.ok)&&bkb>bk.railRect[0]&&bkb<bk.railRect[1],{rail:bk.rail,img:bk.imgs,railRect:bk.railRect});
  const par=await p.evaluate(async()=>{const L=[...document.querySelectorAll('#scene .lay')],tx=()=>L.map(l=>{const m=/translate3d\((-?[\d.]+)px/.exec(l.style.transform);return m?+m[1]:0});const a=tx();G.done=3;scene();await new Promise(r=>setTimeout(r,100));const b=tx();return{a,b,d0:b[0]-a[0],d2:b[2]-a[2]}});
  T('V5 視差：前進時遠景移動距離小於中景（遠慢近快）',par.d0<0&&par.d2<0&&Math.abs(par.d0)<Math.abs(par.d2),par);
  /* 四、火車 */
