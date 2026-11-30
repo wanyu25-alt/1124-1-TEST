@@ -5,7 +5,10 @@
 > **重要教訓**：增量包必須以 GitHub 實際提交為基準（不是舊 ZIP）；交付前比對校驗碼；部署後用 Console `APP.build+' '+APP.id` 確認版本。教師以 GitHub 網頁版「Add file → Upload files」上傳，**只能拖入檔案本身，不能拖整個資料夾**（曾因此產生子資料夾 vocabulary-express-v22_2-patch／v22_3-patch，待刪除）。
 > 新對話請提供：GitHub 目前的實際檔案（或最新完整網站）＋本文件＋DEVELOPMENT-ROADMAP.md。
 
-## 0-U. 美術改版第六階段 V9（最新，v22.6.13，建置 20261129-NJ6，未推送）
+## 0-V. 注音更正（最新，v22.6.14，建置 20261130-ZY2，未推送）
+- 更正 v22.6.12 改錯的休息、血液、相框、湖泊；另依簡編本核對 1000 詞，老師逐詞決定改 16 個（見 CHANGELOG）。**注音修改一律先查教育部簡編本，再由老師決定；老師指定的讀音（例如骨頭 ㄍㄨˇ ㄊㄡˊ）不可改回辭典音**，答案放 `tests/e2e/lib/moe-zhuyin.json`，不可自行編寫。
+
+## 0-U. 美術改版第六階段 V9（v22.6.13，建置 20261129-NJ6，已推送 feb7327）
 - 只接 V9 `manifest-v9.json` 中 ready 的 13 張（WebP）；汽車／高鐵／飛機遠景、中景是 preview，索引標 redo、沒有路徑，沿用 SVG。
 - P45（P44 之後）`NJW`：包裝 `NJV.html` 加入 car／hsr／plane／腳踏車分層；包裝 `journey` 加 `.jqs` 短題數。
   - 腳踏車分層座標 `NJW.BA`、高鐵組裝座標 `NJW.HA`（來自 `manifest-v9-audit.json` 的 bicycle_assembly／hsr_assembly）。

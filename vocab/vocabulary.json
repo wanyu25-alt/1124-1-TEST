@@ -632,7 +632,7 @@
  {
   "id": "VOC0043",
   "word": "兒子",
-  "zhuyin": "ㄦˊ ㄗˇ",
+  "zhuyin": "ㄦˊ ㄗ˙",
   "category": "人物",
   "images": [],
   "primaryImage": "",
@@ -1238,7 +1238,7 @@
  {
   "id": "VOC0081",
   "word": "骨頭",
-  "zhuyin": "ㄍㄨˇ ㄊㄡ˙",
+  "zhuyin": "ㄍㄨˇ ㄊㄡˊ",
   "category": "身體",
   "images": [
    "images/VOC0081_01.webp"
@@ -1318,7 +1318,7 @@
  {
   "id": "VOC0086",
   "word": "血液",
-  "zhuyin": "ㄒㄩㄝˋ ㄧˋ",
+  "zhuyin": "ㄒㄧㄝˇ ㄧㄝˋ",
   "category": "身體",
   "images": [
    "images/VOC0086_01.webp"
@@ -1496,7 +1496,7 @@
  {
   "id": "VOC0097",
   "word": "梨子",
-  "zhuyin": "ㄌㄧˊ ㄗˇ",
+  "zhuyin": "ㄌㄧˊ ㄗ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0097_01.webp"
@@ -1512,7 +1512,7 @@
  {
   "id": "VOC0098",
   "word": "桃子",
-  "zhuyin": "ㄊㄠˊ ㄗˇ",
+  "zhuyin": "ㄊㄠˊ ㄗ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0098_01.webp"
@@ -1528,7 +1528,7 @@
  {
   "id": "VOC0099",
   "word": "李子",
-  "zhuyin": "ㄌㄧˇ ㄗˇ",
+  "zhuyin": "ㄌㄧˇ ㄗ˙",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0099_01.webp"
@@ -1912,7 +1912,7 @@
  {
   "id": "VOC0123",
   "word": "花椰菜",
-  "zhuyin": "ㄏㄨㄚ ㄧㄝ ㄘㄞˋ",
+  "zhuyin": "ㄏㄨㄚ ㄧㄝˊ ㄘㄞˋ",
   "category": "水果蔬菜",
   "images": [
    "images/VOC0123_01.webp"
@@ -2299,7 +2299,7 @@
  {
   "id": "VOC0147",
   "word": "包子",
-  "zhuyin": "ㄅㄠ ㄗˇ",
+  "zhuyin": "ㄅㄠ ㄗ˙",
   "category": "食物飲料",
   "images": [
    "images/VOC0147_01.webp"
@@ -2523,7 +2523,7 @@
  {
   "id": "VOC0161",
   "word": "蘿蔔糕",
-  "zhuyin": "ㄌㄨㄛˊ ㄅㄛ˙ ㄍㄠ",
+  "zhuyin": "ㄌㄨㄛˊ ㄅㄛˊ ㄍㄠ",
   "category": "食物飲料",
   "images": [
    "images/VOC0161_01.webp"
@@ -2587,7 +2587,7 @@
  {
   "id": "VOC0165",
   "word": "粽子",
-  "zhuyin": "ㄗㄨㄥˋ ㄗˇ",
+  "zhuyin": "ㄗㄨㄥˋ ㄗ˙",
   "category": "食物飲料",
   "images": [
    "images/VOC0165_01.webp"
@@ -2795,7 +2795,7 @@
  {
   "id": "VOC0178",
   "word": "豆腐",
-  "zhuyin": "ㄉㄡˋ ㄈㄨ˙",
+  "zhuyin": "ㄉㄡˋ ㄈㄨˇ",
   "category": "食物飲料",
   "images": [
    "images/VOC0178_01.webp"
@@ -4017,7 +4017,7 @@
  {
   "id": "VOC0254",
   "word": "浣熊",
-  "zhuyin": "ㄏㄨㄢˋ ㄒㄩㄥˊ",
+  "zhuyin": "ㄨㄢˇ ㄒㄩㄥˊ",
   "category": "動物昆蟲",
   "images": [
    "images/VOC0254_01.webp"
@@ -5281,7 +5281,7 @@
  {
   "id": "VOC0333",
   "word": "椰子樹",
-  "zhuyin": "ㄧㄝ ㄗˇ ㄕㄨˋ",
+  "zhuyin": "ㄧㄝˊ ㄗˇ ㄕㄨˋ",
   "category": "植物自然",
   "images": [
    "images/VOC0333_01.webp"
@@ -5425,7 +5425,7 @@
  {
   "id": "VOC0342",
   "word": "湖泊",
-  "zhuyin": "ㄏㄨˊ ㄆㄛ",
+  "zhuyin": "ㄏㄨˊ ㄅㄛˊ",
   "category": "植物自然",
   "images": [
    "images/VOC0342_01.webp"
@@ -5665,7 +5665,7 @@
  {
   "id": "VOC0357",
   "word": "月亮",
-  "zhuyin": "ㄩㄝˋ ㄌㄧㄤ˙",
+  "zhuyin": "ㄩㄝˋ ㄌㄧㄤˋ",
   "category": "植物自然",
   "images": [
    "images/VOC0357_01.webp"
@@ -8081,7 +8081,7 @@
  {
   "id": "VOC0508",
   "word": "相框",
-  "zhuyin": "ㄒㄧㄤ ㄎㄨㄤ",
+  "zhuyin": "ㄒㄧㄤˋ ㄎㄨㄤ",
   "category": "居家用品",
   "images": [
    "images/VOC0508_01.webp"
@@ -9409,7 +9409,7 @@
  {
   "id": "VOC0591",
   "word": "釘書針",
-  "zhuyin": "ㄉㄧㄥ ㄕㄨ ㄓㄣ",
+  "zhuyin": "ㄉㄧㄥˋ ㄕㄨ ㄓㄣ",
   "category": "學校休閒",
   "images": [
    "images/VOC0591_01.webp"
@@ -11369,7 +11369,7 @@
  {
   "id": "VOC0713",
   "word": "咳嗽",
-  "zhuyin": "ㄎㄜˊ ㄙㄡ˙",
+  "zhuyin": "ㄎㄜˊ ㄙㄡˋ",
   "category": "動作",
   "images": [
    "images/VOC0713_01.webp"
@@ -11385,7 +11385,7 @@
  {
   "id": "VOC0714",
   "word": "打哈欠",
-  "zhuyin": "ㄉㄚˇ ㄏㄚ ㄑㄧㄢ˙",
+  "zhuyin": "ㄉㄚˇ ㄏㄚ ㄑㄧㄢˋ",
   "category": "動作",
   "images": [
    "images/VOC0714_01.webp"
@@ -15495,7 +15495,7 @@
  {
   "id": "VOC0971",
   "word": "休息",
-  "zhuyin": "ㄒㄧㄡ ㄒㄧ˙",
+  "zhuyin": "ㄒㄧㄡ ㄒㄧˊ",
   "category": "狀態情緒需求",
   "images": [
    "images/VOC0971_01.webp"
