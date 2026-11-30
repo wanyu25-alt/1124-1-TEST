@@ -391,7 +391,7 @@ body.aid-calm #scene{max-height:90px;overflow:hidden}body.aid-calm .stc .ste{dis
 <script src="lib/pinyin-pro.js"></script>
 <script>
 /* ===== 基本工具 ===== */
-const APP={build:'v22.6.14',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
+const APP={build:'v22.6.15',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9);
@@ -6255,7 +6255,7 @@ ZG.KEEP=['ttsRate','recRate','aiGain'];
 {const f=LRN.ensure;LRN.ensure=async function(){const r=await f.apply(this,arguments);try{if(S.set&&!S.set.ttsFix224){(S.lrn&&S.lrn.list||[]).forEach(p=>{const pr=p.ext&&p.ext.pref;if(pr&&+pr.ttsRate===0.5)pr.ttsRate=.75});S.set.ttsFix224=1}}catch(e){}return r}}
 /*P26-END*/
 /*P27-BEGIN v22.4.1 第03-B批：舊版示範教材完全移除（併入 GitHub 15:30 的 P23B 並補強）、materials/ 依賴移除、跨瀏覽器語音備援、版本識別 */
-APP.id='20261130-ZY2';
+APP.id='20261201-LAY';
 /* ---- 一、舊版內建示範教材（materials/ 18 張、4 個分類）：備份後一次性移除 ----
    只移除「仍與網站原始版本完全相同」的舊版圖卡（以 packSnap 簽章比對，不看名稱）；老師改過的保留為自訂教材；
    舊版分類只有在裡面已經沒有任何保留下來的圖卡時才移除；學習紀錄全部保留；S.legacyGone 標記後不再重複執行。
@@ -6996,6 +6996,92 @@ NJW.hsr=()=>{const H=NJW.HA,pc=NJW.pc,pos=([x,y,w,h])=>`left:${pc(x/H.cw)};top:$
 {const _j=journey;journey=function(done,n){const r=_j.apply(this,arguments);try{const jt=$('#prog .jt');if(jt&&!THEME.on())jt.querySelectorAll('.jqs').forEach(x=>x.remove());else if(jt&&G.on){let e=jt.querySelector('.jqs');if(!e){e=document.createElement('span');e.className='jqs';jt.prepend(e)}e.textContent=Math.min(done+1,n)+'/'+n}}catch(e){}return r}}
 try{NJA.run().then(NJV.refresh)}catch(e){}
 /*P45-END*/
+/*P46-BEGIN v22.6.15 作答版面：旅行場景減半、下方欄精簡、題目自動放到最大且不用捲動（兩種主題都適用；只在作答中 body.ig）
+   - 場景高度約為原本一半，進度縮成一行。
+   - 下方欄：訊息、聲波、按鈕排成一列。口語題少用的大人選項（分級提示、其他確認結果、清晰度、情境溝通）加上 .p46x 收合，按「⋯ 大人選項」展開；元素都保留在原位，功能與紀錄不變。
+   - 題目：量 #mid 的剩餘空間，決定圖片大小（--p46p 題目圖、--p46o 選項圖、--p46c 車廂倍率）；還放不下才縮小文字。 */
+(()=>{const st=document.createElement('style');st.id='p46css';st.textContent=`
+body.ig #scene{height:15vh!important;min-height:84px!important;--t:clamp(15px,2.8vh,25px)!important}
+body.ig.tk #scene{height:10vh!important;min-height:60px!important;--t:clamp(12px,2.1vh,20px)!important}
+body.ig #prog{top:2px}
+body.ig #prog .jp{display:flex;align-items:center;gap:8px;width:min(560px,64%);padding:1px 10px;line-height:1.25;font-size:15px}
+body.ig #prog .jt{flex:none;flex-wrap:nowrap;gap:8px}
+body.ig #prog .jqs{display:inline!important;font-weight:800;white-space:nowrap}
+body.ig #prog #jq,body.ig #prog #jx,body.ig #prog .jb small,body.ig #prog .jl{display:none!important}
+body.ig #prog .jb{flex:1;min-width:0}body.ig #prog .jtrack{margin:0 10px;height:8px}
+body.ig #prog .jtrack u{width:8px;height:8px;margin-left:-4px}body.ig #prog #jv{font-size:16px;top:-10px}
+body.ig #mbd{display:none!important}
+body.ig #stc{font-size:16px;padding:0 9px;border-width:2px;top:3px}
+body.ig .stn .sb{font-size:12px;border-width:2px;padding:0 7px;margin-bottom:calc(var(--t)*.35)}
+body.ig #lmbd{bottom:3px;font-size:12px;padding:0 7px}body.ig #tcar{bottom:3px}body.ig .tc{font-size:12px;padding:1px 7px}
+body.ig #mid{padding:8px 10px}
+body.ig #pic{object-fit:contain;background:#fff;min-height:56px}
+body.ig:not(.p46g) #mid #pic{height:var(--p46p,36vh);max-height:none;width:auto}
+body.ig .pkq{gap:8px}body.ig .pkq .rep{font-size:18px;padding:5px 16px;min-height:40px}
+body.ig .pkg.p46{grid-template-columns:repeat(var(--p46n,2),auto);gap:10px}
+body.ig .pkg.p46 .pko{min-height:0;padding:4px}
+body.ig .pkg.p46 .pko img{width:var(--p46o,160px);height:var(--p46o,160px);max-height:none;object-fit:contain}
+body.ig .pkq #word{font-size:clamp(28px,5vh,52px);line-height:1.1}
+body.ig .cbq{gap:calc(8px*var(--p46c,1))}
+body.ig .cbq .cbctx{font-size:calc(24px*var(--p46c,1));padding:calc(4px*var(--p46c,1)) 16px}
+body.ig .cbq .ctrain{padding:calc(6px*var(--p46c,1)) 0 14px;border-bottom-width:6px}
+body.ig .cbq .ccar{min-width:calc(110px*var(--p46c,1));min-height:calc(90px*var(--p46c,1));padding:calc(5px*var(--p46c,1)) 10px 12px}
+body.ig .cbq .ccar img{max-height:calc(70px*var(--p46c,1));max-width:calc(110px*var(--p46c,1));height:calc(70px*var(--p46c,1));width:auto}
+body.ig .cbq .ccar b{font-size:calc(30px*var(--p46c,1))}
+body.ig .cbq #word{font-size:calc(56px*var(--p46c,1));line-height:1.15}
+body.ig .cbq .spq{font-size:calc(26px*var(--p46c,1));margin:0}
+body.ig .cbq .scvis{font-size:calc(64px*var(--p46c,1))}
+body.ig .cbq #pic,body.ig .cbq>img{height:calc(120px*var(--p46c,1))!important;min-height:0}
+body.ig #bot{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:4px 6px;padding:4px 8px calc(4px + env(safe-area-inset-bottom))}
+body.ig #bot>.row,body.ig #bot>.row .lg,body.ig #bot>.row .hzg{display:contents}
+body.ig #bot small{align-self:center}
+body.ig #bot .btn,body.ig #bot .rep{min-height:40px;padding:3px 10px;font-size:15px!important;align-self:center;border-width:2px}
+body.ig #bot .rep,body.ig #mid .rep,body.ig #mid #rep{color:#1d3f8f!important;background:#eaf3ff!important}
+body.ig .toast{font-size:16px;padding:4px 14px;border-width:2px}
+@media (min-width:761px){body.ig:not(.tk) #mid:has(>#pic):has(>#ans-col){display:grid;grid-template-columns:auto auto;grid-template-rows:auto auto;gap:8px 28px;align-content:center;justify-content:center;justify-items:center;align-items:center}body.ig:not(.tk) #mid:has(>#pic):has(>#ans-col)>#ans-col{grid-column:2;grid-row:1/3}body.ig:not(.tk) #mid:has(>#ans-col)>#rep{min-height:40px;padding:4px 18px}}
+body.ig #msg{min-height:0;align-self:center;font-size:15px}body.ig #msg:empty{display:none}
+body.ig #cap{font-size:14px!important;padding:3px 10px!important;border-width:2px!important}
+body.ig #sphint{min-height:0}body.ig #sphint:empty{display:none}body.ig .sph{font-size:17px;padding:1px 10px;margin:0 2px}
+body.ig #micbox{display:flex;align-items:center;gap:6px;flex-wrap:wrap;justify-content:center;width:auto}
+body.ig #micbox .wv{height:34px;gap:3px;width:auto}body.ig #micbox .wv i{width:6px}
+body.ig #wst,body.ig #mnote{font-size:14px;margin:0}
+body.ig.tk #bot>.tkr{flex:0 0 100%}
+body.ig #bot:not(.p46open) .p46x{display:none!important}
+body.ig #spadult{outline:0!important}body.ig #spadult.att [onclick*="'correct'"]{outline:4px solid #ffb300}
+@media (max-width:760px){body.ig #scene,body.ig.tk #scene{height:6.5vh!important;min-height:52px!important;--t:clamp(9px,1.7vh,14px)!important}
+ body.ig #prog{padding:0 76px 0 4px}body.ig #prog .jp{width:auto;margin:0 4px;font-size:12px;gap:4px;padding:0 6px}body.ig #prog .jt b{display:none}
+ body.ig .stn .sb,body.ig #tcar{display:none}body.ig #bot .btn{font-size:14px!important;padding:2px 8px}body.ig #bot #wst,body.ig #msg{font-size:13px}}
+@media (max-height:520px){body.ig #scene,body.ig.tk #scene{height:9vh!important;min-height:36px!important;--t:clamp(8px,2.2vh,11px)!important}body.ig #bot .btn{min-height:34px}body.ig .stn .sb,body.ig #tcar,body.ig #lmbd{display:none}}
+@media (max-width:760px) and (orientation:portrait){body.ig:not(.tk) #mid>#pic{max-height:46vh}body.ig:not(.tk) #bot{max-height:30vh}body.ig #bot.p46open{max-height:56vh!important}}
+body.ig #bot.p46open{max-height:62vh;overflow:auto}
+`;document.head.appendChild(st)})();
+const P46={q:0};
+/* 進度：「2/10」短標籤（兩種主題） */
+{const _j=journey;journey=function(done,n){const r=_j.apply(this,arguments);try{const jt=$('#prog .jt');if(jt&&G.on){let e=jt.querySelector('.jqs');if(!e){e=document.createElement('span');e.className='jqs';jt.prepend(e)}e.textContent=Math.min(done+1,n)+'/'+n}}catch(e){}return r}}
+/* 口語題：標出可收合的大人選項，加上展開鈕 */
+P46.oral=()=>{const b=$('#bot');if(!b||S.set.mode!=='speak'||!b.querySelector('#spadult'))return;
+ b.querySelectorAll('[onclick^="SK.give("],.clb,#cfby,#spadult>small,[onclick^="SE."]').forEach(e=>e.classList.add('p46x'));
+ b.querySelectorAll('#spadult [onclick^="SK.mark("]').forEach(e=>{if(!/'correct'/.test(e.getAttribute('onclick')))e.classList.add('p46x')});
+ b.querySelectorAll('.row>small').forEach(e=>{if(/發音清晰度|情境溝通/.test(e.textContent))e.classList.add('p46x');if(/說出了哪些詞/.test(e.textContent))e.parentNode.classList.add('p46x')});
+ if(!$('#p46b')){const d=document.createElement('button');d.id='p46b';d.className='btn alt';d.type='button';d.setAttribute('aria-expanded','false');d.textContent='⋯ 大人選項';d.onclick=()=>P46.tog();b.appendChild(d)}};
+P46.tog=v=>{const b=$('#bot'),d=$('#p46b');if(!b)return;const o=b.classList.toggle('p46open',v);if(d){d.textContent=o?'▴ 收起':'⋯ 大人選項';d.setAttribute('aria-expanded',o?'true':'false')}P46.fit()};
+{const _b=botFor;botFor=function(){const b=$('#bot');if(b)b.classList.remove('p46open');const r=_b.apply(this,arguments);try{P46.oral();P46.fit()}catch(e){console.warn('P46',e)}return r}}
+{const _u=SK.ui;SK.ui=function(){const r=_u.apply(this,arguments);try{const b=$('#sknx');if(b&&G.on){const t=b.textContent;b.title=t;if(/已用完/.test(t))b.textContent='💡 提示（已用完）';else if(/下一步/.test(t))b.textContent='💡 提示'}}catch(e){}return r}}
+/* 題目大小：在放得下的範圍內取最大 */
+P46.fit=()=>{if(P46.q||typeof requestAnimationFrame!=='function')return;P46.q=1;requestAnimationFrame(()=>{P46.q=0;try{P46.run()}catch(e){console.warn('P46 fit',e)}})};
+P46.run=()=>{const m=$('#mid');if(!m||!G.on||!m.clientHeight)return;const over=()=>m.scrollHeight>m.clientHeight+1||m.scrollWidth>m.clientWidth+1,set=(k,v)=>m.style.setProperty(k,v);
+ const cs=getComputedStyle(m),H=m.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom),W=m.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+ const ph=innerWidth<=760&&innerHeight>=innerWidth,pkg=m.querySelector('.pkg'),cbq=m.querySelector('.cbq'),pic=m.querySelector(':scope>#pic');
+ document.body.classList.toggle('p46g',!!pic&&ph);
+ [...m.children].forEach(e=>{e.style.zoom=''});
+ if(pkg){pkg.classList.add('p46');const n=pkg.children.length;let rest=0;[...pkg.parentNode.children].forEach(e=>{if(e!==pkg)rest+=e.getBoundingClientRect().height+8});let best=[0,n];
+  for(let c=1;c<=n;c++){const r=Math.ceil(n/c),s=Math.min((H-rest-(r-1)*10)/r-18,(W-(c-1)*10)/c-18);if(s>best[0]+4)best=[s,c]}
+  let s=Math.max(48,Math.floor(Math.min(best[0],420)));set('--p46n',best[1]);set('--p46o',s+'px');for(let i=0;i<40&&over()&&s>48;i++){s-=6;set('--p46o',s+'px')}}
+ else if(cbq){let c=2.4;set('--p46c',c);for(let i=0;i<48&&over()&&c>.42;i++){c-=.05;set('--p46c',c.toFixed(2))}}
+ else if(pic&&!ph){let s=Math.min(H,W*.72);set('--p46p',Math.floor(s)+'px');for(let i=0;i<60&&over()&&s>70;i++){s-=10;set('--p46p',Math.floor(s)+'px')}}
+ if(over()){let z=1;const L=[...m.children].filter(e=>e!==pic);for(let i=0;i<12&&over()&&z>.5;i++){z-=.05;L.forEach(e=>{e.style.zoom=z.toFixed(2)})}}};
+(()=>{const m=$('#mid'),b=$('#bot');if(!m)return;try{new MutationObserver(P46.fit).observe(m,{childList:true,subtree:true});if(window.ResizeObserver){const r=new ResizeObserver(P46.fit);r.observe(m);if(b)r.observe(b)}m.addEventListener('load',P46.fit,true);addEventListener('resize',P46.fit)}catch(e){}})();
+/*P46-END*/
 (async()=>{let s=await load();if(s&&s.decks&&!s.v){await kvPut('backup-pre-v2',s);s=migrate(s)}const mb=await kvGet('music').catch(()=>null);if(mb)mus.url=URL.createObjectURL(mb);if(s)S={...DEF(),...s,set:{...DEF().set,...s.set}};if(s&&s.set&&s.set.vs==null&&s.set.vol!=null)S.set.vs=s.set.vol;
 await zaLoad();await LRN.ensure();try{if(await LIB.load()){await LIB.defBoot();LIB.sync()}}catch(e){console.warn('LIB boot',e)}if(S.set.stuName===undefined)S.set.stuName='';try{P28.init()}catch(e){}if(S.set.musSrc==='project'&&!S.set.musPicked)S.set.musSrc='builtin';if(!['key','listen','spell','speak'].includes(S.set.mode))S.set.mode='key';if(S.set.ttsMig!==3){S.set.ttsMig=3;S.set.ttsRate=.75;S.set.recRate=1.25;S.set.aiGain=1.5}if(!S.bankMap)S.bankMap={};if((S.banks||[]).some(b=>!(b.id in S.bankMap))||/^b:/.test(S.set.src||'')){if(!(await kvGet('backup-pre-bankmig')))await kvPut('backup-pre-bankmig',JSON.parse(JSON.stringify(S)));migrateBanks()}if(!S.set.musMig){S.set.musMig=1;S.set.musSrc='project';save()}FL.recover();try{FL.applyPref()}catch(e){}save();UI.init();home();mtLbl();packLoad();
  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();

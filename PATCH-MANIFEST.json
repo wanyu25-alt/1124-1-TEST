@@ -1,58 +1,28 @@
 {
  "schemaVersion": 1,
  "project": "詞彙特快車 Vocabulary Express",
- "batch": "ZY-2",
- "fromVersion": "v22.6.13",
- "toVersion": "v22.6.14",
- "buildId": "20261130-ZY2",
+ "batch": "LAY-1",
+ "fromVersion": "v22.6.14",
+ "toVersion": "v22.6.15",
+ "buildId": "20261201-LAY",
  "base": {
   "github": "wanyu25-alt/1124-1-TEST",
-  "commit": "feb732797bb3f05418cac48f037d538e73b1a85e",
-  "indexSha256": "6780a7859fc19ce9630a3dae026d22a88a158f9ab1404da510c0bf81aab33009",
-  "note": "直接套用於 GitHub 目前根目錄（v22.6.13，已部署）"
+  "commit": "d802b2d480ef075164592357925a2d915d2a80a2",
+  "indexSha256": "0e2e1a3751a188ce142894e10c8ede95e0d9e98987e31a6270da1e01646bc13c",
+  "note": "直接套用於 GitHub 目前根目錄（v22.6.14，已部署）"
  },
  "dataMigration": {
   "formatChange": false,
-  "notes": "注音更正 20 詞（教育部辭典核對、老師逐詞決定）；裝置上的教材開網站時自動同步，老師手動修改保留"
+  "notes": "只改作答版面；裝置上的教材開網站時自動同步，老師手動修改保留"
  },
  "A_deploy": {
   "folder": "1_upload-to-github-root",
   "overwrite": [
    {
     "path": "index.html",
-    "sha256": "0e2e1a3751a188ce142894e10c8ede95e0d9e98987e31a6270da1e01646bc13c",
-    "bytes": 1099249,
-    "previousSha256": "6780a7859fc19ce9630a3dae026d22a88a158f9ab1404da510c0bf81aab33009"
-   },
-   {
-    "path": "vocab/lang/05-01.json",
-    "sha256": "e6cce9104aa13b54d9899d36500f3988fef4c15c3014bc7184b86aa4a48e1169",
-    "bytes": 109392,
-    "previousSha256": "d35c94914f849f8d4c9289c6dcb0d812f9132e417fe91c736a656a6521863287"
-   },
-   {
-    "path": "vocab/language-metadata.json",
-    "sha256": "3ff423c9dc873825346d771f4d9a4bf81ee79571d240b3de34ecae4b49296228",
-    "bytes": 671728,
-    "previousSha256": "b862c32b6858720b7337e1f3b9183bed07356b53cff3f7497adfc2e74e0bbd47"
-   },
-   {
-    "path": "vocab/manifest.json",
-    "sha256": "cd6a9a28531880aa17817bd7c0e04d1d8665a606a7cae5e3a8f18bbd8ae94b31",
-    "bytes": 283,
-    "previousSha256": "9f9092130cead5fdbb6b9e88f2ac1725e04456d083748cd2040ad6f9816fdea0"
-   },
-   {
-    "path": "vocab/pronunciation_changes.csv",
-    "sha256": "80748b148d6cfc5db306ecf356827ea7170b704b99c39904fb0d42d8c8b9fdbc",
-    "bytes": 2861,
-    "previousSha256": "8cf369c213a774c7376ae29cc1fae7b7cacb84ec5f48f56b6ea2e33b0742738c"
-   },
-   {
-    "path": "vocab/vocabulary.json",
-    "sha256": "1f35ab73ff012a126a9f50905b61619c56791f1b0130e5b4498fd7a872d15105",
-    "bytes": 391769,
-    "previousSha256": "fc90373bf17293249b1add76219709cf18ba4aaa412f4d285ba88cfbaec48fb8"
+    "sha256": "3f5285eda7a0060ba4121efb49a48607538f38daa414f41ce35e10840866cd14",
+    "bytes": 1109077,
+    "previousSha256": "0e2e1a3751a188ce142894e10c8ede95e0d9e98987e31a6270da1e01646bc13c"
    }
   ],
   "addTheme": [],
@@ -63,92 +33,64 @@
   "overwrite": [
    {
     "path": "CHANGELOG.md",
-    "sha256": "f98208b717f2fac83c2a67e8fff2e5e5728ce3ed9bfd978b428b8f908fd400a2",
-    "bytes": 102749,
-    "previousSha256": "7187b0803e56b5317e19e4fedcc64cb1bccbe171fd39e7183908b05152e15788"
+    "sha256": "c42ba6713cee4106d804a400d568ec79a4081aabba2daad7eec2523035645b0d",
+    "bytes": 104080,
+    "previousSha256": "f98208b717f2fac83c2a67e8fff2e5e5728ce3ed9bfd978b428b8f908fd400a2"
    },
    {
     "path": "DEVELOPMENT-ROADMAP.md",
-    "sha256": "c091c412e904890b2b35fa06cc59c5030b3a938657feeaa215deea2774528367",
-    "bytes": 15033,
-    "previousSha256": "5178bcd81017ee9bd9199563871e6158ed463492cc89188af629dea9b93afee2"
+    "sha256": "33994fa3900f213f80741a298791df79625a4249fbc588a33ce880546fabb6c9",
+    "bytes": 15207,
+    "previousSha256": "c091c412e904890b2b35fa06cc59c5030b3a938657feeaa215deea2774528367"
    },
    {
     "path": "PATCH-MANIFEST.json",
     "sha256": "（本檔案，不自我校驗）",
-    "bytes": 5676,
-    "previousSha256": "7a2c6aaaa0ee0c362c1efdb2fe3df406ab51d1d1ca4eb6456df378589aa54541"
+    "bytes": 6004,
+    "previousSha256": "97a529345097b9ec13a2e2812240b260bceeb4fddee57268a5893ddde43ad253"
    },
    {
     "path": "PATCH-README.md",
-    "sha256": "0d9a244d79ed7c5305673ba8194964a476394f9e9e38d92d352f51fbad7ba29a",
-    "bytes": 1410,
-    "previousSha256": "5bf18c120b696dbfdaaf281c5f97e62d54be589529c3bcc03328b7d87fcca8a8"
+    "sha256": "f34d69b912583301b0ec69cae5e8510df7cc10ed5aa30afe8b345b283805b72b",
+    "bytes": 816,
+    "previousSha256": "0d9a244d79ed7c5305673ba8194964a476394f9e9e38d92d352f51fbad7ba29a"
    },
    {
     "path": "PROJECT-HANDOFF.md",
-    "sha256": "24548e359b6374d472d696b9960a20fc1bdb2aceee2e35934ef5520212711950",
-    "bytes": 44370,
-    "previousSha256": "c113cf49eb1022bf39fbf1800f962ff09802cfa9b5db31b7bd450497bf61c4e2"
+    "sha256": "321ab3bea0117cbde0d416bef20f2bd42051cd6865d3a19cc97f79ad72b2b4e7",
+    "bytes": 44735,
+    "previousSha256": "24548e359b6374d472d696b9960a20fc1bdb2aceee2e35934ef5520212711950"
    },
    {
-    "path": "VOCAB-AUDIT-REPORT.md",
-    "sha256": "09ee67a1c64f149a4a4d28d8aec09d0004a766ff4e05ff34a6c211fc30505434",
-    "bytes": 6527,
-    "previousSha256": "a95feae1e1518fafdeb2438861e28f9979a2e76bd026a7b5f89893fef719260e"
-   },
-   {
-    "path": "VOCAB-AUDIT.csv",
-    "sha256": "f07ecd8ef77b429016eb59293f3716ef0375f11138422b81a9a748fb0b37487a",
-    "bytes": 9667,
-    "previousSha256": "5b006bb19d7c6a56a04ecb3ce273043b969ced2e5598bc675a8370102a90160d"
+    "path": "tests/e2e/batch04-oral.js",
+    "sha256": "9b98d404aea36e2d98201ca98aa51367a7c55cb2a506880ba81ec29d6f395326",
+    "bytes": 21500,
+    "previousSha256": "df230d5a339bc155b8b33e3a200574d92d4c3a2cd2ed090c9f377c39f209225f"
    },
    {
     "path": "tests/e2e/batch05-lang.js",
-    "sha256": "61e77a97c4b111ac74ddbe6925580b538d7c91ceedeab4e2d3a0a807f3569f7e",
+    "sha256": "6c779085df13fe992a44ff0c1f3bee7343246cb3f57e6bdd52a7029954dea6b4",
     "bytes": 14362,
-    "previousSha256": "62d1e921b2e038306a9794ab0c0f6fa949d2fd1bc8d5698757a68eefb988eae3"
+    "previousSha256": "61e77a97c4b111ac74ddbe6925580b538d7c91ceedeab4e2d3a0a807f3569f7e"
    },
    {
-    "path": "tests/e2e/vocab-zhuyin-fix.js",
-    "sha256": "9100a27800f451010b1811b1be81ce4632e442109a0c6c3de7e91b854786a2d2",
-    "bytes": 5671,
-    "previousSha256": "bafc6fe462a485104131fef2adbfe5c832c0947d0bcecb4e1ff2fe349450e014"
-   },
-   {
-    "path": "tests/t180.js",
-    "sha256": "93f98243044618b768fd3a058dede821beba7edb9386a245ecb8ea1e98c02fa3",
-    "bytes": 15932,
-    "previousSha256": "199ad39213202048fb1ea4c45f07bf3ab7fd94e3ba4511cb61c9ca653926f631"
+    "path": "tests/e2e/theme-nature-stage6.js",
+    "sha256": "a784c4506d8a30abd3cf38e63e7a0a4508e68b2e8898ddc2381a7058117a145f",
+    "bytes": 13746,
+    "previousSha256": "cc3da8432f5c18034771c0b4603d836192cf37cb3d676a2d8a5f1b2f05636899"
    },
    {
     "path": "tests/t230.js",
-    "sha256": "483e8f629a0076ba772b9a05e27e032ffc808f8d8f24274aa0cfb7ca2cc7df1f",
+    "sha256": "95bc958bfb991fe093c0c7411bdc11edb25396052107e02df5f12822d7d16031",
     "bytes": 11538,
-    "previousSha256": "a924471f6a5ff25945b18b86fa73fa5ad2d2929f9ceb72251cd51cbb227fa4a7"
-   },
-   {
-    "path": "tools/lang-src/05-01.mjs",
-    "sha256": "15e1ab9ef8997fce7159d24f53bbc2a62ae90ece40b42e72bfb1fa1e84d8a94c",
-    "bytes": 44486,
-    "previousSha256": "ee3af4f9067f8d0826a072017a372e4318ce0383586cc8e601d772d5cf2ce6a1"
+    "previousSha256": "483e8f629a0076ba772b9a05e27e032ffc808f8d8f24274aa0cfb7ca2cc7df1f"
    }
   ],
   "add": [
    {
-    "path": "ZHUYIN-CHECK-REPORT.md",
-    "sha256": "8834028ba59b10ebcf92650b60e5cc4ab5a81895dc27315f7d9b53d38c68c53c",
-    "bytes": 3383
-   },
-   {
-    "path": "ZHUYIN-CHECK.csv",
-    "sha256": "d453969686c374b2d23a8b4becff80926d4d1c22fc92eb34d08c039aaa306134",
-    "bytes": 100379
-   },
-   {
-    "path": "tests/e2e/lib/moe-zhuyin.json",
-    "sha256": "d5d1671d92322a71bfa507b12941eef57d87568b60af11979a98cba939560e72",
-    "bytes": 1570
+    "path": "tests/e2e/layout-answer.js",
+    "sha256": "38a2d7d60f1b39687f8e16a0bdebcedd05a5f63702d3e4f7fecc03abf4916c5b",
+    "bytes": 7287
    }
   ]
  },
@@ -164,8 +106,8 @@
  ],
  "tests": {
   "jsdom": "1821 通過／10 失敗（10 項與修改前相同）",
-  "e2e": "725 通過／0 失敗（含 vocab-zhuyin-fix 10 項）",
-  "device": "待教師驗收注音"
+  "e2e": "完整執行 762／1，W17 門檻調整後單檔重跑 21/0",
+  "device": "待教師實機驗收版面"
  },
  "deployed": "尚未推送"
 }

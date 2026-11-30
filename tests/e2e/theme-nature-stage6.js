@@ -18,7 +18,7 @@ const info=p=>p.evaluate(()=>{const sc=document.getElementById('scene'),tr=docum
  {const {ctx,p,req}=await mk();await p.goto(BASE);await ready(p);let ok=true;const ds=[];
   for(const v of ['car','hsr','plane']){await go(p,v);const d=await info(p);ds.push(d);ok=ok&&d.vh!=='none'&&!d.nv&&/linear-gradient|none/.test(d.rail)&&!/webp/.test(d.rail)}
   const jq=await p.evaluate(()=>{const e=document.querySelector('#prog #jq');return{jq:e&&getComputedStyle(e).display,jqs:!!document.querySelector('#prog .jqs')}});
-  T('W1 預設畫面：汽車／高鐵／飛機仍是原本 SVG 與路面，不下載任何 WebP，進度列不變',ok&&!req.some(u=>/nature-journey\/.*\.webp/.test(u))&&jq.jq!=='none'&&!jq.jqs,{ds:ds.map(d=>[d.th,d.vh,d.nv]),req:req.filter(u=>/nature-journey/.test(u)),jq});await ctx.close()}
+  T('W1 預設畫面：汽車／高鐵／飛機仍是原本 SVG 與路面，不下載任何 WebP，進度為一行',ok&&!req.some(u=>/nature-journey\/.*\.webp/.test(u))&&jq.jqs/* v22.6.15 起兩種主題都用一行進度 */,{ds:ds.map(d=>[d.th,d.vh,d.nv]),req:req.filter(u=>/nature-journey/.test(u)),jq});await ctx.close()}
  const {ctx,p,req}=await mk();await p.goto(BASE+'?theme=nature');await ready(p);await p.waitForFunction(ids=>ids.every(i=>NJA.ok[i]),V9,{timeout:20000});
  /* 二、索引 */
  const man=await p.evaluate(async([a,b])=>{const m=await THEME.load();return{r:a.map(i=>i+':'+m.assets[i].status+':'+m.assets[i].src),p:b.map(i=>[i,m.assets[i].status,THEME.src(i)])}},[V9,PREV]);
@@ -50,7 +50,7 @@ const info=p=>p.evaluate(()=>{const sc=document.getElementById('scene'),tr=docum
  T('W12 沒有下載 review-only、preview-tests、originals 或路面／車體的 PNG 原檔',!req.some(u=>/review-only|preview-tests|originals|nature-journey\/(tracks|vehicles|backgrounds)\/[^/]*\.png/.test(u)),req.filter(u=>/review|preview-tests|originals|\.png/.test(u)));
  /* 七、關閉預覽 */
  await p.evaluate(async()=>{THEME.apply('default');await new Promise(r=>setTimeout(r,600))});await go(p,'hsr');const off=await info(p);const jqs=await p.evaluate(()=>!!document.querySelector('#prog .jqs'));
- T('W13 回到原本畫面：高鐵恢復 SVG 與原本軌道，一行進度的題數標籤移除',off.vh!=='none'&&!off.nv&&!/webp/.test(off.rail)&&!jqs,{off:[off.vh,off.nv,off.rail.slice(0,80)],jqs});
+ T('W13 回到原本畫面：高鐵恢復 SVG 與原本軌道，一行進度保留（v22.6.15）',off.vh!=='none'&&!off.nv&&!/webp/.test(off.rail)&&jqs,{off:[off.vh,off.nv,off.rail.slice(0,80)],jqs});
  await ctx.close();
  /* 八、載入失敗的備援 */
  {const {ctx,p}=await mk({block:/bicycle-wheel-front\.webp|hsr-head\.webp/});await p.goto(BASE+'?theme=nature');await ready(p);await p.waitForFunction(()=>NJA.ok['bicycle']&&NJA.ok['hsr-car'],null,{timeout:20000});await p.waitForTimeout(800);
@@ -69,7 +69,7 @@ const info=p=>p.evaluate(()=>{const sc=document.getElementById('scene'),tr=docum
  for(const [W,H] of [[390,844],[375,667]]){const {ctx,p}=await mk({ctx:{viewport:{width:W,height:H},isMobile:true,hasTouch:true,deviceScaleFactor:2}});await p.goto(BASE+'?theme=nature');await ready(p);await p.waitForFunction(()=>NJA.ok['airplane']&&NJA.ok['hsr-head'],null,{timeout:20000});
   const rs=[];for(const v of ['bike','car','train','hsr','plane']){await go(p,v);rs.push(await p.evaluate(v=>{const jp=document.querySelector('#prog .jp').getBoundingClientRect(),nv=document.querySelector('#train .njv'),vb=nv.getBoundingClientRect(),jqs=document.querySelector('#prog .jqs'),bot=document.getElementById('bot').getBoundingClientRect();
    return{v,ph:Math.round(jp.height),pb:Math.round(jp.bottom),vt:Math.round(vb.top),vbot:Math.round(vb.bottom),jqs:jqs&&getComputedStyle(jqs).display!=='none'?jqs.textContent:null,scroll:document.documentElement.scrollHeight-innerHeight,botB:Math.round(bot.bottom),H:innerHeight}},v))}
-  T(`W17 手機直式 ${W}×${H}：五種交通工具的進度縮成一行（約 20 像素、顯示「3/10」），交通工具不被進度擋住，畫面不用捲動`,rs.every(r=>r.ph<=26&&r.jqs==='3/10'&&r.vt>=r.pb-6&&r.vbot>r.pb+20&&r.scroll<=1&&r.botB<=r.H+1),rs);
+  T(`W17 手機直式 ${W}×${H}：五種交通工具的進度縮成一行（約 20 像素、顯示「3/10」），交通工具不被進度擋住，畫面不用捲動`,rs.every(r=>r.ph<=26&&r.jqs==='3/10'&&r.vt>=r.pb-6&&r.vbot>r.pb+14&&r.scroll<=1&&r.botB<=r.H+1),rs);
   await ctx.close()}
  /* 十一、iPad 直式與橫式 */
  for(const [W,H] of [[820,1180],[1180,820]]){const {ctx,p}=await mk({ctx:{viewport:{width:W,height:H}}});await p.goto(BASE+'?theme=nature');await ready(p);await p.waitForFunction(()=>NJA.ok['airplane']&&NJA.ok['hsr-head'],null,{timeout:20000});

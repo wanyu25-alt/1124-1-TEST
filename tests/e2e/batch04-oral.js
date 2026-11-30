@@ -107,7 +107,7 @@ const ST=p=>p.evaluate(()=>st());
   const g1=await c.p.evaluate(()=>window.__gum);await c.p.evaluate(()=>toWord('棉被'));await c.p.evaluate(()=>toWord('葡萄'));const g2=await c.p.evaluate(()=>window.__gum);
   T('E1 麥克風被拒絕：顯示「麥克風異常」狀態與說明，可由大人確認',s.bx==='err'&&/麥克風/.test(s.wst+((await c.p.locator('#mnote').innerText().catch(()=>''))))&&(await c.p.locator(`#spadult [onclick="SK.mark('correct')"]`).count())===1,s);
   T('E2 被拒絕後換題：不會每題重新跳出權限詢問',g2===g1,{g1,g2});
-  await c.p.locator(`#spadult [onclick="SK.mark('tech')"]`).click();await c.p.waitForTimeout(800);
+  await c.p.locator('#p46b').click();await c.p.locator(`#spadult [onclick="SK.mark('tech')"]`).click();await c.p.waitForTimeout(800);
   const r=await c.p.evaluate(()=>{const r=S.recs.filter(x=>x.game==='speak').pop();return r?{out:r.outcome,oral:r.ext.oral}:null});
   T('E3 技術問題：記為技術異常，不算答錯',r&&r.out!=='wrong'&&r.oral&&r.oral.tech===true&&r.oral.cls==='F',r);await c.ctx.close()}
  {const c=await open(b);await uiStart(c.p,{st:2,star:3});
