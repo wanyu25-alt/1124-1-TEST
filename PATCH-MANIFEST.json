@@ -1,15 +1,15 @@
 {
  "schemaVersion": 1,
  "project": "詞彙特快車 Vocabulary Express",
- "batch": "LAY-1",
- "fromVersion": "v22.6.14",
- "toVersion": "v22.6.15",
- "buildId": "20261201-LAY",
+ "batch": "LAY-2",
+ "fromVersion": "v22.6.15",
+ "toVersion": "v22.6.16",
+ "buildId": "20261201-LAY2",
  "base": {
   "github": "wanyu25-alt/1124-1-TEST",
-  "commit": "d802b2d480ef075164592357925a2d915d2a80a2",
-  "indexSha256": "0e2e1a3751a188ce142894e10c8ede95e0d9e98987e31a6270da1e01646bc13c",
-  "note": "直接套用於 GitHub 目前根目錄（v22.6.14，已部署）"
+  "commit": "8e1015245634b99dc41865c53c54e1680609d1af",
+  "indexSha256": "3f5285eda7a0060ba4121efb49a48607538f38daa414f41ce35e10840866cd14",
+  "note": "直接套用於 GitHub 目前根目錄（v22.6.15，已部署）"
  },
  "dataMigration": {
   "formatChange": false,
@@ -20,9 +20,9 @@
   "overwrite": [
    {
     "path": "index.html",
-    "sha256": "3f5285eda7a0060ba4121efb49a48607538f38daa414f41ce35e10840866cd14",
-    "bytes": 1109077,
-    "previousSha256": "0e2e1a3751a188ce142894e10c8ede95e0d9e98987e31a6270da1e01646bc13c"
+    "sha256": "6ebdcc8b5822c01f621c6f31fbf32d2123103bff454e790b7579d4b08bce8115",
+    "bytes": 1113362,
+    "previousSha256": "3f5285eda7a0060ba4121efb49a48607538f38daa414f41ce35e10840866cd14"
    }
   ],
   "addTheme": [],
@@ -33,66 +33,54 @@
   "overwrite": [
    {
     "path": "CHANGELOG.md",
-    "sha256": "c42ba6713cee4106d804a400d568ec79a4081aabba2daad7eec2523035645b0d",
-    "bytes": 104080,
-    "previousSha256": "f98208b717f2fac83c2a67e8fff2e5e5728ce3ed9bfd978b428b8f908fd400a2"
+    "sha256": "a3af09ae62bc23c98b6398d48b7fcdd4e7fce784c0c913e67a3fe3e4bc4278c7",
+    "bytes": 105060,
+    "previousSha256": "c42ba6713cee4106d804a400d568ec79a4081aabba2daad7eec2523035645b0d"
    },
    {
     "path": "DEVELOPMENT-ROADMAP.md",
-    "sha256": "33994fa3900f213f80741a298791df79625a4249fbc588a33ce880546fabb6c9",
-    "bytes": 15207,
-    "previousSha256": "c091c412e904890b2b35fa06cc59c5030b3a938657feeaa215deea2774528367"
+    "sha256": "9a456fbf374d7313370a3a56c598d000c07e41c68429c38bf48e049fe7eb0069",
+    "bytes": 15331,
+    "previousSha256": "33994fa3900f213f80741a298791df79625a4249fbc588a33ce880546fabb6c9"
    },
    {
     "path": "PATCH-MANIFEST.json",
     "sha256": "（本檔案，不自我校驗）",
-    "bytes": 6004,
-    "previousSha256": "97a529345097b9ec13a2e2812240b260bceeb4fddee57268a5893ddde43ad253"
+    "bytes": 3763,
+    "previousSha256": "53bacfa963fcc0a8226d7140ec2ef6ff4619f4a56d9186a7f748378b92359a41"
    },
    {
     "path": "PATCH-README.md",
-    "sha256": "f34d69b912583301b0ec69cae5e8510df7cc10ed5aa30afe8b345b283805b72b",
-    "bytes": 816,
-    "previousSha256": "0d9a244d79ed7c5305673ba8194964a476394f9e9e38d92d352f51fbad7ba29a"
+    "sha256": "1ec274f875fed5582f0d4f38af36119e4ca64c48e2d6bd95604e5bc936b88485",
+    "bytes": 978,
+    "previousSha256": "f34d69b912583301b0ec69cae5e8510df7cc10ed5aa30afe8b345b283805b72b"
    },
    {
     "path": "PROJECT-HANDOFF.md",
-    "sha256": "321ab3bea0117cbde0d416bef20f2bd42051cd6865d3a19cc97f79ad72b2b4e7",
-    "bytes": 44735,
-    "previousSha256": "24548e359b6374d472d696b9960a20fc1bdb2aceee2e35934ef5520212711950"
-   },
-   {
-    "path": "tests/e2e/batch04-oral.js",
-    "sha256": "9b98d404aea36e2d98201ca98aa51367a7c55cb2a506880ba81ec29d6f395326",
-    "bytes": 21500,
-    "previousSha256": "df230d5a339bc155b8b33e3a200574d92d4c3a2cd2ed090c9f377c39f209225f"
+    "sha256": "53fd222387c2031548efedeaf14ef3683808bf61324c813c33e4e0fd8798e9da",
+    "bytes": 45178,
+    "previousSha256": "321ab3bea0117cbde0d416bef20f2bd42051cd6865d3a19cc97f79ad72b2b4e7"
    },
    {
     "path": "tests/e2e/batch05-lang.js",
-    "sha256": "6c779085df13fe992a44ff0c1f3bee7343246cb3f57e6bdd52a7029954dea6b4",
+    "sha256": "ac6532cf45c121164bd149e50a3afd6e604cb1af8f5c9eab1b7d669da59a8cbc",
     "bytes": 14362,
-    "previousSha256": "61e77a97c4b111ac74ddbe6925580b538d7c91ceedeab4e2d3a0a807f3569f7e"
+    "previousSha256": "6c779085df13fe992a44ff0c1f3bee7343246cb3f57e6bdd52a7029954dea6b4"
    },
    {
-    "path": "tests/e2e/theme-nature-stage6.js",
-    "sha256": "a784c4506d8a30abd3cf38e63e7a0a4508e68b2e8898ddc2381a7058117a145f",
-    "bytes": 13746,
-    "previousSha256": "cc3da8432f5c18034771c0b4603d836192cf37cb3d676a2d8a5f1b2f05636899"
+    "path": "tests/e2e/layout-answer.js",
+    "sha256": "39a8635b7debe8da235eb3d67065e442211c4b5f852148f5e0b2f0193e7ba954",
+    "bytes": 8253,
+    "previousSha256": "38a2d7d60f1b39687f8e16a0bdebcedd05a5f63702d3e4f7fecc03abf4916c5b"
    },
    {
     "path": "tests/t230.js",
-    "sha256": "95bc958bfb991fe093c0c7411bdc11edb25396052107e02df5f12822d7d16031",
+    "sha256": "62a7c31f73fce3c74f890200faa51783b9b35907a3b453df4e27288ded00d434",
     "bytes": 11538,
-    "previousSha256": "483e8f629a0076ba772b9a05e27e032ffc808f8d8f24274aa0cfb7ca2cc7df1f"
+    "previousSha256": "95bc958bfb991fe093c0c7411bdc11edb25396052107e02df5f12822d7d16031"
    }
   ],
-  "add": [
-   {
-    "path": "tests/e2e/layout-answer.js",
-    "sha256": "38a2d7d60f1b39687f8e16a0bdebcedd05a5f63702d3e4f7fecc03abf4916c5b",
-    "bytes": 7287
-   }
-  ]
+  "add": []
  },
  "deleteBeforeDeploy": [],
  "notIncluded": [
@@ -106,7 +94,7 @@
  ],
  "tests": {
   "jsdom": "1821 通過／10 失敗（10 項與修改前相同）",
-  "e2e": "完整執行 762／1，W17 門檻調整後單檔重跑 21/0",
+  "e2e": "完整執行 759/6（麥克風模擬測試，原因未查明）；該檔重跑：Chromium 新舊版各 4 次、WebKit 各 3 次單獨＋各 6 次負載，全過",
   "device": "待教師實機驗收版面"
  },
  "deployed": "尚未推送"

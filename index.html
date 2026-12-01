@@ -391,7 +391,7 @@ body.aid-calm #scene{max-height:90px;overflow:hidden}body.aid-calm .stc .ste{dis
 <script src="lib/pinyin-pro.js"></script>
 <script>
 /* ===== 基本工具 ===== */
-const APP={build:'v22.6.15',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
+const APP={build:'v22.6.16',id:''};/* 程式版本：唯一來源（教師後臺、備份、診斷都讀這裡） */
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const uid=()=>Math.random().toString(36).slice(2,9);
@@ -6255,7 +6255,7 @@ ZG.KEEP=['ttsRate','recRate','aiGain'];
 {const f=LRN.ensure;LRN.ensure=async function(){const r=await f.apply(this,arguments);try{if(S.set&&!S.set.ttsFix224){(S.lrn&&S.lrn.list||[]).forEach(p=>{const pr=p.ext&&p.ext.pref;if(pr&&+pr.ttsRate===0.5)pr.ttsRate=.75});S.set.ttsFix224=1}}catch(e){}return r}}
 /*P26-END*/
 /*P27-BEGIN v22.4.1 第03-B批：舊版示範教材完全移除（併入 GitHub 15:30 的 P23B 並補強）、materials/ 依賴移除、跨瀏覽器語音備援、版本識別 */
-APP.id='20261201-LAY';
+APP.id='20261201-LAY2';
 /* ---- 一、舊版內建示範教材（materials/ 18 張、4 個分類）：備份後一次性移除 ----
    只移除「仍與網站原始版本完全相同」的舊版圖卡（以 packSnap 簽章比對，不看名稱）；老師改過的保留為自訂教材；
    舊版分類只有在裡面已經沒有任何保留下來的圖卡時才移除；學習紀錄全部保留；S.legacyGone 標記後不再重複執行。
@@ -7082,6 +7082,47 @@ P46.run=()=>{const m=$('#mid');if(!m||!G.on||!m.clientHeight)return;const over=(
  if(over()){let z=1;const L=[...m.children].filter(e=>e!==pic);for(let i=0;i<12&&over()&&z>.5;i++){z-=.05;L.forEach(e=>{e.style.zoom=z.toFixed(2)})}}};
 (()=>{const m=$('#mid'),b=$('#bot');if(!m)return;try{new MutationObserver(P46.fit).observe(m,{childList:true,subtree:true});if(window.ResizeObserver){const r=new ResizeObserver(P46.fit);r.observe(m);if(b)r.observe(b)}m.addEventListener('load',P46.fit,true);addEventListener('resize',P46.fit)}catch(e){}})();
 /*P46-END*/
+/*P47-BEGIN v22.6.16 口語題左圖右聲波
+   - #p47s（訊息、聲波、狀態、提示文字）留在 #bot 裡，用 position:fixed 疊到題目區右欄；按鈕列只剩一列小按鈕。
+   - 有圖的題目：左欄圖片、右欄問句＋聲波。沒有圖或車廂題：題目在左，聲波在右窄欄。手機直式太窄，維持圖片在上、聲波在下。
+   - 提示列（P1–P4 按鈕）從畫面移除；「💡 提示」收進大人選項。聽句子說詞要靠提示看圖片，圖片出現前保留。SK.give／SK.next 與紀錄不變。 */
+(()=>{const st=document.createElement('style');st.id='p47css';st.textContent=`
+body.ig #bot [onclick^="SK.give("]{display:none!important}
+body.ig #bot.p47b{gap:3px 6px;padding-top:3px}body.ig #bot.p47b .btn{min-height:36px;padding:2px 9px;font-size:14px!important}
+#p47s{display:flex;flex-wrap:wrap;gap:4px 6px;justify-content:center;align-items:center}
+body.ig.p47 #p47s{position:fixed;flex-direction:column;flex-wrap:nowrap;gap:8px;text-align:center;box-sizing:border-box;padding:0 8px}
+body.ig.p47 #p47s #micbox{flex-direction:column;gap:6px;width:100%}
+body.ig.p47 #p47s .wv{height:var(--p47w,110px);gap:7px;width:100%}body.ig.p47 #p47s .wv i{width:clamp(7px,1vw,14px)}
+body.ig.p47 #p47s #wst,body.ig.p47 #p47s #msg,body.ig.p47 #p47s #mnote{font-size:clamp(15px,1.5vw,20px)}
+body.ig.p47 #mid{padding-right:calc(var(--p47x,0px) + 10px)}
+body.ig.p47.p47p #mid{display:grid;grid-template-columns:minmax(0,1fr) var(--p47x,360px);grid-template-rows:minmax(0,1fr) auto auto var(--p47h,0px) minmax(0,1fr);gap:0 10px;padding-right:10px;align-items:center;justify-items:center}
+body.ig.p47.p47p #mid>#pic{grid-column:1;grid-row:1/6;max-width:100%;height:var(--p46p)}
+body.ig.p47.p47p #mid>:not(#pic){grid-column:2;max-width:100%}
+body.ig.p47.p47p #mid>#word{grid-row:2;font-size:clamp(34px,5vw,72px);line-height:1.15;text-align:center}
+body.ig.p47.p47p #mid>.spq{grid-row:3;font-size:clamp(20px,2.2vw,32px);margin:0 0 6px;text-align:center}
+`;document.head.appendChild(st)})();
+const P47={};
+P47.wide=()=>!(innerWidth<=760&&innerHeight>=innerWidth);
+P47.clz=()=>{try{return CLZ.is()&&!CLZ.st().shown}catch(e){return false}};
+P47.hint=()=>{const h=$('#sknx');if(h)h.classList.toggle('p46x',!P47.clz())};
+{const _u=SK.ui;SK.ui=function(){const r=_u.apply(this,arguments);try{P47.hint()}catch(e){}return r}}
+{const _o=P46.oral;P46.oral=()=>{_o();const b=$('#bot');if(!b)return;const sp=S.set.mode==='speak'&&!!b.querySelector('#spadult');b.classList.toggle('p47b',sp);if(!sp)return;
+ if(!$('#p47s')){const d=document.createElement('div');d.id='p47s';['#msg','#micbox','#sphint'].forEach(q=>{const e=b.querySelector(q);if(e)d.appendChild(e)});b.prepend(d);try{if(window.ResizeObserver){if(P47.ro)P47.ro.disconnect();P47.ro=new ResizeObserver(()=>P46.fit());P47.ro.observe(d)}}catch(e){}}
+ P47.hint()}}
+{const _r=P46.run;P46.run=()=>{const m=$('#mid'),s=$('#p47s'),B=document.body.classList;if(!m)return;
+ const on=!!(s&&G.on&&S.set.mode==='speak'&&P47.wide()),pic=m.querySelector(':scope>#pic');
+ B.toggle('p47',on);B.toggle('p47p',on&&!!pic);
+ if(!on){if(s)s.style.cssText='';return _r()}
+ const W=m.clientWidth,x=Math.round(pic?Math.min(W*(innerHeight>innerWidth?.29:.36),480):Math.min(W*.24,300));
+ m.style.setProperty('--p47x',x+'px');s.style.width=x+'px';m.style.setProperty('--p47w',Math.round(Math.max(40,Math.min(150,m.clientHeight*.28)))+'px');
+ m.style.setProperty('--p47h',s.offsetHeight+'px');
+ if(pic){[...m.children].forEach(e=>{e.style.zoom=''});const cs=getComputedStyle(m),H=m.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom),A=W-x-30,R=pic.naturalWidth?pic.naturalWidth/pic.naturalHeight:1;
+  m.style.setProperty('--p46p',Math.floor(Math.max(70,Math.min(H,A/R)))+'px');B.remove('p46g');
+  const ov=()=>m.scrollHeight>m.clientHeight+1;let z=1;const L=[...m.children].filter(e=>e!==pic);for(let i=0;i<12&&ov()&&z>.5;i++){z-=.05;L.forEach(e=>{e.style.zoom=z.toFixed(2)})}}
+ else _r();
+ const M=m.getBoundingClientRect(),q=pic&&(m.querySelector('.spq')||m.querySelector('#word')),Q=q&&q.getBoundingClientRect(),h=s.offsetHeight;
+ s.style.left=Math.round(M.right-x-10)+'px';s.style.top=Math.round(Math.max(M.top+2,Math.min(M.bottom-h-2,Q?Q.bottom+4:M.top+(M.height-h)/2)))+'px'}}
+/*P47-END*/
 (async()=>{let s=await load();if(s&&s.decks&&!s.v){await kvPut('backup-pre-v2',s);s=migrate(s)}const mb=await kvGet('music').catch(()=>null);if(mb)mus.url=URL.createObjectURL(mb);if(s)S={...DEF(),...s,set:{...DEF().set,...s.set}};if(s&&s.set&&s.set.vs==null&&s.set.vol!=null)S.set.vs=s.set.vol;
 await zaLoad();await LRN.ensure();try{if(await LIB.load()){await LIB.defBoot();LIB.sync()}}catch(e){console.warn('LIB boot',e)}if(S.set.stuName===undefined)S.set.stuName='';try{P28.init()}catch(e){}if(S.set.musSrc==='project'&&!S.set.musPicked)S.set.musSrc='builtin';if(!['key','listen','spell','speak'].includes(S.set.mode))S.set.mode='key';if(S.set.ttsMig!==3){S.set.ttsMig=3;S.set.ttsRate=.75;S.set.recRate=1.25;S.set.aiGain=1.5}if(!S.bankMap)S.bankMap={};if((S.banks||[]).some(b=>!(b.id in S.bankMap))||/^b:/.test(S.set.src||'')){if(!(await kvGet('backup-pre-bankmig')))await kvPut('backup-pre-bankmig',JSON.parse(JSON.stringify(S)));migrateBanks()}if(!S.set.musMig){S.set.musMig=1;S.set.musSrc='project';save()}FL.recover();try{FL.applyPref()}catch(e){}save();UI.init();home();mtLbl();packLoad();
  if(navigator.storage&&navigator.storage.persist)navigator.storage.persist();

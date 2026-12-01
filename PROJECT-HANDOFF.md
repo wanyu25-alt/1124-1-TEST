@@ -5,7 +5,11 @@
 > **重要教訓**：增量包必須以 GitHub 實際提交為基準（不是舊 ZIP）；交付前比對校驗碼；部署後用 Console `APP.build+' '+APP.id` 確認版本。教師以 GitHub 網頁版「Add file → Upload files」上傳，**只能拖入檔案本身，不能拖整個資料夾**（曾因此產生子資料夾 vocabulary-express-v22_2-patch／v22_3-patch，待刪除）。
 > 新對話請提供：GitHub 目前的實際檔案（或最新完整網站）＋本文件＋DEVELOPMENT-ROADMAP.md。
 
-## 0-W. 作答版面（最新，v22.6.15，建置 20261201-LAY，未推送）
+## 0-X. 口語題左圖右聲波（最新，v22.6.16，建置 20261201-LAY2，未推送）
+- P47 在 P46 之後：包裝 `SK.ui`、`P46.oral`、`P46.run`。`#p47s` 在 `#bot` 內但 position:fixed 到右欄，座標由 `P46.run` 計算（`--p47x` 寬、`--p47h` 高、`--p47w` 聲波高）。
+- 提示列只是不顯示，`SK.give`／`SK.next` 與紀錄都在；`#sknx` 在大人選項，聽句子說詞（CLZ）圖片出現前例外顯示。
+
+## 0-W. 作答版面（v22.6.15，建置 20261201-LAY，已推送 8e10152）
 - P46（P45 之後）：`#p46css` 樣式、`P46.run`（量 #mid 決定 --p46p／--p46o／--p46c）、`P46.oral`（標記 .p46x 可收合的大人選項）、`P46.tog`。
 - 新增題型或下方欄按鈕時，跑 `tests/e2e/layout-answer.js`（需 `E2E_ALARM=900`）確認不用捲動。
 
